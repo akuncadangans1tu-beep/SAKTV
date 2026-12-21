@@ -132,16 +132,34 @@ function initialsFor(name) {
 
 function fillSummary(catalog) {
   const stats = catalog.stats || {};
+  const healthCheck = catalog.healthCheck;
+  const hasHealthCheck = Number.isInteger(healthCheck?.available) && Number.isInteger(healthCheck?.unavailable);
   document.querySelector('#stat-streams').textContent = formatNumber(stats.streams);
   document.querySelector('#stat-channels').textContent = formatNumber(stats.channels);
   document.querySelector('#stat-categories').textContent = formatNumber(stats.categories);
   document.querySelector('#hero-stream-count').textContent = formatNumber(stats.streams);
+  document.querySelector('#hero-stream-label').textContent = hasHealthCheck ? 'stream lolos tes' : 'belum diverifikasi';
+  document.querySelector('#hero-description').textContent = hasHealthCheck
+    ? `${formatNumber(healthCheck.available)} stream lolos tes HTTP/HLS terakhir; ${formatNumber(healthCheck.unavailable)} lainnya dipisahkan. Tes akses bukan jaminan pemutaran penuh.`
+    : 'Status stream belum diuji. Tautan yang tampil belum dapat dianggap berfungsi.';
+  document.querySelector('#stat-streams-foot').textContent = hasHealthCheck
+    ? 'Lolos pada pemeriksaan HTTP/HLS terakhir'
+    : 'Belum ada hasil tes; link belum diverifikasi';
+  document.querySelector('#catalog-health-note').textContent = hasHealthCheck
+    ? 'Hanya stream yang lolos cek HTTP/HLS terakhir ditampilkan; yang gagal dipisahkan.'
+    : 'Status stream belum diuji; tautan dalam daftar belum dapat dianggap berfungsi.';
+  document.querySelector('#health-report-link').hidden = !hasHealthCheck;
   document.querySelector('#nav-count').textContent = formatNumber(stats.channels);
   document.querySelector('#overview-channel-count').textContent = `${formatNumber(stats.channels)} channel`;
   document.querySelector('#overview-source-count').textContent = `${catalog.sources?.length || 0} sumber`;
-  document.querySelector('#stat-updated').textContent = formatDate(catalog.generatedAt);
-  document.querySelector('#source-health').textContent = `${catalog.sources?.length || 0} sumber terhubung`;
-  document.querySelector('#sidebar-status').textContent = `${formatNumber(stats.channels)} channel siap`;
+  document.querySelector('#stat-updated').textContent = formatDate(healthCheck?.checkedAt || catalog.generatedAt);
+  if (hasHealthCheck) {
+    document.querySelector('#source-health').textContent = `${formatNumber(healthCheck.available)} lolos · ${formatNumber(healthCheck.unavailable)} dipisahkan`;
+    document.querySelector('#sidebar-status').textContent = `${formatNumber(healthCheck.available)} stream lolos tes`;
+  } else {
+    document.querySelector('#source-health').textContent = 'Status stream belum diuji';
+    document.querySelector('#sidebar-status').textContent = `${formatNumber(stats.channels)} channel`;
+  }
   document.querySelector('#all-count').textContent = formatNumber(stats.streams);
   document.querySelector('#sources-live-label').textContent = `${catalog.sources?.length || 0} sumber aktif`;
   document.querySelector('#today-label').textContent = new Intl.DateTimeFormat('id-ID', {
@@ -265,12 +283,15 @@ function renderSources(catalog) {
       ? `<a class="source-link" href="${escapeHtml(repositoryUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Buka halaman sumber ${escapeHtml(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a>`
       : '';
     const description = source.description || 'Playlist publik · sumber channel Indonesia';
+    const linkSummary = Number.isInteger(source.available)
+      ? `${formatNumber(source.available)} lolos · ${formatNumber(source.unavailable)} dipisahkan`
+      : `${formatNumber(source.matched)} link cocok`;
     return `<article class="source-card">
       <div class="${logoClass}" aria-hidden="true">${logoMarkup}<span class="source-logo-fallback">${escapeHtml(fallback)}</span></div>
       <div class="source-info">
         <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-active">Terhubung</span></div>
         <div class="source-description">${escapeHtml(description)}</div>
-        <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${formatNumber(source.matched)} link diimpor</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${formatDate(catalog.generatedAt, true)}</span></div>
+        <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${linkSummary}</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${formatDate(catalog.healthCheck?.checkedAt || catalog.generatedAt, true)}</span></div>
       </div>
       ${sourceLink}
     </article>`;
@@ -339,7 +360,10 @@ async function refreshCatalog() {
       showToast(result.error || 'Pembaruan sumber gagal.', { error: true });
     } else {
       await loadCatalog();
-      showToast('Playlist berhasil diperbarui dari sumber yang dikonfigurasi.');
+      const healthSummary = result.healthCheck
+        ? ` ${formatNumber(result.healthCheck.available)} lolos tes, ${formatNumber(result.healthCheck.unavailable)} dipisahkan.`
+        : '';
+      showToast(`Playlist berhasil diperbarui dari sumber yang dikonfigurasi.${healthSummary}`);
     }
   } catch (error) {
     showToast(error.message || 'Tidak dapat menghubungi server sinkronisasi.', { error: true });

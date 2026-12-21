@@ -47,7 +47,7 @@ async function sendFile(response, filePath, requestMethod = 'GET') {
   }
 
   const extension = path.extname(filePath).toLowerCase();
-  const isGeneratedData = ['channels.json', 'indonesia.m3u'].includes(path.basename(filePath));
+  const isGeneratedData = ['channels.json', 'health-report.json', 'indonesia.m3u'].includes(path.basename(filePath));
   response.writeHead(200, {
     'Content-Type': MIME_TYPES[extension] || 'application/octet-stream',
     'Content-Length': fileStats.size,
@@ -110,6 +110,7 @@ async function handleRefresh(request, response) {
       message: 'Playlist berhasil diperbarui.',
       generatedAt: catalog.generatedAt,
       stats: catalog.stats,
+      healthCheck: catalog.healthCheck,
       sources: catalog.sources,
     });
   } catch (error) {
