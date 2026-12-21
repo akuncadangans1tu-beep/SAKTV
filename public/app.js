@@ -234,14 +234,19 @@ function renderSources(catalog) {
   const host = document.querySelector('#source-cards');
   host.innerHTML = (catalog.sources || []).map((source) => {
     const name = source.name || SOURCE_NAMES[source.id] || source.id;
-    const logoClass = source.id === 'iptv-org' ? 'source-logo iptv-logo' : 'source-logo';
-    const logoText = source.id === 'iptv-org' ? 'IP' : 'D';
+    const isIptvOrg = source.id === 'iptv-org';
+    const logoClass = isIptvOrg ? 'source-logo iptv-logo' : 'source-logo dhany-logo';
+    const logoText = isIptvOrg ? 'IP' : 'D';
+    const logoUrl = isIptvOrg
+      ? 'https://avatars.githubusercontent.com/u/55937028?v=4'
+      : './assets/dhanytv-favicon.png';
+    const logoMarkup = `<img class="source-logo-image" src="${escapeHtml(logoUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" /><span class="source-logo-fallback">${logoText}</span>`;
     const repositoryUrl = safeHttpUrl(source.repository);
     const sourceLink = repositoryUrl
       ? `<a class="source-link" href="${escapeHtml(repositoryUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Buka repositori ${escapeHtml(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a>`
       : '';
     return `<article class="source-card">
-      <div class="${logoClass}" aria-hidden="true">${logoText}</div>
+      <div class="${logoClass}" aria-hidden="true">${logoMarkup}</div>
       <div class="source-info">
         <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-active">Terhubung</span></div>
         <div class="source-description">${escapeHtml(source.id === 'dhanytv' ? 'Playlist OTT-friendly · channel Indonesia' : 'Playlist negara Indonesia · streams/id.m3u')}</div>
@@ -250,6 +255,12 @@ function renderSources(catalog) {
       ${sourceLink}
     </article>`;
   }).join('');
+
+  host.querySelectorAll('.source-logo-image').forEach((image) => {
+    const showFallback = () => image.parentElement?.classList.add('logo-missing');
+    image.addEventListener('error', showFallback, { once: true });
+    if (image.complete && image.naturalWidth === 0) showFallback();
+  });
 }
 
 function setPlaylistAnchors() {
