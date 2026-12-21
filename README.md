@@ -10,21 +10,21 @@ SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan bebe
 | --- | --- | --- |
 | [dhasap/dhanytv](https://github.com/dhasap/dhanytv) | `dhanytv-ott.m3u` | Mengambil channel ber-ID Indonesia atau kategori lokal yang dikenali. |
 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | `streams/id.m3u` | Mengambil daftar negara Indonesia. |
-| Dens.TV + komunitas | `sources/dens-tv.m3u` | Kandidat kanal in-house dari [playlist komunitas m3ulink](https://github.com/m3ulink/m3u/blob/main/denstv.m3u) dan daftar [Dens.TV Free Streaming](https://www.dens.tv/tv-free-streaming), ditambah URL hasil tangkapan browser. Tidak ditemukan feed M3U resmi untuk redistribusi; izin penggunaan ulang tidak diverifikasi. |
+| Dens.TV + komunitas | `sources/dens-tv.m3u` | Snapshot berisi 22 kandidat Local dan 15 International dari grup terkait pada [playlist komunitas m3ulink](https://github.com/m3ulink/m3u/blob/main/denstv.m3u); grup Premium dan URL DW TV bertoken dikecualikan. Ini bukan feed resmi Dens.TV, dan kandidat komunitas tidak membuktikan akses gratis saat ini atau hak redistribusi. |
 | [TVRI Official](https://tvri.go.id/saluran) | `sources/tvri-official.m3u` | Menggunakan HLS resmi TVRI Sport; menggantikan URL TVRI Sport lama yang timeout. |
 | [Angel TV](https://www.angeltv.org/livestream/indonesia) | `sources/angel-tv.m3u` | Menambahkan tautan HLS untuk siaran Angel TV Indonesia. |
 
-Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia. Lima URL awal pada `sources/dens-tv.m3u` adalah snapshot kandidat kanal in-house dari komunitas; nilai Referer/User-Agent awal juga berasal dari playlist komunitas, bukan hasil tangkapan atau verifikasi kami. Dens.TV tampil sebagai kandidat komunitas dan menunggu hasil pemeriksaan berikutnya; status ini tidak menyatakan bahwa feed atau hak redistribusi telah disahkan.
+Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia. Snapshot `sources/dens-tv.m3u` saat ini memuat 37 kandidat (22 Local, 15 International) yang dikelompokkan oleh sumber komunitas; URL bertoken tidak disimpan. Semua kandidat tetap melewati pemeriksaan availability sebelum diterbitkan. Pemeriksaan itu hanya mengukur respons sesaat dan tidak menjamin pemutaran penuh, akses tanpa pembatasan wilayah, status gratis, atau hak redistribusi. Playlist ini bukan feed resmi Dens.TV.
 
 ### Menangkap URL HLS Dens.TV dari browser
 
-Untuk menambah URL yang benar-benar diminta oleh player, buka kanal gratis yang dapat Anda akses secara sah di situs/aplikasi web Dens.TV. Di Chrome/Chromium, buka **DevTools → Network**, aktifkan **Preserve log**, mulai playback, lalu pilih **Save all as HAR with content**. Impor file lokalnya:
+Untuk menambah URL yang benar-benar diminta oleh player, buka kanal pada kategori Local atau International yang dapat Anda akses secara sah di situs/aplikasi web Dens.TV—jangan tangkap kanal Premium. Di Chrome/Chromium, buka **DevTools → Network**, aktifkan **Preserve log**, mulai playback, lalu pilih **Save all as HAR with content**. Impor file lokalnya:
 
 ```bash
 npm run capture:dens -- ./dens-capture.har
 ```
 
-Tool `scripts/capture-dens-urls.js` mengekstrak hanya permintaan GET HTTPS ke manifest `.m3u8` pada host `*.dens.tv`, lalu mengambil nilai `Referer` dan `User-Agent` dari request HAR dan menggabungkannya dengan kandidat komunitas dalam `sources/dens-tv.m3u`. URL tanpa kedua header itu, URL dengan parameter credential/token, dan `userid` selain nilai umum `lite`/`web` dilewati. Query pada Referer dihapus; cookie, Authorization, serta header lain tidak disalin. Tool ini tidak menjalankan login, tidak mengambil stream sendiri, dan tidak melewati DRM atau paywall.
+Tool `scripts/capture-dens-urls.js` mengekstrak hanya permintaan GET HTTPS ke manifest `.m3u8` pada host `*.dens.tv`, lalu mengambil nilai `Referer` dan `User-Agent` dari request HAR dan menggabungkannya dengan kandidat komunitas dalam `sources/dens-tv.m3u`. URL tanpa kedua header itu, URL dengan parameter credential/token, dan `userid` selain nilai umum `lite`/`web` dilewati. Query pada Referer dihapus; cookie, Authorization, serta header lain tidak disalin. Tool ini tidak menjalankan login, tidak mengambil stream sendiri, dan tidak melewati DRM atau paywall. Hasil tangkapan tetap kandidat: grup Premium jangan diimpor; pemeriksaan availability bukan jaminan pemutaran atau izin redistribusi.
 
 HAR dapat memuat cookie/token sesi meskipun tool tidak menyalinnya: simpan file HAR hanya secara lokal, jangan unggah atau commit, dan hapus setelah digunakan. Periksa URL/query hasil gabungan sebelum commit karena parameter tertentu bisa bersifat sementara. Tangkapan browser maupun URL dari playlist komunitas tetap hanya kandidat; jalankan `npm run update` agar semuanya melewati pemeriksaan availability sebelum masuk katalog/M3U. Pemeriksaan yang gagal/timeout hanya menyatakan akses gagal pada saat tes, bukan bukti bahwa stream pasti mati.
 

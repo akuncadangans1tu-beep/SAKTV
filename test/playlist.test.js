@@ -85,23 +85,62 @@ test('parseM3U mempertahankan nama, atribut dan opsi channel', () => {
   assert.equal(channel.sourceId, 'dhanytv');
 });
 
-test('sumber lokal Dens.TV berisi kandidat HTTPS beserta Referer dan User-Agent', async () => {
+test('sumber Dens.TV berisi kandidat Local dan International tanpa Premium atau URL sensitif', async () => {
   const source = SOURCE_CONFIG.find((item) => item.id === 'dens-tv');
   assert.ok(source);
   assert.equal(source.filter, 'curated');
+  assert.match(source.description, /Local\/International/i);
   assert.match(source.description, /bukan feed resmi/i);
 
   const sourceText = await readFile(source.filePath, 'utf8');
   const entries = parseM3U(sourceText, source.id);
-  assert.equal(entries.length, 5);
+  const scopedEntries = entries.filter((entry) => ['Local Channel', 'International Channel'].includes(entry.group));
+  const countsByGroup = Object.fromEntries(
+    [...new Set(scopedEntries.map((entry) => entry.group))]
+      .map((group) => [group, scopedEntries.filter((entry) => entry.group === group).length]),
+  );
+  assert.equal(scopedEntries.length, 37);
+  assert.deepEqual(countsByGroup, { 'Local Channel': 22, 'International Channel': 15 });
+  assert.ok(entries.every((entry) => ['Local Channel', 'International Channel', 'Dens.TV'].includes(entry.group)));
+  assert.equal(entries.some((entry) => /premium|dw tv/i.test(`${entry.group} ${entry.name}`)), false);
+  assert.ok(scopedEntries.some((entry) => entry.name === 'Metro TV'));
+  assert.ok(scopedEntries.some((entry) => entry.name === 'CNA'));
+
   const catalog = buildCatalog({ ...TEST_SOURCE_TEXTS, [source.id]: sourceText }, { environment: {} });
-  assert.equal(catalog.channels.filter((channel) => channel.sources.includes(source.id)).length, 5);
+  assert.equal(catalog.channels.filter((channel) => channel.sources.includes(source.id)).length, entries.length);
   for (const entry of entries) {
-    assert.equal(new URL(entry.url).protocol, 'https:');
-    assert.ok(new URL(entry.url).hostname === 'dens.tv' || new URL(entry.url).hostname.endsWith('.dens.tv'));
-    assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-referrer=https://')));
-    assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-user-agent=')));
+    const url = new URL(entry.url);
+    assert.equal(url.protocol, 'https:');
+    assert.ok(url.hostname === 'dens.tv' || url.hostname.endsWith('.dens.tv'));
+    assert.ok(entry.options.some((option) => option === '#EXTVLCOPT:http-referrer=https://www.dens.tv/'));
+    assert.ok(entry.options.some((option) => option === '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36'));
+    for (const [name, value] of url.searchParams) {
+      assert.doesNotMatch(name, /token|secret|credential|signature|authorization|auth|session|password|(?:api|access)[_-]?key|^jwt$|^sig$/i);
+      if (/^(?:userid|user_id|user-id)$/i.test(name)) assert.ok(['lite', 'web'].includes(value.toLowerCase()));
+    }
   }
+});
+
+test('kandidat Dens.TV Local/International hanya diterbitkan setelah lolos availability checker', async () => {
+  const source = SOURCE_CONFIG.find((item) => item.id === 'dens-tv');
+  const sourceText = await readFile(source.filePath, 'utf8');
+  const sourceEntries = parseM3U(sourceText, source.id);
+  const candidates = buildCatalog({ ...TEST_SOURCE_TEXTS, [source.id]: sourceText }, { environment: {} });
+  const availableUrl = sourceEntries[0].url;
+  const checkedAt = '2026-12-21T00:00:00.000Z';
+  const checks = candidates.channels.map((channel) => ({
+    url: channel.url,
+    status: channel.url === availableUrl ? 'available' : 'unavailable',
+    reason: channel.url === availableUrl ? 'Respons media awal terjangkau.' : 'Belum lolos pemeriksaan simulasi.',
+    checkedAt,
+    method: 'hls-first-segment',
+  }));
+  const { catalog, report } = separateCatalogByHealth(candidates, checks, { checkedAt });
+
+  assert.deepEqual(catalog.channels.map((channel) => channel.url), [availableUrl]);
+  assert.deepEqual(catalog.channels[0].sources, ['dens-tv']);
+  assert.equal(parseM3U(serializeM3U(catalog)).length, 1);
+  assert.equal(report.unavailable.filter((channel) => channel.sources.includes('dens-tv')).length, sourceEntries.length - 1);
 });
 
 test('parser menangani koma di atribut EXTINF yang dikutip', () => {
