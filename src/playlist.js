@@ -1,5 +1,5 @@
 import { execFile as execFileCallback } from 'node:child_process';
-import { mkdir, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
@@ -17,6 +17,7 @@ export const SOURCE_CONFIG = [
     playlist: 'https://github.com/dhasap/dhanytv/blob/main/dhanytv-ott.m3u',
     apiUrl: 'https://api.github.com/repos/dhasap/dhanytv/contents/dhanytv-ott.m3u?ref=main',
     filter: 'dhanytv',
+    description: 'Playlist OTT-friendly · channel Indonesia',
   },
   {
     id: 'iptv-org',
@@ -25,6 +26,28 @@ export const SOURCE_CONFIG = [
     playlist: 'https://github.com/iptv-org/iptv/blob/master/streams/id.m3u',
     apiUrl: 'https://api.github.com/repos/iptv-org/iptv/contents/streams/id.m3u?ref=master',
     filter: 'country',
+    description: 'Playlist negara Indonesia · streams/id.m3u',
+  },
+  {
+    id: 'tvri-official',
+    name: 'TVRI Official',
+    repository: 'https://tvri.go.id/saluran',
+    playlist: 'https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8',
+    filePath: path.join(PROJECT_ROOT, 'sources/tvri-official.m3u'),
+    filter: 'curated',
+    description: 'HLS resmi · TVRI Sport HD',
+    logoUrl: 'https://tvri.go.id/assets/images/tvrilogo.png',
+    supersedesUrls: ['http://202.150.172.59/TVRISport/index.m3u8'],
+  },
+  {
+    id: 'angel-tv',
+    name: 'Angel TV',
+    repository: 'https://www.angeltv.org/livestream/indonesia',
+    playlist: 'https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8',
+    filePath: path.join(PROJECT_ROOT, 'sources/angel-tv.m3u'),
+    filter: 'curated',
+    description: 'Siaran Angel TV Indonesia · 720p',
+    logoUrl: 'https://www.angeltv.org/assets/css/img/logo.png',
   },
 ];
 
@@ -206,6 +229,9 @@ export function buildCatalog(sourceTexts, options = {}) {
   const generatedAt = options.generatedAt ?? new Date().toISOString();
   const byUrl = new Map();
   const sourceStats = [];
+  const supersededUrls = new Set(
+    SOURCE_CONFIG.flatMap((source) => source.supersedesUrls || []).map(canonicalUrl),
+  );
 
   for (const source of SOURCE_CONFIG) {
     const text = sourceTexts[source.id];
@@ -215,8 +241,9 @@ export function buildCatalog(sourceTexts, options = {}) {
 
     const parsed = parseM3U(text, source.id);
     const matching = parsed.filter((entry) => {
-      if (!isAllowedTransport(entry)) return false;
-      return source.filter === 'country' || isIndonesiaDhanyEntry(entry);
+      const urlKey = canonicalUrl(entry.url);
+      if (!isAllowedTransport(entry) || supersededUrls.has(urlKey)) return false;
+      return source.filter === 'country' || source.filter === 'curated' || isIndonesiaDhanyEntry(entry);
     });
 
     let uniqueForSource = 0;
@@ -241,6 +268,8 @@ export function buildCatalog(sourceTexts, options = {}) {
       name: source.name,
       repository: source.repository,
       playlist: source.playlist,
+      description: source.description || '',
+      logoUrl: source.logoUrl || '',
       parsed: parsed.length,
       matched: matching.length,
       added: uniqueForSource,
@@ -369,6 +398,16 @@ async function fetchGitHubFile(source, environment = process.env) {
   return decodeGitHubFile(await response.json(), source);
 }
 
+async function fetchSourceFile(source, environment = process.env) {
+  if (!source.filePath) return fetchGitHubFile(source, environment);
+
+  try {
+    return await readFile(source.filePath, 'utf8');
+  } catch (error) {
+    throw new Error(`Gagal membaca sumber lokal ${source.name}: ${error.message}`);
+  }
+}
+
 async function atomicWrite(filePath, content) {
   const temporaryPath = `${filePath}.tmp`;
   await writeFile(temporaryPath, content, 'utf8');
@@ -377,7 +416,7 @@ async function atomicWrite(filePath, content) {
 
 export async function refreshPlaylist({ outputDir = PUBLIC_DIR, environment = process.env } = {}) {
   const sourceEntries = await Promise.all(
-    SOURCE_CONFIG.map(async (source) => [source.id, await fetchGitHubFile(source, environment)]),
+    SOURCE_CONFIG.map(async (source) => [source.id, await fetchSourceFile(source, environment)]),
   );
   const sourceTexts = Object.fromEntries(sourceEntries);
   const catalog = buildCatalog(sourceTexts, { environment });

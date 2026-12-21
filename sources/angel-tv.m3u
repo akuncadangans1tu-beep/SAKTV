@@ -1,0 +1,5 @@
+#EXTM3U
+# Source page: https://www.angeltv.org/livestream/indonesia
+# SAKTV indexes the public HLS link; FTA availability is not a blanket redistribution license.
+#EXTINF:-1 tvg-id="AngelTV.in@Indonesia" tvg-name="Angel TV Indonesia" tvg-logo="https://www.angeltv.org/assets/css/img/logo.png" group-title="Religious",Angel TV Indonesia (720p)
+https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8

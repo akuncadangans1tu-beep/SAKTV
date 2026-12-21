@@ -1,8 +1,8 @@
 # SAKTV — Playlist IPTV Indonesia
 
-SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream, menyaring entri DASH/DRM yang tidak cocok untuk playlist umum, menghapus URL duplikat, dan menghasilkan katalog web serta satu file M3U yang bisa dimasukkan ke aplikasi IPTV.
+SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan beberapa stream resmi yang dipilih, menyaring entri DASH/DRM yang tidak cocok untuk playlist umum, menghapus URL duplikat, dan menghasilkan katalog web serta satu file M3U yang bisa dimasukkan ke aplikasi IPTV.
 
-> Proyek ini hanya mengolah metadata dan URL playlist. SAKTV tidak meng-host, mem-proxy, atau mengunduh siaran video. Ketersediaan dan hak atas setiap stream tetap menjadi tanggung jawab sumber/pemiliknya. Gunakan hanya tautan yang boleh Anda akses di wilayah Anda.
+> Proyek ini hanya mengolah metadata dan URL playlist. SAKTV tidak meng-host, mem-proxy, atau mengunduh siaran video. Ketersediaan dan hak atas setiap stream tetap menjadi tanggung jawab sumber/pemiliknya. Status free-to-air tidak otomatis memberi izin redistribusi; gunakan hanya tautan yang boleh Anda akses di wilayah Anda.
 
 ## Sumber data
 
@@ -10,10 +10,12 @@ SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream, menyari
 | --- | --- | --- |
 | [dhasap/dhanytv](https://github.com/dhasap/dhanytv) | `dhanytv-ott.m3u` | Mengambil channel ber-ID Indonesia atau kategori lokal yang dikenali. |
 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | `streams/id.m3u` | Mengambil daftar negara Indonesia. |
+| [TVRI Official](https://tvri.go.id/saluran) | `sources/tvri-official.m3u` | Menggunakan HLS resmi TVRI Sport; menggantikan URL TVRI Sport lama yang timeout. |
+| [Angel TV](https://www.angeltv.org/livestream/indonesia) | `sources/angel-tv.m3u` | Menambahkan tautan HLS untuk siaran Angel TV Indonesia. |
 
-Ikon kartu sumber memakai favicon DhanyTV dari repositorinya dan avatar GitHub resmi milik organisasi iptv-org.
+Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia.
 
-Builder mengambil berkas lewat GitHub Contents API, menggabungkan URL yang sama, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Opsi per-channel yang disediakan sumber (misalnya user-agent/referer) dipertahankan di M3U bila tidak ditandai DRM. SAKTV tidak melakukan pemeriksaan apakah stream sedang aktif.
+Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Opsi per-channel yang disediakan sumber (misalnya user-agent/referer) dipertahankan di M3U bila tidak ditandai DRM. SAKTV tidak melakukan pemeriksaan ketersediaan stream secara otomatis.
 
 ## Mulai lokal
 
