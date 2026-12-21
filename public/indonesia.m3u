@@ -55,10 +55,6 @@ https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 #EXTINF:-1 tvg-id="BatamTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Batam TV (480p) [Not 24/7]
 http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BNChannel.id@SD" group-title="Indonesia" saktv-source="iptv-org",BN Channel (720p)
-#EXTVLCOPT:http-referrer=https://youtv.live/
-https://flv.intechmedia.net/live/ch112.m3u8
-
 #EXTINF:-1 tvg-id="BRTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",BRTV (720p)
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 
@@ -90,6 +86,9 @@ https://v3.siar.us/ficomchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IndonesianaTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Indonesiana.TV (720p)
 #EXTVLCOPT:http-referrer=https://indonesiana.tv/
 https://tvstreamcast.com/indonesiana.m3u8
+
+#EXTINF:-1 tvg-id="JambiTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Jambi TV
+https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 
 #EXTINF:-1 tvg-id="JekTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Jek TV (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
@@ -510,6 +509,10 @@ https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8
 #EXTINF:-1 tvg-id="auto.tvri.jambi" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",TVRI Jambi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
+
+#EXTINF:-1 tvg-id="auto.tvri.lampung" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",TVRI Lampung
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
 
 #EXTINF:-1 tvg-id="TVRI.id" tvg-logo="https://thumbor.prod.vidiocdn.com/F6W__Y0wn_7mFW0cOuz7mi7qjWU=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6441/528cc9.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",TVRI Nasional (HLS - Tanpa DRM)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
