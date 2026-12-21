@@ -79,7 +79,7 @@
             <div class="hero-copy">
               <div class="hero-kicker"><span class="kicker-line"></span> KATALOG IPTV <span class="kicker-separator">/</span> INDONESIA</div>
               <h1 id="hero-title">Semua siaran,<br /><span>dalam satu daftar.</span></h1>
-              <p class="hero-description">Jelajahi link channel Indonesia dari dua sumber publik. Sinkronkan daftar, lalu gunakan playlist M3U di aplikasi IPTV favoritmu.</p>
+              <p class="hero-description" id="hero-description">Status stream akan ditampilkan setelah katalog dimuat.</p>
               <div class="hero-actions">
                 <button class="button button-primary" id="copy-playlist" type="button">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>
@@ -104,9 +104,9 @@
                 </div>
                 <div class="tv-stand"></div>
               </div>
-              <div class="floating-tag tag-channel"><span class="mini-signal"><i></i><i></i><i></i></span><span><b id="hero-stream-count">—</b><small>stream tersedia</small></span></div>
+              <div class="floating-tag tag-channel"><span class="mini-signal"><i></i><i></i><i></i></span><span><b id="hero-stream-count">—</b><small id="hero-stream-label">status diperiksa</small></span></div>
               <div class="floating-tag tag-country"><span class="flag-id" aria-hidden="true"><i></i></span><span><b>Indonesia</b><small>konten lokal</small></span></div>
-              <div class="visual-caption"><span class="caption-dot"></span> DATA DARI 2 SUMBER PUBLIK</div>
+              <div class="visual-caption"><span class="caption-dot"></span> SUMBER PUBLIK &amp; RESMI</div>
             </div>
           </section>
 
@@ -115,7 +115,7 @@
               <div class="stat-top"><span class="stat-icon icon-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg></span><span class="stat-trend"><span class="pulse-dot"></span> TERKUMPUL</span></div>
               <div class="stat-value" id="stat-streams">—</div>
               <div class="stat-label">Link stream</div>
-              <div class="stat-foot"><span class="stat-foot-dot"></span> Gabungan dari seluruh sumber</div>
+              <div class="stat-foot"><span class="stat-foot-dot"></span><span id="stat-streams-foot">Memuat status pemeriksaan</span></div>
             </article>
             <article class="stat-card">
               <div class="stat-top"><span class="stat-icon icon-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20v-1.5a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4V20M16 5.3a3.5 3.5 0 0 1 0 6.5M18 14.7a4 4 0 0 1 3 3.8V20"/></svg></span><span class="stat-trend">CHANNEL</span></div>
@@ -167,7 +167,7 @@
               <div>
                 <div class="section-kicker">BROWSE CHANNEL</div>
                 <h2 id="catalog-title">Katalog channel</h2>
-                <p>Temukan stream yang kamu cari dan salin link-nya.</p>
+                <p><span id="catalog-health-note">Memuat status pemeriksaan stream.</span> <a class="health-report-link" id="health-report-link" href="./health-report.json" hidden>Lihat hasil tes semua kandidat</a>.</p>
               </div>
               <button class="button button-outline refresh-button" id="refresh-button" type="button">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18 6l2 2M4 16l2 2a7 7 0 0 0 12.4-3"/></svg>

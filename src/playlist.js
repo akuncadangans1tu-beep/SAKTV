@@ -3,6 +3,12 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
+import {
+  checkStreams,
+  DEFAULT_HEALTH_CHECK_CONCURRENCY,
+  DEFAULT_HEALTH_CHECK_TIMEOUT_MS,
+  HEALTH_CHECK_METHOD,
+} from './health-check.js';
 
 const execFile = promisify(execFileCallback);
 
@@ -64,6 +70,7 @@ const INDONESIA_GROUPS = new Set([
 const DRM_OPTION_PATTERN = /(?:license[_-]?type|license[_-]?key|widevine|playready|fairplay|clearkey|drm)/i;
 const CHANNELS_FILE = 'channels.json';
 const PLAYLIST_FILE = 'indonesia.m3u';
+const HEALTH_REPORT_FILE = 'health-report.json';
 
 function splitExtinf(line) {
   const valueStart = line.indexOf(':') + 1;
@@ -414,20 +421,144 @@ async function atomicWrite(filePath, content) {
   await rename(temporaryPath, filePath);
 }
 
-export async function refreshPlaylist({ outputDir = PUBLIC_DIR, environment = process.env } = {}) {
-  const sourceEntries = await Promise.all(
-    SOURCE_CONFIG.map(async (source) => [source.id, await fetchSourceFile(source, environment)]),
+function channelStats(channels) {
+  const identities = new Set(channels.map((channel) => channel.identity));
+  const categories = uniqueValues(channels.map((channel) => channel.group)).sort((a, b) =>
+    a.localeCompare(b, 'id', { sensitivity: 'base' }),
   );
-  const sourceTexts = Object.fromEntries(sourceEntries);
-  const catalog = buildCatalog(sourceTexts, { environment });
+
+  return {
+    stats: {
+      streams: channels.length,
+      channels: identities.size,
+      categories: categories.length,
+    },
+    categories,
+  };
+}
+
+function healthRecord(channel, result, status, checkedAt) {
+  return {
+    id: channel.id,
+    name: channel.name,
+    tvgId: channel.tvgId,
+    group: channel.group,
+    url: channel.url,
+    sources: channel.sources,
+    sourceNames: channel.sourceNames,
+    status,
+    reason: result?.reason || (status === 'unavailable' ? 'Hasil pemeriksaan tidak tersedia; stream tidak dimasukkan.' : ''),
+    checkedAt: result?.checkedAt || checkedAt,
+    method: result?.method || '',
+    httpStatus: result?.httpStatus ?? null,
+    requestCount: result?.requestCount ?? 0,
+  };
+}
+
+export function separateCatalogByHealth(catalog, checkResults, { checkedAt = new Date().toISOString() } = {}) {
+  const results = Array.isArray(checkResults) ? checkResults : [];
+  const resultsByUrl = new Map();
+  for (const result of results) {
+    if (typeof result?.url === 'string') resultsByUrl.set(canonicalUrl(result.url), result);
+  }
+
+  const availableChannels = [];
+  const available = [];
+  const unavailable = [];
+
+  for (const channel of catalog.channels) {
+    const result = resultsByUrl.get(canonicalUrl(channel.url));
+    const status = result?.status === 'available' ? 'available' : 'unavailable';
+    const record = healthRecord(channel, result, status, checkedAt);
+
+    if (status === 'available') {
+      availableChannels.push({
+        ...channel,
+        health: {
+          status,
+          checkedAt: record.checkedAt,
+          method: record.method,
+          httpStatus: record.httpStatus,
+        },
+      });
+      available.push(record);
+    } else {
+      unavailable.push(record);
+    }
+  }
+
+  const { stats, categories } = channelStats(availableChannels);
+  const sources = catalog.sources.map((source) => ({
+    ...source,
+    available: availableChannels.filter((channel) => channel.sources.includes(source.id)).length,
+    unavailable: unavailable.filter((channel) => channel.sources.includes(source.id)).length,
+  }));
+  const checkedCount = catalog.channels.filter((channel) => resultsByUrl.has(canonicalUrl(channel.url))).length;
+  const healthCheck = {
+    checkedAt,
+    method: HEALTH_CHECK_METHOD,
+    candidates: catalog.channels.length,
+    checked: checkedCount,
+    available: available.length,
+    unavailable: unavailable.length,
+  };
+  const filteredCatalog = {
+    ...catalog,
+    sources,
+    stats,
+    categories,
+    channels: availableChannels,
+    healthCheck,
+  };
+  const report = {
+    generatedAt: catalog.generatedAt,
+    checkedAt,
+    method: HEALTH_CHECK_METHOD,
+    summary: {
+      candidates: catalog.channels.length,
+      checked: healthCheck.checked,
+      available: available.length,
+      unavailable: unavailable.length,
+      missingResults: unavailable.filter((channel) => !resultsByUrl.has(canonicalUrl(channel.url))).length,
+      availabilityPercent: catalog.channels.length
+        ? Math.round((available.length / catalog.channels.length) * 100)
+        : 0,
+    },
+    available,
+    unavailable,
+  };
+
+  return { catalog: filteredCatalog, report };
+}
+
+export async function refreshPlaylist({
+  outputDir = PUBLIC_DIR,
+  environment = process.env,
+  sourceTexts: suppliedSourceTexts,
+  healthChecker = checkStreams,
+  healthCheckOptions = {},
+} = {}) {
+  const sourceTexts = suppliedSourceTexts || Object.fromEntries(await Promise.all(
+    SOURCE_CONFIG.map(async (source) => [source.id, await fetchSourceFile(source, environment)]),
+  ));
+  const candidateCatalog = buildCatalog(sourceTexts, { environment });
+  const healthResults = await healthChecker(candidateCatalog.channels, {
+    concurrency: environment.SAKTV_HEALTH_CHECK_CONCURRENCY ?? DEFAULT_HEALTH_CHECK_CONCURRENCY,
+    timeoutMs: environment.SAKTV_HEALTH_CHECK_TIMEOUT_MS ?? DEFAULT_HEALTH_CHECK_TIMEOUT_MS,
+    ...healthCheckOptions,
+  });
+  const checkedAt = new Date().toISOString();
+  const { catalog, report } = separateCatalogByHealth(candidateCatalog, healthResults, { checkedAt });
   const m3u = serializeM3U(catalog);
   const json = `${JSON.stringify(catalog, null, 2)}\n`;
+  const healthJson = `${JSON.stringify(report, null, 2)}\n`;
 
   await mkdir(outputDir, { recursive: true });
   await Promise.all([
     atomicWrite(path.join(outputDir, CHANNELS_FILE), json),
     atomicWrite(path.join(outputDir, PLAYLIST_FILE), m3u),
+    atomicWrite(path.join(outputDir, HEALTH_REPORT_FILE), healthJson),
   ]);
 
-  return { catalog, playlist: m3u };
+  return { catalog, report, playlist: m3u };
 }

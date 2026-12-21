@@ -1,6 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildCatalog, parseM3U, serializeM3U } from '../src/playlist.js';
+import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import {
+  buildCatalog,
+  parseM3U,
+  refreshPlaylist,
+  separateCatalogByHealth,
+  serializeM3U,
+} from '../src/playlist.js';
 
 const DUMMY_URL = 'https://stream.example.test/live.m3u8';
 const SUPERSEDED_TVRI_URL = 'http://202.150.172.59/TVRISport/index.m3u8';
@@ -120,4 +129,74 @@ test('link playlist dapat diturunkan dari environment GitHub Actions', () => {
     environment: { GITHUB_REPOSITORY: 'akun/SAKTV', GITHUB_REF_NAME: 'main' },
   });
   assert.equal(catalog.playlistUrl, 'https://raw.githubusercontent.com/akun/SAKTV/main/public/indonesia.m3u');
+});
+
+test('katalog publik hanya memuat stream yang lolos tes dan laporan memisahkan sisanya', () => {
+  const candidates = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
+  const checkedAt = '2026-12-21T00:00:00.000Z';
+  const checks = candidates.channels.map((channel) => ({
+    url: channel.url,
+    status: channel.url === DUMMY_URL ? 'available' : 'unavailable',
+    reason: channel.url === DUMMY_URL ? 'Byte awal stream langsung terjangkau.' : 'HTTP 403 Forbidden',
+    checkedAt,
+    method: 'direct-stream-bytes',
+    httpStatus: channel.url === DUMMY_URL ? 200 : 403,
+  }));
+  const { catalog, report } = separateCatalogByHealth(candidates, checks, { checkedAt });
+
+  assert.deepEqual(catalog.channels.map((channel) => channel.url), [DUMMY_URL]);
+  assert.equal(catalog.channels[0].health.status, 'available');
+  assert.equal(catalog.stats.streams, 1);
+  assert.equal(catalog.healthCheck.checked, candidates.channels.length);
+  assert.equal(report.summary.available, 1);
+  assert.equal(report.summary.unavailable, candidates.channels.length - 1);
+  assert.equal(report.summary.missingResults, 0);
+  assert.ok(report.unavailable.some((channel) => channel.url === ANGEL_TV_URL));
+  assert.doesNotMatch(serializeM3U(catalog), /ott-balancer\.tvri\.go\.id|janya-digimix/);
+});
+
+test('hasil tes yang hilang diperlakukan sebagai tidak lolos, bukan dianggap tersedia', () => {
+  const candidates = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
+  const { catalog, report } = separateCatalogByHealth(candidates, [{
+    url: DUMMY_URL,
+    status: 'available',
+    reason: 'OK',
+  }]);
+
+  assert.equal(catalog.channels.length, 1);
+  assert.equal(report.summary.missingResults, candidates.channels.length - 1);
+  assert.equal(report.summary.checked, 1);
+  assert.equal(report.unavailable.length, candidates.channels.length - 1);
+});
+
+test('refreshPlaylist menulis M3U dan katalog tersaring bersama laporan health terpisah', async () => {
+  const outputDir = await mkdtemp(path.join(os.tmpdir(), 'saktv-health-test-'));
+  try {
+    const { catalog, report, playlist } = await refreshPlaylist({
+      outputDir,
+      environment: {},
+      sourceTexts: TEST_SOURCE_TEXTS,
+      healthChecker: async (channels) => channels.map((channel) => ({
+        url: channel.url,
+        status: channel.url === DUMMY_URL ? 'available' : 'unavailable',
+        reason: channel.url === DUMMY_URL ? 'Akses teruji.' : 'HTTP 403 Forbidden',
+        checkedAt: '2026-12-21T00:00:00.000Z',
+        method: 'direct-stream-bytes',
+        httpStatus: channel.url === DUMMY_URL ? 200 : 403,
+      })),
+    });
+
+    const savedCatalog = JSON.parse(await readFile(path.join(outputDir, 'channels.json'), 'utf8'));
+    const savedReport = JSON.parse(await readFile(path.join(outputDir, 'health-report.json'), 'utf8'));
+    const savedPlaylist = await readFile(path.join(outputDir, 'indonesia.m3u'), 'utf8');
+
+    assert.equal(catalog.stats.streams, 1);
+    assert.equal(savedCatalog.channels.length, 1);
+    assert.equal(savedReport.summary.unavailable, report.summary.unavailable);
+    assert.equal(savedPlaylist, playlist);
+    assert.equal(parseM3U(savedPlaylist).length, 1);
+    assert.ok(savedReport.unavailable.length > 0);
+  } finally {
+    await rm(outputDir, { recursive: true, force: true });
+  }
 });

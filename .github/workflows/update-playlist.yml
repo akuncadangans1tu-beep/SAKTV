@@ -29,6 +29,7 @@ jobs:
   update:
     name: Refresh playlist data
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -43,20 +44,20 @@ jobs:
       - name: Test playlist builder
         run: npm test
 
-      - name: Fetch upstream playlists and build output
+      - name: Fetch upstream playlists, test streams, and build output
         run: npm run update
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit generated playlist
+      - name: Commit generated catalog, playlist, and report
         run: |
-          if git diff --quiet -- public/channels.json public/indonesia.m3u; then
-            echo "Playlist tidak berubah."
+          if git diff --quiet -- public/channels.json public/indonesia.m3u public/health-report.json; then
+            echo "Playlist dan laporan tes tidak berubah."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/channels.json public/indonesia.m3u
+          git add public/channels.json public/indonesia.m3u public/health-report.json
           git commit -m "chore: update Indonesia playlist"
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
@@ -77,7 +78,7 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload dashboard and playlist
+      - name: Upload dashboard, playlist, and health report
         uses: actions/upload-pages-artifact@v3
         with:
           path: public

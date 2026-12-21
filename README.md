@@ -15,17 +15,19 @@ SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan bebe
 
 Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia.
 
-Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Opsi per-channel yang disediakan sumber (misalnya user-agent/referer) dipertahankan di M3U bila tidak ditandai DRM. SAKTV tidak melakukan pemeriksaan ketersediaan stream secara otomatis.
+Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Sebelum katalog dan M3U dibuat, pemeriksa mengirim permintaan HTTP GET ke setiap kandidat: untuk HLS, ia memeriksa playlist dan mengambil byte awal segmen pertama; untuk stream langsung, ia memeriksa byte awal respons. Header user-agent/referer dari opsi sumber ikut dipakai. Hanya hasil berstatus `available` masuk ke `channels.json` dan `indonesia.m3u`; kegagalan, timeout, serta kandidat tanpa hasil dipisahkan di `health-report.json` dengan alasan pemeriksaan. Laporan ini adalah pemeriksaan akses sesaat, bukan jaminan pemutaran penuh, kualitas siaran, izin redistribusi, atau ketersediaan di semua wilayah.
 
 ## Mulai lokal
 
 Persyaratan: Node.js 20 atau lebih baru. Tidak ada dependency npm eksternal.
 
 ```bash
-npm test       # jalankan tes parser, filter, deduplikasi, dan M3U
-npm run update # ambil playlist terbaru dan buat file di public/
+npm test       # tes parser, filter, pemeriksa HTTP/HLS (dengan respons simulasi), dan M3U
+npm run update # ambil sumber, tes stream, lalu buat katalog/M3U/laporan di public/
 npm start      # jalankan dashboard di http://localhost:4173
 ```
+
+Pemeriksaan berjalan paralel dengan batas (default: 8 koneksi total, maksimal 2 per host, timeout 8 detik per stream). Atur `SAKTV_HEALTH_CHECK_CONCURRENCY` (1–32) atau `SAKTV_HEALTH_CHECK_TIMEOUT_MS` (500–60000) bila perlu. Stream hanya disebut `available` jika respons media awal atau playlist HLS beserta segmen pertamanya berhasil diakses saat tes.
 
 Dashboard menyediakan pencarian, filter kategori/sumber, salin URL per channel, unduh playlist, serta tombol sinkronisasi manual. Tombol sinkronisasi memanggil GitHub API dari server Node; **jangan mengekspos endpoint sinkronisasi ke internet tanpa proteksi**. Jika menjalankan server secara publik, atur token rahasia dan isi token saat diminta UI:
 
@@ -41,6 +43,7 @@ Workflow yang sama membangun dashboard dari folder `public/` dan menerbitkannya 
 
 - **Dashboard:** <https://akuncadangans1tu-beep.github.io/SAKTV/>
 - **M3U di Pages:** <https://akuncadangans1tu-beep.github.io/SAKTV/indonesia.m3u>
+- **Laporan hasil tes:** <https://akuncadangans1tu-beep.github.io/SAKTV/health-report.json>
 - **M3U Raw untuk aplikasi IPTV:** <https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u>
 
 Di dashboard, tombol **Salin link M3U** menyalin URL Raw. File Pages juga bisa dipakai sebagai URL playlist. Masukkan salah satu URL M3U ke fitur **Add Playlist / M3U URL** di player IPTV. Navigasi sidebar memakai halaman terpisah berbasis hash (`#/ringkasan`, `#/katalog`, `#/sumber`) supaya routing tetap cocok dengan GitHub Pages dan tombol back/forward browser.
@@ -56,9 +59,10 @@ Untuk membangun file secara lokal, jalankan `npm run update`. Saat dashboard lok
 | Path | Fungsi |
 | --- | --- |
 | `/` | Dashboard |
-| `/channels.json` atau `/api/data` | Data katalog |
-| `/indonesia.m3u`, `/playlist.m3u`, atau `/api/playlist.m3u` | Playlist M3U |
-| `POST /api/refresh` | Sinkronisasi manual dari upstream |
+| `/channels.json` atau `/api/data` | Katalog yang hanya memuat stream lolos pemeriksaan |
+| `/health-report.json` | Hasil terpisah: stream tersedia dan stream gagal/tidak teruji, dengan alasan |
+| `/indonesia.m3u`, `/playlist.m3u`, atau `/api/playlist.m3u` | Playlist M3U berisi stream lolos pemeriksaan |
+| `POST /api/refresh` | Sinkronisasi manual dari upstream dan pemeriksaan semua kandidat |
 | `/health` | Health check |
 
 ## Catatan
