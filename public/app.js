@@ -27,6 +27,7 @@ const elements = {
 const SOURCE_NAMES = {
   dhanytv: 'DhanyTV',
   'iptv-org': 'iptv-org',
+  'dens-tv': 'Dens.TV + komunitas',
   'tvri-official': 'TVRI Official',
   'angel-tv': 'Angel TV',
 };
@@ -42,9 +43,27 @@ const SOURCE_PRESENTATION = {
     logoUrl: () => 'https://avatars.githubusercontent.com/u/55937028?v=4',
     fallback: 'IP',
   },
+  'dens-tv': { theme: 'dens', fallback: 'D' },
   'tvri-official': { theme: 'tvri', fallback: 'TVRI' },
   'angel-tv': { theme: 'angel', fallback: 'A' },
 };
+
+const SOURCE_DEFAULTS = [
+  {
+    id: 'dens-tv',
+    name: 'Dens.TV + komunitas',
+    repository: 'https://github.com/m3ulink/m3u/blob/main/denstv.m3u',
+    description: 'Kandidat komunitas; menunggu pemeriksaan pada refresh katalog.',
+  },
+];
+
+function sourcesForCatalog(catalog) {
+  const sources = Array.isArray(catalog.sources) ? [...catalog.sources] : [];
+  for (const fallback of SOURCE_DEFAULTS) {
+    if (!sources.some((source) => source.id === fallback.id)) sources.push(fallback);
+  }
+  return sources;
+}
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({
@@ -134,6 +153,7 @@ function fillSummary(catalog) {
   const stats = catalog.stats || {};
   const healthCheck = catalog.healthCheck;
   const hasHealthCheck = Number.isInteger(healthCheck?.available) && Number.isInteger(healthCheck?.unavailable);
+  const sourceCount = sourcesForCatalog(catalog).length;
   document.querySelector('#stat-streams').textContent = formatNumber(stats.streams);
   document.querySelector('#stat-channels').textContent = formatNumber(stats.channels);
   document.querySelector('#stat-categories').textContent = formatNumber(stats.categories);
@@ -151,7 +171,7 @@ function fillSummary(catalog) {
   document.querySelector('#health-report-link').hidden = !hasHealthCheck;
   document.querySelector('#nav-count').textContent = formatNumber(stats.channels);
   document.querySelector('#overview-channel-count').textContent = `${formatNumber(stats.channels)} channel`;
-  document.querySelector('#overview-source-count').textContent = `${catalog.sources?.length || 0} sumber`;
+  document.querySelector('#overview-source-count').textContent = `${sourceCount} sumber`;
   document.querySelector('#stat-updated').textContent = formatDate(healthCheck?.checkedAt || catalog.generatedAt);
   if (hasHealthCheck) {
     document.querySelector('#source-health').textContent = `${formatNumber(healthCheck.available)} lolos · ${formatNumber(healthCheck.unavailable)} dipisahkan`;
@@ -161,7 +181,7 @@ function fillSummary(catalog) {
     document.querySelector('#sidebar-status').textContent = `${formatNumber(stats.channels)} channel`;
   }
   document.querySelector('#all-count').textContent = formatNumber(stats.streams);
-  document.querySelector('#sources-live-label').textContent = `${catalog.sources?.length || 0} sumber aktif`;
+  document.querySelector('#sources-live-label').textContent = `${sourceCount} sumber terkonfigurasi`;
   document.querySelector('#today-label').textContent = new Intl.DateTimeFormat('id-ID', {
     weekday: 'short', day: 'numeric', month: 'short',
   }).format(new Date());
@@ -268,7 +288,7 @@ function renderChannels() {
 
 function renderSources(catalog) {
   const host = document.querySelector('#source-cards');
-  host.innerHTML = (catalog.sources || []).map((source) => {
+  host.innerHTML = sourcesForCatalog(catalog).map((source) => {
     const name = source.name || SOURCE_NAMES[source.id] || source.id;
     const presentation = SOURCE_PRESENTATION[source.id] || { theme: 'other', fallback: initialsFor(name) };
     const logoUrl = safeHttpUrl(source.logoUrl)
@@ -283,15 +303,23 @@ function renderSources(catalog) {
       ? `<a class="source-link" href="${escapeHtml(repositoryUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Buka halaman sumber ${escapeHtml(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a>`
       : '';
     const description = source.description || 'Playlist publik · sumber channel Indonesia';
-    const linkSummary = Number.isInteger(source.available)
+    const hasSourceHealth = Number.isInteger(source.available) && Number.isInteger(source.unavailable);
+    const linkSummary = hasSourceHealth
       ? `${formatNumber(source.available)} lolos · ${formatNumber(source.unavailable)} dipisahkan`
-      : `${formatNumber(source.matched)} link cocok`;
+      : Number.isInteger(source.matched)
+        ? `${formatNumber(source.matched)} kandidat · belum diuji`
+        : 'Belum ada hasil tes';
+    const sourceStatus = hasSourceHealth ? 'Terhubung' : 'Menunggu tes';
+    const sourceStatusClass = hasSourceHealth ? '' : ' pending';
+    const checkedAt = hasSourceHealth
+      ? formatDate(catalog.healthCheck?.checkedAt || catalog.generatedAt, true)
+      : 'Belum diuji';
     return `<article class="source-card">
       <div class="${logoClass}" aria-hidden="true">${logoMarkup}<span class="source-logo-fallback">${escapeHtml(fallback)}</span></div>
       <div class="source-info">
-        <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-active">Terhubung</span></div>
+        <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-active${sourceStatusClass}">${sourceStatus}</span></div>
         <div class="source-description">${escapeHtml(description)}</div>
-        <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${linkSummary}</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${formatDate(catalog.healthCheck?.checkedAt || catalog.generatedAt, true)}</span></div>
+        <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${linkSummary}</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${escapeHtml(checkedAt)}</span></div>
       </div>
       ${sourceLink}
     </article>`;

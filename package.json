@@ -11,6 +11,7 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "update": "node scripts/update-playlist.js",
+    "capture:dens": "node scripts/capture-dens-urls.js",
     "test": "node --test"
   }
 }

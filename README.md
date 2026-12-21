@@ -1,6 +1,6 @@
 # SAKTV — Playlist IPTV Indonesia
 
-SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan beberapa stream resmi yang dipilih, menyaring entri DASH/DRM yang tidak cocok untuk playlist umum, menghapus URL duplikat, dan menghasilkan katalog web serta satu file M3U yang bisa dimasukkan ke aplikasi IPTV.
+SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan beberapa sumber pilihan, termasuk kandidat komunitas Dens.TV, menyaring entri DASH/DRM yang tidak cocok untuk playlist umum, menghapus URL duplikat, dan menghasilkan katalog web serta satu file M3U yang bisa dimasukkan ke aplikasi IPTV.
 
 > Proyek ini hanya mengolah metadata dan URL playlist. SAKTV tidak meng-host, mem-proxy, atau mengunduh siaran video. Ketersediaan dan hak atas setiap stream tetap menjadi tanggung jawab sumber/pemiliknya. Status free-to-air tidak otomatis memberi izin redistribusi; gunakan hanya tautan yang boleh Anda akses di wilayah Anda.
 
@@ -10,10 +10,23 @@ SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan bebe
 | --- | --- | --- |
 | [dhasap/dhanytv](https://github.com/dhasap/dhanytv) | `dhanytv-ott.m3u` | Mengambil channel ber-ID Indonesia atau kategori lokal yang dikenali. |
 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | `streams/id.m3u` | Mengambil daftar negara Indonesia. |
+| Dens.TV + komunitas | `sources/dens-tv.m3u` | Kandidat kanal in-house dari [playlist komunitas m3ulink](https://github.com/m3ulink/m3u/blob/main/denstv.m3u) dan daftar [Dens.TV Free Streaming](https://www.dens.tv/tv-free-streaming), ditambah URL hasil tangkapan browser. Tidak ditemukan feed M3U resmi untuk redistribusi; izin penggunaan ulang tidak diverifikasi. |
 | [TVRI Official](https://tvri.go.id/saluran) | `sources/tvri-official.m3u` | Menggunakan HLS resmi TVRI Sport; menggantikan URL TVRI Sport lama yang timeout. |
 | [Angel TV](https://www.angeltv.org/livestream/indonesia) | `sources/angel-tv.m3u` | Menambahkan tautan HLS untuk siaran Angel TV Indonesia. |
 
-Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia.
+Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia. Lima URL awal pada `sources/dens-tv.m3u` adalah snapshot kandidat kanal in-house dari komunitas; nilai Referer/User-Agent awal juga berasal dari playlist komunitas, bukan hasil tangkapan atau verifikasi kami. Dens.TV tampil sebagai kandidat komunitas dan menunggu hasil pemeriksaan berikutnya; status ini tidak menyatakan bahwa feed atau hak redistribusi telah disahkan.
+
+### Menangkap URL HLS Dens.TV dari browser
+
+Untuk menambah URL yang benar-benar diminta oleh player, buka kanal gratis yang dapat Anda akses secara sah di situs/aplikasi web Dens.TV. Di Chrome/Chromium, buka **DevTools → Network**, aktifkan **Preserve log**, mulai playback, lalu pilih **Save all as HAR with content**. Impor file lokalnya:
+
+```bash
+npm run capture:dens -- ./dens-capture.har
+```
+
+Tool `scripts/capture-dens-urls.js` mengekstrak hanya permintaan GET HTTPS ke manifest `.m3u8` pada host `*.dens.tv`, lalu mengambil nilai `Referer` dan `User-Agent` dari request HAR dan menggabungkannya dengan kandidat komunitas dalam `sources/dens-tv.m3u`. URL tanpa kedua header itu, URL dengan parameter credential/token, dan `userid` selain nilai umum `lite`/`web` dilewati. Query pada Referer dihapus; cookie, Authorization, serta header lain tidak disalin. Tool ini tidak menjalankan login, tidak mengambil stream sendiri, dan tidak melewati DRM atau paywall.
+
+HAR dapat memuat cookie/token sesi meskipun tool tidak menyalinnya: simpan file HAR hanya secara lokal, jangan unggah atau commit, dan hapus setelah digunakan. Periksa URL/query hasil gabungan sebelum commit karena parameter tertentu bisa bersifat sementara. Tangkapan browser maupun URL dari playlist komunitas tetap hanya kandidat; jalankan `npm run update` agar semuanya melewati pemeriksaan availability sebelum masuk katalog/M3U. Pemeriksaan yang gagal/timeout hanya menyatakan akses gagal pada saat tes, bukan bukti bahwa stream pasti mati.
 
 Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Sebelum katalog dan M3U dibuat, pemeriksa mengirim permintaan HTTP GET ke setiap kandidat: untuk HLS, ia memeriksa playlist dan mengambil byte awal segmen pertama; untuk stream langsung, ia memeriksa byte awal respons. Header user-agent/referer dari opsi sumber ikut dipakai. Hanya hasil berstatus `available` masuk ke `channels.json` dan `indonesia.m3u`; kegagalan, timeout, serta kandidat tanpa hasil dipisahkan di `health-report.json` dengan alasan pemeriksaan. Laporan ini adalah pemeriksaan akses sesaat, bukan jaminan pemutaran penuh, kualitas siaran, izin redistribusi, atau ketersediaan di semua wilayah.
 
@@ -22,7 +35,7 @@ Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pi
 Persyaratan: Node.js 20 atau lebih baru. Tidak ada dependency npm eksternal.
 
 ```bash
-npm test       # tes parser, filter, pemeriksa HTTP/HLS (dengan respons simulasi), dan M3U
+npm test       # tes parser, capture HAR, filter, pemeriksa HTTP/HLS (respons simulasi), dan M3U
 npm run update # ambil sumber, tes stream, lalu buat katalog/M3U/laporan di public/
 npm start      # jalankan dashboard di http://localhost:4173
 ```
