@@ -9,6 +9,7 @@ import {
   DEFAULT_HEALTH_CHECK_TIMEOUT_MS,
   HEALTH_CHECK_METHOD,
 } from './health-check.js';
+import { mergeM3uOptions } from './m3u-options.js';
 
 const execFile = promisify(execFileCallback);
 
@@ -33,6 +34,15 @@ export const SOURCE_CONFIG = [
     apiUrl: 'https://api.github.com/repos/iptv-org/iptv/contents/streams/id.m3u?ref=master',
     filter: 'country',
     description: 'Playlist negara Indonesia · streams/id.m3u',
+  },
+  {
+    id: 'dens-tv',
+    name: 'Dens.TV + komunitas',
+    repository: 'https://github.com/m3ulink/m3u/blob/main/denstv.m3u',
+    playlist: 'https://github.com/m3ulink/m3u/blob/main/denstv.m3u',
+    filePath: path.join(PROJECT_ROOT, 'sources/dens-tv.m3u'),
+    filter: 'curated',
+    description: 'Kandidat komunitas + tangkapan browser; bukan feed resmi Dens.TV',
   },
   {
     id: 'tvri-official',
@@ -259,6 +269,7 @@ export function buildCatalog(sourceTexts, options = {}) {
       const existing = byUrl.get(urlKey);
       if (existing) {
         existing.sources = uniqueValues([...existing.sources, source.id]);
+        existing.options = mergeM3uOptions(existing.options, entry.options);
         continue;
       }
 

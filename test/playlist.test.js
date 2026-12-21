@@ -6,6 +6,7 @@ import path from 'node:path';
 import {
   buildCatalog,
   parseM3U,
+  SOURCE_CONFIG,
   refreshPlaylist,
   separateCatalogByHealth,
   serializeM3U,
@@ -15,6 +16,8 @@ const DUMMY_URL = 'https://stream.example.test/live.m3u8';
 const SUPERSEDED_TVRI_URL = 'http://202.150.172.59/TVRISport/index.m3u8';
 const OFFICIAL_TVRI_URL = 'https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8';
 const ANGEL_TV_URL = 'https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8';
+const SHARED_DENS_URL = 'https://stream.example.test/dens-play.m3u8';
+const DENS_TV_URL = 'https://stream.example.test/dens-food.m3u8';
 
 const DHANY_PLAYLIST = `#EXTM3U
 #EXTINF:-1 tvg-id="SCTV.id" tvg-name="SCTV" tvg-logo="https://logo.example.test/sctv.png" group-title="Indonesia Channels",SCTV HD
@@ -36,6 +39,22 @@ ${DUMMY_URL}
 https://stream.example.test/tvri.m3u8
 #EXTINF:-1 tvg-id="TVRISport.id@SD",TVRI Sport (1080p)
 ${SUPERSEDED_TVRI_URL}
+#EXTINF:-1 tvg-id="DensPlay.id" group-title="Local Channel",DensPlay community
+#EXTVLCOPT:http-user-agent=Old community agent
+#EXTHTTP:{"Referer":"https://old.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Old community agent","X-Client":"keep"}
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://old.dens.tv/|referrer=https://old.dens.tv/|Origin=https://www.dens.tv|User-Agent=Old community agent|X-Client=keep
+${SHARED_DENS_URL}
+`;
+
+const DENS_TV_PLAYLIST = `#EXTM3U
+#EXTINF:-1 tvg-name="DensPlay" group-title="Entertainment",DensPlay
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Captured Dens browser agent
+${SHARED_DENS_URL}
+#EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-name="Dens Food Channel" group-title="Lifestyle",Dens Food Channel
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Captured Dens browser agent
+${DENS_TV_URL}
 `;
 
 const TVRI_OFFICIAL_PLAYLIST = `#EXTM3U
@@ -51,6 +70,7 @@ ${ANGEL_TV_URL}
 const TEST_SOURCE_TEXTS = {
   dhanytv: DHANY_PLAYLIST,
   'iptv-org': IPTV_ORG_PLAYLIST,
+  'dens-tv': DENS_TV_PLAYLIST,
   'tvri-official': TVRI_OFFICIAL_PLAYLIST,
   'angel-tv': ANGEL_TV_PLAYLIST,
 };
@@ -63,6 +83,25 @@ test('parseM3U mempertahankan nama, atribut dan opsi channel', () => {
   assert.equal(channel.group, 'Indonesia Channels');
   assert.deepEqual(channel.options, ['#EXTVLCOPT:http-user-agent=Test Player']);
   assert.equal(channel.sourceId, 'dhanytv');
+});
+
+test('sumber lokal Dens.TV berisi kandidat HTTPS beserta Referer dan User-Agent', async () => {
+  const source = SOURCE_CONFIG.find((item) => item.id === 'dens-tv');
+  assert.ok(source);
+  assert.equal(source.filter, 'curated');
+  assert.match(source.description, /bukan feed resmi/i);
+
+  const sourceText = await readFile(source.filePath, 'utf8');
+  const entries = parseM3U(sourceText, source.id);
+  assert.equal(entries.length, 5);
+  const catalog = buildCatalog({ ...TEST_SOURCE_TEXTS, [source.id]: sourceText }, { environment: {} });
+  assert.equal(catalog.channels.filter((channel) => channel.sources.includes(source.id)).length, 5);
+  for (const entry of entries) {
+    assert.equal(new URL(entry.url).protocol, 'https:');
+    assert.ok(new URL(entry.url).hostname === 'dens.tv' || new URL(entry.url).hostname.endsWith('.dens.tv'));
+    assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-referrer=https://')));
+    assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-user-agent=')));
+  }
 });
 
 test('parser menangani koma di atribut EXTINF yang dikutip', () => {
@@ -109,6 +148,21 @@ test('katalog memakai TVRI resmi, menekan URL lama, dan menambahkan Angel TV', (
   assert.equal(angelTv.group, 'Religious');
 });
 
+test('katalog menggabungkan kandidat Dens.TV dan memakai header tangkapan saat URL berulang', () => {
+  const catalog = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
+  const shared = catalog.channels.find((channel) => channel.url === SHARED_DENS_URL);
+  const densFood = catalog.channels.find((channel) => channel.url === DENS_TV_URL);
+
+  assert.deepEqual(shared.sources, ['iptv-org', 'dens-tv']);
+  assert.equal(shared.options.includes('#EXTVLCOPT:http-referrer=https://www.dens.tv/'), true);
+  assert.equal(shared.options.includes('#EXTVLCOPT:http-user-agent=Captured Dens browser agent'), true);
+  assert.equal(shared.options.some((option) => option.includes('Old community agent') || option.includes('old.dens.tv')), false);
+  assert.equal(shared.options.includes('#EXTHTTP:{"Origin":"https://www.dens.tv","X-Client":"keep"}'), true);
+  assert.equal(shared.options.includes('#KODIPROP:inputstream.adaptive.stream_headers=Origin=https://www.dens.tv|X-Client=keep'), true);
+  assert.deepEqual(densFood.sources, ['dens-tv']);
+  assert.equal(densFood.name, 'Dens Food Channel');
+});
+
 test('M3U hasil gabungan valid dan menambahkan kategori serta asal sumber', () => {
   const catalog = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
   const output = serializeM3U(catalog);
@@ -129,6 +183,27 @@ test('link playlist dapat diturunkan dari environment GitHub Actions', () => {
     environment: { GITHUB_REPOSITORY: 'akun/SAKTV', GITHUB_REF_NAME: 'main' },
   });
   assert.equal(catalog.playlistUrl, 'https://raw.githubusercontent.com/akun/SAKTV/main/public/indonesia.m3u');
+});
+
+test('M3U memuat kandidat Dens.TV hanya setelah hasil checker menyatakan available', () => {
+  const candidates = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
+  const checks = candidates.channels.map((channel) => ({
+    url: channel.url,
+    status: channel.url === SHARED_DENS_URL ? 'available' : 'unavailable',
+    reason: channel.url === SHARED_DENS_URL ? 'Respons HLS awal terjangkau.' : 'Tidak lolos pada pemeriksaan simulasi.',
+    checkedAt: '2026-12-21T00:00:00.000Z',
+    method: 'direct-stream-bytes',
+  }));
+  const { catalog, report } = separateCatalogByHealth(candidates, checks, { checkedAt: '2026-12-21T00:00:00.000Z' });
+  const output = serializeM3U(catalog);
+
+  assert.deepEqual(catalog.channels.map((channel) => channel.url), [SHARED_DENS_URL]);
+  assert.deepEqual(catalog.channels[0].sources, ['iptv-org', 'dens-tv']);
+  assert.ok(output.includes(SHARED_DENS_URL));
+  assert.ok(output.includes('#EXTVLCOPT:http-referrer=https://www.dens.tv/'));
+  assert.ok(output.includes('#EXTVLCOPT:http-user-agent=Captured Dens browser agent'));
+  assert.equal(output.includes(DENS_TV_URL), false);
+  assert.ok(report.unavailable.some((channel) => channel.url === DENS_TV_URL));
 });
 
 test('katalog publik hanya memuat stream yang lolos tes dan laporan memisahkan sisanya', () => {
@@ -152,7 +227,9 @@ test('katalog publik hanya memuat stream yang lolos tes dan laporan memisahkan s
   assert.equal(report.summary.unavailable, candidates.channels.length - 1);
   assert.equal(report.summary.missingResults, 0);
   assert.ok(report.unavailable.some((channel) => channel.url === ANGEL_TV_URL));
-  assert.doesNotMatch(serializeM3U(catalog), /ott-balancer\.tvri\.go\.id|janya-digimix/);
+  assert.ok(report.unavailable.some((channel) => channel.url === DENS_TV_URL));
+  assert.equal(catalog.channels.some((channel) => channel.url === DENS_TV_URL), false);
+  assert.doesNotMatch(serializeM3U(catalog), /ott-balancer\.tvri\.go\.id|janya-digimix|dens-food\.m3u8/);
 });
 
 test('hasil tes yang hilang diperlakukan sebagai tidak lolos, bukan dianggap tersedia', () => {
