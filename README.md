@@ -31,25 +31,21 @@ REFRESH_TOKEN="token-panjang-dan-acak" npm start
 
 `PORT` dan `HOST` juga dapat diatur lewat environment. Default server mengikat `0.0.0.0` agar bisa digunakan di container/preview.
 
-## Hasil dan link playlist
+## GitHub Pages & link playlist
 
-- `public/index.html` — dashboard katalog.
-- `public/channels.json` — metadata channel dan ringkasan sumber.
-- `public/indonesia.m3u` — playlist gabungan untuk TiviMate, VLC, Kodi, dan player M3U lain.
+Workflow yang sama membangun dashboard dari folder `public/` dan menerbitkannya lewat GitHub Pages setelah update berhasil. URL proyek:
 
-Jalankan `npm run update` untuk membangun/menyegarkan file tersebut. Saat dashboard berjalan, tombol **Salin link M3U** menyalin URL `indonesia.m3u` yang dapat dijangkau dari host dashboard. Setelah file di-commit ke GitHub, URL langsungnya berbentuk:
+- **Dashboard:** <https://akuncadangans1tu-beep.github.io/SAKTV/>
+- **M3U di Pages:** <https://akuncadangans1tu-beep.github.io/SAKTV/indonesia.m3u>
+- **M3U Raw untuk aplikasi IPTV:** <https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u>
 
-```text
-https://raw.githubusercontent.com/OWNER/REPOSITORY/BRANCH/public/indonesia.m3u
-```
+Di dashboard, tombol **Salin link M3U** menyalin URL Raw. File Pages juga bisa dipakai sebagai URL playlist. Masukkan salah satu URL M3U ke fitur **Add Playlist / M3U URL** di player IPTV.
 
-Di GitHub Actions, URL ini juga ditampilkan sebagai output langkah pembaruan.
+Workflow [Update and deploy SAKTV](.github/workflows/update-playlist.yml) berjalan setiap hari pukul 04:17 UTC, atau manual lewat **Actions → Update and deploy SAKTV → Run workflow**. Workflow menjalankan tes, memperbarui `public/channels.json` dan `public/indonesia.m3u`, lalu menerbitkan isi folder `public/` ke Pages. Link Raw di atas stabil selama repo dan branch `main` tetap sama.
 
-## Pembaruan otomatis
+Jika deployment pertama kali gagal karena Pages belum diaktifkan, buka **Settings → Pages → Build and deployment**, pilih **Source: GitHub Actions**, lalu jalankan ulang workflow. Pastikan juga **Settings → Actions → General → Workflow permissions** mengizinkan `contents: write`; workflow menggunakan `GITHUB_TOKEN` bawaan dan tidak memerlukan token pribadi.
 
-Workflow [Update Indonesia playlist](.github/workflows/update-playlist.yml) dapat dijalankan manual melalui **Actions → Update Indonesia playlist → Run workflow**, dan terjadwal setiap hari pukul 04:17 UTC. Workflow menjalankan tes, mengambil ulang dua sumber, lalu membuat commit hanya pada file hasil di `public/`.
-
-Pastikan **Settings → Actions → General → Workflow permissions** mengizinkan workflow menulis konten repository (`contents: write`). Workflow memakai `GITHUB_TOKEN` bawaan GitHub; tidak perlu menambahkan token pribadi. File playlist dapat disajikan langsung dari GitHub Raw, atau dari static hosting yang Anda pilih.
+Untuk membangun file secara lokal, jalankan `npm run update`. Saat dashboard lokal berjalan, tombol salin menggunakan URL M3U dari host lokal tersebut.
 
 ## Endpoint server lokal
 
