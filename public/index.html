@@ -22,16 +22,16 @@
 
         <div class="side-label">WORKSPACE</div>
         <nav class="side-nav">
-          <a class="nav-link active" href="#beranda">
+          <a class="nav-link active" href="#/ringkasan" data-route="ringkasan" aria-current="page">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>
             <span>Ringkasan</span>
           </a>
-          <a class="nav-link" href="#katalog">
+          <a class="nav-link" href="#/katalog" data-route="katalog">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h.01M11 9h6M7 14h10"/></svg>
             <span>Katalog channel</span>
             <span class="nav-count" id="nav-count">—</span>
           </a>
-          <a class="nav-link" href="#sumber">
+          <a class="nav-link" href="#/sumber" data-route="sumber">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.5 15M15.5 7.5 13.5 15M9 6h6"/></svg>
             <span>Sumber data</span>
           </a>
@@ -58,12 +58,12 @@
 
       <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
-      <main class="main-content" id="beranda">
+      <main class="main-content">
         <header class="topbar">
           <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
           </button>
-          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong>IPTV Indonesia</strong></div>
+          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong id="breadcrumb-title">Ringkasan</strong></div>
           <div class="topbar-right">
             <span class="status-chip"><span class="pulse-dot"></span><span>LINK PUBLIK</span></span>
             <span class="topbar-divider"></span>
@@ -72,7 +72,8 @@
         </header>
 
         <div class="page-wrap">
-          <section class="hero-card" aria-labelledby="hero-title">
+          <div class="page-view is-active" data-page="ringkasan" aria-hidden="false">
+            <section class="hero-card" aria-labelledby="hero-title">
             <div class="hero-glow hero-glow-one"></div>
             <div class="hero-glow hero-glow-two"></div>
             <div class="hero-copy">
@@ -136,6 +137,31 @@
             </article>
           </section>
 
+          <section class="overview-shortcuts" aria-label="Navigasi cepat">
+            <div class="overview-shortcuts-heading">
+              <div>
+                <div class="section-kicker">NAVIGASI CEPAT</div>
+                <h2>Mulai jelajahi</h2>
+              </div>
+            </div>
+            <div class="overview-route-grid">
+              <a class="overview-route-card" href="#/katalog">
+                <span class="overview-route-icon route-icon-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h.01M11 9h6M7 14h10"/></svg></span>
+                <span class="overview-route-copy"><strong>Katalog channel</strong><small>Cari dan salin link stream</small></span>
+                <span class="overview-route-count" id="overview-channel-count">—</span>
+                <svg class="overview-route-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </a>
+              <a class="overview-route-card" href="#/sumber">
+                <span class="overview-route-icon route-icon-violet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.5 15M15.5 7.5 13.5 15M9 6h6"/></svg></span>
+                <span class="overview-route-copy"><strong>Sumber data</strong><small>Lihat asal dan jumlah link</small></span>
+                <span class="overview-route-count" id="overview-source-count">—</span>
+                <svg class="overview-route-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </a>
+            </div>
+          </section>
+          </div>
+
+          <div class="page-view" data-page="katalog" aria-hidden="true">
           <section class="catalog-section" id="katalog" aria-labelledby="catalog-title">
             <div class="section-heading">
               <div>
@@ -185,7 +211,9 @@
               </div>
             </div>
           </section>
+          </div>
 
+          <div class="page-view" data-page="sumber" aria-hidden="true">
           <section class="sources-section" id="sumber" aria-labelledby="sources-title">
             <div class="section-heading sources-heading">
               <div>
@@ -199,6 +227,7 @@
               <article class="source-card source-card-loading"><span class="spinner"></span><span>Memuat metadata sumber…</span></article>
             </div>
           </section>
+          </div>
 
           <footer class="page-footer">
             <div class="footer-brand"><span class="footer-brand-mark">S</span><span>SAKTV <small>Indonesia</small></span></div>
