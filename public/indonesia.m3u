@@ -415,9 +415,6 @@ https://ssv1.dpr.go.id/golive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@HD" group-title="Indonesia" saktv-source="iptv-org",TVRI (1080p)
 http://202.150.172.59/TVRI/index.m3u8
 
-#EXTINF:-1 tvg-id="TVRISport.id@SD" group-title="Indonesia" saktv-source="iptv-org",TVRI Sport (1080p)
-http://202.150.172.59/TVRISport/index.m3u8
-
 #EXTINF:-1 tvg-id="TVRI.id@Yogyakarta" group-title="Indonesia" saktv-source="iptv-org",TVRI Yogyakarta (720p)
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 
@@ -1010,6 +1007,9 @@ https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 #EXTINF:-1 tvg-id="ada.tv" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Religious" saktv-source="DhanyTV",ADA TV (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AngelTV.in@Indonesia" tvg-name="Angel TV Indonesia" tvg-logo="https://www.angeltv.org/assets/css/img/logo.png" group-title="Religious" saktv-source="Angel TV",Angel TV Indonesia (720p)
+https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
+
 #EXTINF:-1 tvg-id="EWTN" tvg-logo="https://i.tracxn.com/logo/company/cdcdssdg_1584952615093.png" group-title="Religious" saktv-source="DhanyTV",EWTN
 https://astatv.karaa.web.id/api/s/374.m3u8
 
@@ -1037,6 +1037,9 @@ https://dsgtq5sngxkde.cloudfront.net/ss2/1024.m3u8
 
 #EXTINF:-1 tvg-id="SPOTV2.id" group-title="Sports" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv2.png" saktv-source="DhanyTV",SPOTV 2 (Vision+)
 https://dsgtq5sngxkde.cloudfront.net/spotv2/1024.m3u8
+
+#EXTINF:-1 tvg-id="TVRISport.id@SD" tvg-name="TVRI Sport" tvg-logo="https://tvri.go.id/assets/images/tvrilogo.png" group-title="Sports" saktv-source="TVRI Official",TVRI Sport HD
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 
 #EXTINF:-1 tvg-id="591" tvg-name="TVRI Ambon" tvg-logo="https://astatv.karaa.web.id/api/lg?t=gJhQspZbJnGGZw86PmOTwQ580-e2B1iJmEx_tYifdiO4O588cdtOU7kbf2TiXNRjEYA37RKZz30pn1LnQr74dZKNJMKBxAfx43s8zKIlkQYVBv7COG73tZRL777tCenUTDiZlwXqhustSmLaP8wL2WReldvOQeEm33sEMnT2dAPBnTl6UfzegrZztfNmf4g2TUEi9ORuGaOqOpR4w2URgFCtjQpJhtuBIgDH578ZtvM" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Ambon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0

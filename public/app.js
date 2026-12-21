@@ -27,6 +27,23 @@ const elements = {
 const SOURCE_NAMES = {
   dhanytv: 'DhanyTV',
   'iptv-org': 'iptv-org',
+  'tvri-official': 'TVRI Official',
+  'angel-tv': 'Angel TV',
+};
+
+const SOURCE_PRESENTATION = {
+  dhanytv: {
+    theme: 'dhany',
+    logoUrl: () => new URL('./assets/dhanytv-favicon.png', document.baseURI).href,
+    fallback: 'D',
+  },
+  'iptv-org': {
+    theme: 'iptv',
+    logoUrl: () => 'https://avatars.githubusercontent.com/u/55937028?v=4',
+    fallback: 'IP',
+  },
+  'tvri-official': { theme: 'tvri', fallback: 'TVRI' },
+  'angel-tv': { theme: 'angel', fallback: 'A' },
 };
 
 function escapeHtml(value) {
@@ -149,9 +166,8 @@ function fillCategoryFilter(catalog) {
 
 function sourceBadge(sourceId) {
   const sourceName = SOURCE_NAMES[sourceId] || sourceId;
-  const typeClass = sourceId === 'iptv-org' ? 'iptv' : '';
-  const dotClass = sourceId === 'iptv-org' ? 'dot-iptv' : 'dot-dhany';
-  return `<span class="source-badge ${typeClass}"><i class="source-dot ${dotClass}"></i>${escapeHtml(sourceName)}</span>`;
+  const theme = SOURCE_PRESENTATION[sourceId]?.theme || 'other';
+  return `<span class="source-badge ${theme}"><i class="source-dot dot-${theme}"></i>${escapeHtml(sourceName)}</span>`;
 }
 
 function channelRow(channel) {
@@ -236,22 +252,24 @@ function renderSources(catalog) {
   const host = document.querySelector('#source-cards');
   host.innerHTML = (catalog.sources || []).map((source) => {
     const name = source.name || SOURCE_NAMES[source.id] || source.id;
-    const isIptvOrg = source.id === 'iptv-org';
-    const logoClass = isIptvOrg ? 'source-logo iptv-logo' : 'source-logo dhany-logo';
-    const logoText = isIptvOrg ? 'IP' : 'D';
-    const logoUrl = isIptvOrg
-      ? 'https://avatars.githubusercontent.com/u/55937028?v=4'
-      : './assets/dhanytv-favicon.png';
-    const logoMarkup = `<img class="source-logo-image" src="${escapeHtml(logoUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" /><span class="source-logo-fallback">${logoText}</span>`;
+    const presentation = SOURCE_PRESENTATION[source.id] || { theme: 'other', fallback: initialsFor(name) };
+    const logoUrl = safeHttpUrl(source.logoUrl)
+      || (typeof presentation.logoUrl === 'function' ? safeHttpUrl(presentation.logoUrl()) : '');
+    const logoClass = `source-logo ${presentation.theme}-logo${logoUrl ? '' : ' logo-missing'}`;
+    const fallback = presentation.fallback || initialsFor(name);
+    const logoMarkup = logoUrl
+      ? `<img class="source-logo-image" src="${escapeHtml(logoUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" />`
+      : '';
     const repositoryUrl = safeHttpUrl(source.repository);
     const sourceLink = repositoryUrl
-      ? `<a class="source-link" href="${escapeHtml(repositoryUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Buka repositori ${escapeHtml(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a>`
+      ? `<a class="source-link" href="${escapeHtml(repositoryUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Buka halaman sumber ${escapeHtml(name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg></a>`
       : '';
+    const description = source.description || 'Playlist publik · sumber channel Indonesia';
     return `<article class="source-card">
-      <div class="${logoClass}" aria-hidden="true">${logoMarkup}</div>
+      <div class="${logoClass}" aria-hidden="true">${logoMarkup}<span class="source-logo-fallback">${escapeHtml(fallback)}</span></div>
       <div class="source-info">
         <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-active">Terhubung</span></div>
-        <div class="source-description">${escapeHtml(source.id === 'dhanytv' ? 'Playlist OTT-friendly · channel Indonesia' : 'Playlist negara Indonesia · streams/id.m3u')}</div>
+        <div class="source-description">${escapeHtml(description)}</div>
         <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${formatNumber(source.matched)} link diimpor</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${formatDate(catalog.generatedAt, true)}</span></div>
       </div>
       ${sourceLink}
@@ -321,7 +339,7 @@ async function refreshCatalog() {
       showToast(result.error || 'Pembaruan sumber gagal.', { error: true });
     } else {
       await loadCatalog();
-      showToast('Playlist berhasil diperbarui dari sumber upstream.');
+      showToast('Playlist berhasil diperbarui dari sumber yang dikonfigurasi.');
     }
   } catch (error) {
     showToast(error.message || 'Tidak dapat menghubungi server sinkronisasi.', { error: true });

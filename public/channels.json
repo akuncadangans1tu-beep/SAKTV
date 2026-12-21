@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-12-21T01:46:13.396Z",
-  "playlistUrl": "https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u",
+  "generatedAt": "2026-12-21T01:58:04.004Z",
+  "playlistUrl": null,
   "sources": [
     {
       "id": "dhanytv",
       "name": "DhanyTV",
       "repository": "https://github.com/dhasap/dhanytv",
       "playlist": "https://github.com/dhasap/dhanytv/blob/main/dhanytv-ott.m3u",
+      "description": "Playlist OTT-friendly · channel Indonesia",
+      "logoUrl": "",
       "parsed": 2533,
       "matched": 214,
       "added": 214
@@ -16,14 +18,38 @@
       "name": "iptv-org",
       "repository": "https://github.com/iptv-org/iptv",
       "playlist": "https://github.com/iptv-org/iptv/blob/master/streams/id.m3u",
+      "description": "Playlist negara Indonesia · streams/id.m3u",
+      "logoUrl": "",
       "parsed": 182,
-      "matched": 181,
-      "added": 114
+      "matched": 180,
+      "added": 113
+    },
+    {
+      "id": "tvri-official",
+      "name": "TVRI Official",
+      "repository": "https://tvri.go.id/saluran",
+      "playlist": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
+      "description": "HLS resmi · TVRI Sport HD",
+      "logoUrl": "https://tvri.go.id/assets/images/tvrilogo.png",
+      "parsed": 1,
+      "matched": 1,
+      "added": 1
+    },
+    {
+      "id": "angel-tv",
+      "name": "Angel TV",
+      "repository": "https://www.angeltv.org/livestream/indonesia",
+      "playlist": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+      "description": "Siaran Angel TV Indonesia · 720p",
+      "logoUrl": "https://www.angeltv.org/assets/css/img/logo.png",
+      "parsed": 1,
+      "matched": 1,
+      "added": 1
     }
   ],
   "stats": {
-    "streams": 328,
-    "channels": 286,
+    "streams": 329,
+    "channels": 287,
     "categories": 17
   },
   "categories": [
@@ -2243,23 +2269,6 @@
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TVRI.id@HD\",TVRI (1080p)",
       "identity": "id:tvri"
-    },
-    {
-      "id": "http://202.150.172.59/TVRISport/index.m3u8",
-      "name": "TVRI Sport (1080p)",
-      "tvgId": "TVRISport.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "http://202.150.172.59/TVRISport/index.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"TVRISport.id@SD\",TVRI Sport (1080p)",
-      "identity": "id:tvrisport"
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
@@ -5375,6 +5384,23 @@
       "identity": "id:ada tv"
     },
     {
+      "id": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+      "name": "Angel TV Indonesia (720p)",
+      "tvgId": "AngelTV.in@Indonesia",
+      "logo": "https://www.angeltv.org/assets/css/img/logo.png",
+      "group": "Religious",
+      "url": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+      "sources": [
+        "angel-tv"
+      ],
+      "sourceNames": [
+        "Angel TV"
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"AngelTV.in@Indonesia\" tvg-name=\"Angel TV Indonesia\" tvg-logo=\"https://www.angeltv.org/assets/css/img/logo.png\" group-title=\"Religious\",Angel TV Indonesia (720p)",
+      "identity": "id:angeltv in indonesia"
+    },
+    {
       "id": "https://astatv.karaa.web.id/api/s/374.m3u8",
       "name": "EWTN",
       "tvgId": "EWTN",
@@ -5528,6 +5554,23 @@
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"SPOTV2.id\" group-title=\"Sports\" tvg-logo=\"https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_spotv2.png\",SPOTV 2 (Vision+)",
       "identity": "id:spotv2"
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
+      "name": "TVRI Sport HD",
+      "tvgId": "TVRISport.id@SD",
+      "logo": "https://tvri.go.id/assets/images/tvrilogo.png",
+      "group": "Sports",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
+      "sources": [
+        "tvri-official"
+      ],
+      "sourceNames": [
+        "TVRI Official"
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"TVRISport.id@SD\" tvg-name=\"TVRI Sport\" tvg-logo=\"https://tvri.go.id/assets/images/tvrilogo.png\" group-title=\"Sports\",TVRI Sport HD",
+      "identity": "id:tvrisport"
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8",

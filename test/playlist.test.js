@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import { buildCatalog, parseM3U, serializeM3U } from '../src/playlist.js';
 
 const DUMMY_URL = 'https://stream.example.test/live.m3u8';
+const SUPERSEDED_TVRI_URL = 'http://202.150.172.59/TVRISport/index.m3u8';
+const OFFICIAL_TVRI_URL = 'https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8';
+const ANGEL_TV_URL = 'https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8';
 
 const DHANY_PLAYLIST = `#EXTM3U
 #EXTINF:-1 tvg-id="SCTV.id" tvg-name="SCTV" tvg-logo="https://logo.example.test/sctv.png" group-title="Indonesia Channels",SCTV HD
@@ -22,7 +25,26 @@ const IPTV_ORG_PLAYLIST = `#EXTM3U
 ${DUMMY_URL}
 #EXTINF:-1 tvg-id="TVRI.id@SD",TVRI Nasional
 https://stream.example.test/tvri.m3u8
+#EXTINF:-1 tvg-id="TVRISport.id@SD",TVRI Sport (1080p)
+${SUPERSEDED_TVRI_URL}
 `;
+
+const TVRI_OFFICIAL_PLAYLIST = `#EXTM3U
+#EXTINF:-1 tvg-id="TVRISport.id@SD" tvg-name="TVRI Sport" group-title="Sports",TVRI Sport HD
+${OFFICIAL_TVRI_URL}
+`;
+
+const ANGEL_TV_PLAYLIST = `#EXTM3U
+#EXTINF:-1 tvg-id="AngelTV.in@Indonesia" group-title="Religious",Angel TV Indonesia (720p)
+${ANGEL_TV_URL}
+`;
+
+const TEST_SOURCE_TEXTS = {
+  dhanytv: DHANY_PLAYLIST,
+  'iptv-org': IPTV_ORG_PLAYLIST,
+  'tvri-official': TVRI_OFFICIAL_PLAYLIST,
+  'angel-tv': ANGEL_TV_PLAYLIST,
+};
 
 test('parseM3U mempertahankan nama, atribut dan opsi channel', () => {
   const [channel] = parseM3U(DHANY_PLAYLIST, 'dhanytv');
@@ -43,7 +65,7 @@ test('parser menangani koma di atribut EXTINF yang dikutip', () => {
 });
 
 test('katalog memfilter DhanyTV ke kategori Indonesia dan mengecualikan DRM/DASH', () => {
-  const catalog = buildCatalog({ dhanytv: DHANY_PLAYLIST, 'iptv-org': IPTV_ORG_PLAYLIST }, {
+  const catalog = buildCatalog(TEST_SOURCE_TEXTS, {
     generatedAt: '2026-01-01T00:00:00.000Z',
     environment: {},
   });
@@ -55,9 +77,7 @@ test('katalog memfilter DhanyTV ke kategori Indonesia dan mengecualikan DRM/DASH
 });
 
 test('katalog mendeduplikasi URL tetapi menyimpan kedua sumber', () => {
-  const catalog = buildCatalog({ dhanytv: DHANY_PLAYLIST, 'iptv-org': IPTV_ORG_PLAYLIST }, {
-    environment: {},
-  });
+  const catalog = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
   const matching = catalog.channels.filter((channel) => channel.url === DUMMY_URL);
 
   assert.equal(matching.length, 1);
@@ -66,22 +86,37 @@ test('katalog mendeduplikasi URL tetapi menyimpan kedua sumber', () => {
   assert.ok(catalog.stats.channels <= catalog.stats.streams);
 });
 
-test('M3U hasil gabungan tetap valid dan menambahkan kategori serta asal link', () => {
-  const catalog = buildCatalog({ dhanytv: DHANY_PLAYLIST, 'iptv-org': IPTV_ORG_PLAYLIST }, {
-    environment: {},
-  });
+test('katalog memakai TVRI resmi, menekan URL lama, dan menambahkan Angel TV', () => {
+  const catalog = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
+  const tvriSport = catalog.channels.find((channel) => channel.url === OFFICIAL_TVRI_URL);
+  const angelTv = catalog.channels.find((channel) => channel.url === ANGEL_TV_URL);
+
+  assert.equal(catalog.channels.some((channel) => channel.url === SUPERSEDED_TVRI_URL), false);
+  assert.equal(tvriSport.name, 'TVRI Sport HD');
+  assert.equal(tvriSport.sources.includes('tvri-official'), true);
+  assert.equal(tvriSport.identity, 'id:tvrisport');
+  assert.equal(angelTv.name, 'Angel TV Indonesia (720p)');
+  assert.deepEqual(angelTv.sources, ['angel-tv']);
+  assert.equal(angelTv.group, 'Religious');
+});
+
+test('M3U hasil gabungan valid dan menambahkan kategori serta asal sumber', () => {
+  const catalog = buildCatalog(TEST_SOURCE_TEXTS, { environment: {} });
   const output = serializeM3U(catalog);
 
   assert.ok(output.startsWith('#EXTM3U\n'));
   assert.match(output, /saktv-source="DhanyTV \+ iptv-org"/);
+  assert.match(output, /saktv-source="TVRI Official"/);
+  assert.match(output, /saktv-source="Angel TV"/);
   assert.match(output, /group-title="Indonesia"/);
   assert.match(output, /#EXTVLCOPT:http-user-agent=Test Player/);
   assert.doesNotMatch(output, /license_type|\.mpd/i);
+  assert.doesNotMatch(output, /202\.150\.172\.59\/TVRISport/);
   assert.equal(parseM3U(output).length, catalog.stats.streams);
 });
 
 test('link playlist dapat diturunkan dari environment GitHub Actions', () => {
-  const catalog = buildCatalog({ dhanytv: DHANY_PLAYLIST, 'iptv-org': IPTV_ORG_PLAYLIST }, {
+  const catalog = buildCatalog(TEST_SOURCE_TEXTS, {
     environment: { GITHUB_REPOSITORY: 'akun/SAKTV', GITHUB_REF_NAME: 'main' },
   });
   assert.equal(catalog.playlistUrl, 'https://raw.githubusercontent.com/akun/SAKTV/main/public/indonesia.m3u');

@@ -1,0 +1,5 @@
+#EXTM3U
+# Source page: https://tvri.go.id/saluran/tvri-sport-hd
+# SAKTV indexes the official TVRI HLS link; it does not host the stream.
+#EXTINF:-1 tvg-id="TVRISport.id@SD" tvg-name="TVRI Sport" tvg-logo="https://tvri.go.id/assets/images/tvrilogo.png" group-title="Sports",TVRI Sport HD
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8

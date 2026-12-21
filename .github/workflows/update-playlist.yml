@@ -10,6 +10,7 @@ on:
     paths:
       - 'src/**'
       - 'scripts/**'
+      - 'sources/**'
       - 'test/**'
       - 'public/**'
       - 'package.json'
