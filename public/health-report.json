@@ -1,0 +1,6288 @@
+{
+  "generatedAt": "2026-12-21T05:09:15.261Z",
+  "checkedAt": "2026-12-21T05:10:59.458Z",
+  "method": "HTTP GET; HLS playlist and first media segment, or first bytes for direct streams",
+  "summary": {
+    "candidates": 323,
+    "checked": 323,
+    "available": 206,
+    "unavailable": 117,
+    "missingResults": 0,
+    "availabilityPercent": 64
+  },
+  "available": [
+    {
+      "id": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "name": "Caruban TV (2)",
+      "tvgId": "CarubanTV.id@HD",
+      "group": "Entertainment",
+      "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:15.359Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://malang.staratv.id/hls/0/stream.m3u8",
+      "name": "Music Information Channel (720p)",
+      "tvgId": "MusicInformationChannel.id@SD",
+      "group": "Entertainment",
+      "url": "https://malang.staratv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:15.359Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://stream.staratv.id/hls/0/stream.m3u8",
+      "name": "Stara TV (2)",
+      "tvgId": "StaraTV.id@SumedangMajalengka",
+      "group": "Entertainment",
+      "url": "https://stream.staratv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:15.359Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://bandung.staratv.id/hls/0/stream.m3u8",
+      "name": "Stara TV Bandung (2)",
+      "tvgId": "StaraTV.id@Bandung",
+      "group": "Entertainment",
+      "url": "https://bandung.staratv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:15.359Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+      "name": "Stara TV Cianjur (720p)",
+      "tvgId": "StaraTV.id@Cianjur",
+      "group": "Entertainment",
+      "url": "https://cianjur.staratv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:15.360Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://akativi.siar.us/live/akativi.m3u8",
+      "name": "AKTV (1080p) [Not 24/7]",
+      "tvgId": "AKTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://akativi.siar.us/live/akativi.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:16.126Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://202.150.161.117:8000/play/AlBahjahTV",
+      "name": "Al-Bahjah TV (1080p)",
+      "tvgId": "AlBahjahTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://202.150.161.117:8000/play/AlBahjahTV",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Byte awal stream langsung terjangkau.",
+      "checkedAt": "2026-12-21T05:09:16.185Z",
+      "method": "direct-stream-bytes",
+      "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+      "name": "Alwafa Tarim TV (Am Media) (720p)",
+      "tvgId": "AlWafaTarim.id@SD",
+      "group": "Indonesia",
+      "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:16.794Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8",
+      "name": "Ashiil TV (480p) [Not 24/7]",
+      "tvgId": "AshiilTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:16.997Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
+      "name": "Astro Blitar TV (720p)",
+      "tvgId": "AstroBlitarTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:17.153Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
+      "name": "Balikpapan TV (720p)",
+      "tvgId": "BalikpapanTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:17.468Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8",
+      "name": "Bandung TV (360p)",
+      "tvgId": "BandungTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:17.650Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://banjartv.siar.us/banjartv/live/playlist.m3u8",
+      "name": "Banjar TV (720p) [Not 24/7]",
+      "tvgId": "BanjarTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://banjartv.siar.us/banjartv/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:17.742Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8",
+      "name": "Banten TV (720p) [Not 24/7]",
+      "tvgId": "BantenTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:18.089Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
+      "name": "Banyumas TV (720p) [Not 24/7]",
+      "tvgId": "BMSTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:18.173Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+      "name": "Batam TV (480p) [Not 24/7]",
+      "tvgId": "BatamTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:18.565Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://flv.intechmedia.net/live/ch112.m3u8",
+      "name": "BN Channel (720p)",
+      "tvgId": "BNChannel.id@SD",
+      "group": "Indonesia",
+      "url": "https://flv.intechmedia.net/live/ch112.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:18.770Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+      "name": "BRTV (720p)",
+      "tvgId": "BRTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:18.782Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+      "name": "BTV (1080p)",
+      "tvgId": "BTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:18.797Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8",
+      "name": "CNN Indonesia",
+      "tvgId": "CNNIndonesia.id@SD",
+      "group": "Indonesia",
+      "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:19.372Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8",
+      "name": "Dens Food Channel [Not 24/7]",
+      "tvgId": "DensFoodChannel.id@SD",
+      "group": "Indonesia",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:19.605Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+      "name": "Dhoho TV (720p)",
+      "tvgId": "DhohoTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:19.710Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://e.siar.us/live/dtvi.m3u8",
+      "name": "dTVi",
+      "tvgId": "dTVi.id@SD",
+      "group": "Indonesia",
+      "url": "https://e.siar.us/live/dtvi.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:20.126Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+      "name": "Duta TV (360p) [Not 24/7]",
+      "tvgId": "DutaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:20.747Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+      "name": "Fajar TV (720p) [Not 24/7]",
+      "tvgId": "FajarTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:20.900Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://v3.siar.us/ficomchannel/live/playlist.m3u8",
+      "name": "Ficom Channel (720p)",
+      "tvgId": "FicomChannel.id@SD",
+      "group": "Indonesia",
+      "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:21.416Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://tvstreamcast.com/indonesiana.m3u8",
+      "name": "Indonesiana.TV (720p)",
+      "tvgId": "IndonesianaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://tvstreamcast.com/indonesiana.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:22.167Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+      "name": "Jambi TV",
+      "tvgId": "JambiTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:22.360Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8",
+      "name": "Jek TV (720p) [Not 24/7]",
+      "tvgId": "JekTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:23.026Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "name": "Jogja TV (720p) [Not 24/7]",
+      "tvgId": "JogjaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:23.375Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+      "name": "JTV Kediri (1080p) [Not 24/7]",
+      "tvgId": "JTV.id@Kediri",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:24.050Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8",
+      "name": "JTV Malang (480p)",
+      "tvgId": "JTV.id@Malang",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:25.079Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+      "name": "Kids TV",
+      "tvgId": "KidsTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:25.236Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8",
+      "name": "Magna Channel (1080p) [Not 24/7]",
+      "tvgId": "MagnaChannel.id@SD",
+      "group": "Indonesia",
+      "url": "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:26.408Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
+      "name": "MDTV (720p) [Geo-blocked]",
+      "tvgId": "MDTV.id@HD",
+      "group": "Indonesia",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:27.638Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://mgstv.siar.us/live/mgstv.m3u8",
+      "name": "MGSTV (360p) [Not 24/7]",
+      "tvgId": "MGSTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://mgstv.siar.us/live/mgstv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:28.394Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8",
+      "name": "Moji (480p)",
+      "tvgId": "Moji.id@SD",
+      "group": "Indonesia",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:29.099Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+      "name": "MQTV (720p) [Not 24/7]",
+      "tvgId": "MQTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:29.165Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://202.150.161.117:8000/play/NabawiTV",
+      "name": "Nabawi TV (720p)",
+      "tvgId": "NabawiTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://202.150.161.117:8000/play/NabawiTV",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Byte awal stream langsung terjangkau.",
+      "checkedAt": "2026-12-21T05:09:29.798Z",
+      "method": "direct-stream-bytes",
+      "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "https://www.streaming.radartv.co.id/hls/test.m3u8",
+      "name": "Radar Lampung TV (480p)",
+      "tvgId": "RadarLampungTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:30.392Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+      "name": "Radar Tasikmalaya TV (720p) [Not 24/7]",
+      "tvgId": "RadarTasikmalayaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:30.401Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://rplus.inisemar.my.id/rcti.m3u8",
+      "name": "RCTI HD",
+      "tvgId": "RCTI.id@HD",
+      "group": "Indonesia",
+      "url": "https://rplus.inisemar.my.id/rcti.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:31.466Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 4
+    },
+    {
+      "id": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+      "name": "Riau TV (1080p) [Not 24/7]",
+      "tvgId": "RiauTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:34.338Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+      "name": "Salira TV (720p)",
+      "tvgId": "SaliraTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:35.748Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://live.salira.tv:3870/stream/play.m3u8",
+      "name": "Salira TV (720p)",
+      "tvgId": "SaliraTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://live.salira.tv:3870/stream/play.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:35.867Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
+      "name": "Sampit TV (720p) [Not 24/7]",
+      "tvgId": "SampitTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://sampit-tv.siar.us/live/sampit-tv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:35.978Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+      "name": "Selaparang TV (720p) [Not 24/7]",
+      "tvgId": "SelaparangTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:36.440Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8",
+      "name": "SMTV (720p) [Not 24/7]",
+      "tvgId": "SMTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:36.753Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+      "name": "Sriwijaya TV (720p) [Not 24/7]",
+      "tvgId": "SriwijayaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:36.924Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+      "name": "Suara Surabaya Visual Radio (720p)",
+      "tvgId": "SuaraSurabayaVisualRadio.id@Surabaya",
+      "group": "Indonesia",
+      "url": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:37.383Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+      "name": "Sultra TV (720p) [Not 24/7]",
+      "tvgId": "SultraTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:37.695Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+      "name": "TATV (720p) [Not 24/7]",
+      "tvgId": "TATV.id@SD",
+      "group": "Indonesia",
+      "url": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:38.221Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+      "name": "Trans TV HD (720p)",
+      "tvgId": "TransTV.id@HD",
+      "group": "Indonesia",
+      "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:38.918Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+      "name": "Trans7 HD (720p)",
+      "tvgId": "Trans7.id@HD",
+      "group": "Indonesia",
+      "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:39.043Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8",
+      "name": "TV Tabalong (720p) [Not 24/7]",
+      "tvgId": "TVTabalong.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:39.121Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
+      "name": "TVRI Yogyakarta (720p)",
+      "tvgId": "TVRI.id@Yogyakarta",
+      "group": "Indonesia",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:39.946Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://srs.u-channel.tv/live/uchannel-tv.m3u8",
+      "name": "U Channel",
+      "tvgId": "UChannel.id@SD",
+      "group": "Indonesia",
+      "url": "https://srs.u-channel.tv/live/uchannel-tv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:39.958Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+      "name": "UGTV (720p)",
+      "tvgId": "UGTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:39.968Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://play.fsa-stream.my.id/hls/siaran.m3u8",
+      "name": "USM TV (1080p)",
+      "tvgId": "USMTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://play.fsa-stream.my.id/hls/siaran.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:40.469Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8",
+      "name": "YOY International (576p)",
+      "tvgId": "YOYInternational.id@HD",
+      "group": "Indonesia",
+      "url": "https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:41.637Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
+      "name": "Ahsan TV",
+      "tvgId": "AhsanTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:41.783Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10003.m3u8",
+      "name": "Al Wafa Tarim",
+      "tvgId": "i10003",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10003.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:41.975Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/77.m3u8",
+      "name": "ALJAZEERA",
+      "tvgId": "77",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/77.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:41.986Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/2667.m3u8",
+      "name": "Animal Planet",
+      "tvgId": "2667",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/2667.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:43.733Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/8.m3u8",
+      "name": "ANTV HD",
+      "tvgId": "ANTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/8.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:43.784Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10004.m3u8",
+      "name": "Ashiil TV (480p)",
+      "tvgId": "AshiilTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10004.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:46.037Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10005.m3u8",
+      "name": "Astro Blitar TV",
+      "tvgId": "i10005",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10005.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:46.064Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/156.m3u8",
+      "name": "Bandung TV (360p)",
+      "tvgId": "BandungTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/156.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:47.575Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10007.m3u8",
+      "name": "Banjar TV",
+      "tvgId": "auto.banjar.tv",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10007.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:47.845Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10008.m3u8",
+      "name": "Banten TV",
+      "tvgId": "auto.banten.tv",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10008.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:48.502Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5474.m3u8",
+      "name": "Berita Satu (DensTV)",
+      "tvgId": "berita.satu",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5474.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:48.799Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10010.m3u8",
+      "name": "BMS TV",
+      "tvgId": "i10010",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10010.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:49.863Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccf.m3u8",
+      "name": "BN Channel (ChannelFeed)",
+      "tvgId": "bn.channel",
+      "group": "Indonesia Channels",
+      "url": "http://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccf.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:42.067Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8",
+      "name": "BN Channel (DensTV)",
+      "tvgId": "BNChannel.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:42.529Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8",
+      "name": "Bungo TV",
+      "tvgId": "auto.bungo.tv",
+      "group": "Indonesia Channels",
+      "url": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:42.725Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10013.m3u8",
+      "name": "Caruban TV",
+      "tvgId": "i10013",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10013.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:49.896Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/27.m3u8",
+      "name": "CNBC",
+      "tvgId": "auto.cnbc",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/27.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:50.964Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
+      "name": "CNBC Indonesia (720p)",
+      "tvgId": "CNBCIndonesia.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:43.775Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8",
+      "name": "CNN Indonesia (ChannelFeed)",
+      "tvgId": "cnn.indonesia",
+      "group": "Indonesia Channels",
+      "url": "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:43.876Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+      "name": "DAAI TV HD",
+      "tvgId": "DAAITV.id",
+      "group": "Indonesia Channels",
+      "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:44.062Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5481.m3u8",
+      "name": "DENS Show Bizz",
+      "tvgId": "5481",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5481.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:51.711Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/2648.m3u8",
+      "name": "Dhoho TV",
+      "tvgId": "auto.dhoho.tv",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/2648.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:52.192Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10103.m3u8",
+      "name": "DIM TV",
+      "tvgId": "i10103",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10103.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:52.726Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://tvstreamcast.com/tawaftv.m3u8",
+      "name": "DMI TV (576i)",
+      "tvgId": "DMITV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://tvstreamcast.com/tawaftv.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:44.511Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10020.m3u8",
+      "name": "Duta TV",
+      "tvgId": "i10020",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10020.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.323Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10022.m3u8",
+      "name": "Ficom Channel",
+      "tvgId": "auto.ficom.channel",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10022.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.899Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5482.m3u8",
+      "name": "France 24",
+      "tvgId": "5482",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5482.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:54.617Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8",
+      "name": "Garuda TV (Flashcon)",
+      "tvgId": "GarudaTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:44.733Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10024.m3u8",
+      "name": "Indonesiana TV (ChannelFeed)",
+      "tvgId": "Indonesiana TV",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:56.028Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/1053.m3u8",
+      "name": "Indosiar HD",
+      "tvgId": "Indosiar.id",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/1053.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:56.302Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "name": "iNews HD",
+      "tvgId": "iNews.id",
+      "group": "Indonesia Channels",
+      "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:46.012Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10025.m3u8",
+      "name": "Jambi TV",
+      "tvgId": "auto.jambi.tv",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10025.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:56.751Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+      "name": "Jawa Pos TV Jakarta (720p)",
+      "tvgId": "JawaPosTV.id@Jakarta",
+      "group": "Indonesia Channels",
+      "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:46.163Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+      "name": "JTV Madiun",
+      "tvgId": "JTV.id@Madiun",
+      "group": "Indonesia Channels",
+      "url": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:46.341Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+      "name": "Kawanua TV (720p)",
+      "tvgId": "KawanuaTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:47.531Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5485.m3u8",
+      "name": "Knowledge+",
+      "tvgId": "5485",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5485.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:57.092Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
+      "name": "Kompas TV HD",
+      "tvgId": "KompasTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:47.210Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://lingkartv.my.id/hls/lingkartv.m3u8",
+      "name": "LingkarTV",
+      "tvgId": "auto.lingkartv",
+      "group": "Indonesia Channels",
+      "url": "https://lingkartv.my.id/hls/lingkartv.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:47.714Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/1082.m3u8",
+      "name": "Love Nature V+",
+      "tvgId": "1082",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/1082.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:57.773Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8",
+      "name": "Madani TV (720p)",
+      "tvgId": "MadaniTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:47.769Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8",
+      "name": "MAGNA Channel (Flashcon)",
+      "tvgId": "MagnaChannel.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:48.862Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8",
+      "name": "MDTV HD",
+      "tvgId": "MDTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:49.241Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/725.m3u8",
+      "name": "MNC Entertainment",
+      "tvgId": "725",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/725.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:59.292Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/9.m3u8",
+      "name": "MNC TV (RCTI+)",
+      "tvgId": "MNCTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/9.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.183Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
+      "name": "MOJI TV HD",
+      "tvgId": "Moji.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:49.274Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10035.m3u8",
+      "name": "MQTV",
+      "tvgId": "i10035",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10035.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.945Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/724.m3u8",
+      "name": "Music TV",
+      "tvgId": "724",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/724.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:02.720Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5486.m3u8",
+      "name": "NET TV",
+      "tvgId": "5486",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5486.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:03.301Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
+      "name": "Nusantara TV (ChannelFeed)",
+      "tvgId": "NusantaraTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:49.613Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
+      "name": "Nusantara TV (DensTV)",
+      "tvgId": "auto.nusantara.tv",
+      "group": "Indonesia Channels",
+      "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:50.195Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10037.m3u8",
+      "name": "PKTV (2)",
+      "tvgId": "i10037",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10037.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:05.430Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://streaming.id18.tunnel.my.id/hls/stream.m3u8",
+      "name": "PKTV (480p)",
+      "tvgId": "PKTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://streaming.id18.tunnel.my.id/hls/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:50.705Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+      "name": "PONTV (720p)",
+      "tvgId": "PONTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:50.754Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/6.m3u8",
+      "name": "RCTI (RCTI+)",
+      "tvgId": "RCTI.id",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/6.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:05.825Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10040.m3u8",
+      "name": "RCTV",
+      "tvgId": "i10040",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10040.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:06.393Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://rodjatv.com/rodjatv/live.m3u8",
+      "name": "Rodja.tv",
+      "tvgId": "110",
+      "group": "Indonesia Channels",
+      "url": "https://rodjatv.com/rodjatv/live.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:51.939Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10042.m3u8",
+      "name": "Salam TV (2)",
+      "tvgId": "i10042",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10042.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:06.944Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 2
+    },
+    {
+      "id": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
+      "name": "Salam TV (720p)",
+      "tvgId": "SalamTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:52.714Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10043.m3u8",
+      "name": "Salira TV",
+      "tvgId": "i10043",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10043.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:07.630Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8",
+      "name": "Sangaji TV (720p)",
+      "tvgId": "SangajiTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.005Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/871.m3u8",
+      "name": "SCTV HD",
+      "tvgId": "SCTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/871.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:08.217Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10047.m3u8",
+      "name": "SMTV (2)",
+      "tvgId": "i10047",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10047.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:09.251Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://e.siar.us/live/smtv.m3u8",
+      "name": "SMTV (720p)",
+      "tvgId": "SMTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://e.siar.us/live/smtv.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.217Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10049.m3u8",
+      "name": "Stara TV",
+      "tvgId": "i10049",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10049.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:09.825Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://bojonegoro.staratv.id/hls/stream.m3u8",
+      "name": "Stara TV Bojonegoro (720p)",
+      "tvgId": "StaraTV.id@Bojonegoro",
+      "group": "Indonesia Channels",
+      "url": "https://bojonegoro.staratv.id/hls/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.852Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://jakarta.staratv.id/hls/0/stream.m3u8",
+      "name": "Stara TV Jakarta (1080p)",
+      "tvgId": "StaraTV.id@Jakarta",
+      "group": "Indonesia Channels",
+      "url": "https://jakarta.staratv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.984Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://parahyangan.staratv.id/hls/0/stream.m3u8",
+      "name": "Stara TV Parahyangan (720p)",
+      "tvgId": "StaraTV.id@Parahyangan",
+      "group": "Indonesia Channels",
+      "url": "https://parahyangan.staratv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.986Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5480.m3u8",
+      "name": "Superyacht TV",
+      "tvgId": "5480",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5480.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:10.060Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8",
+      "name": "Surau TV (720p)",
+      "tvgId": "SurauTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:53.992Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10052.m3u8",
+      "name": "TATV",
+      "tvgId": "i10052",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10052.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:10.886Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8",
+      "name": "The Indonesia Channel (1080p)",
+      "tvgId": "TheIndonesiaChannel.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:55.066Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8",
+      "name": "Trans7 HD",
+      "tvgId": "Trans7.id",
+      "group": "Indonesia Channels",
+      "url": "https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:55.295Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8",
+      "name": "TransTV HD",
+      "tvgId": "TransTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:55.601Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5476.m3u8",
+      "name": "TV5 Monde",
+      "tvgId": "5476",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5476.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:12.171Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+      "name": "TV9 Nusantara (720p)",
+      "tvgId": "TV9Nusantara.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:55.646Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
+      "name": "TVOne HD",
+      "tvgId": "tvOne.id",
+      "group": "Indonesia Channels",
+      "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:55.839Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
+      "name": "TVRI Aceh",
+      "tvgId": "auto.tvri.aceh",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:55.844Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
+      "name": "TVRI Bali",
+      "tvgId": "auto.tvri.bali",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:56.217Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8",
+      "name": "TVRI Bengkulu",
+      "tvgId": "auto.tvri.bengkulu",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:57.163Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
+      "name": "TVRI Gorontalo",
+      "tvgId": "auto.tvri.gorontalo",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:57.420Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
+      "name": "TVRI Jambi",
+      "tvgId": "auto.tvri.jambi",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.005Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+      "name": "TVRI Lampung",
+      "tvgId": "auto.tvri.lampung",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.345Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8",
+      "name": "TVRI Nasional (HLS - Tanpa DRM)",
+      "tvgId": "TVRI.id",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:04.357Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
+      "name": "TVRI Papua",
+      "tvgId": "auto.tvri.papua",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:04.508Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8",
+      "name": "TVRI Riau",
+      "tvgId": "auto.tvri.riau",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:07.777Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+      "name": "TVRI World",
+      "tvgId": "tvri.world",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:08.490Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/84.m3u8",
+      "name": "UG.tv",
+      "tvgId": "84",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/84.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:13.101Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10057.m3u8",
+      "name": "USM TV",
+      "tvgId": "i10057",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10057.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:14.811Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://flv.intechmedia.net/live/ch107.m3u8",
+      "name": "VTV (720p)",
+      "tvgId": "VTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://flv.intechmedia.net/live/ch107.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:56.670Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10059.m3u8",
+      "name": "YOY International",
+      "tvgId": "i10059",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10059.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:15.467Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
+      "name": "Channel Jowo (DensTV)",
+      "tvgId": "Channel Jowo",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:56.885Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5490.m3u8",
+      "name": "Hanacaraka TV (Vision+)",
+      "tvgId": "HanacarakaTV.id",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://astatv.karaa.web.id/api/s/5490.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:19.757Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+      "name": "Nickelodeon (Vision+)",
+      "tvgId": "Nickelodeon.id",
+      "group": "Kids",
+      "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:57.702Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://freem3u.xyz/api/live/play.m3u8?vid=213",
+      "name": "KBS WORLD",
+      "tvgId": "KBS.World.id",
+      "group": "Korea",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=213",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:57.707Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 5
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/170.m3u8",
+      "name": "TvN movies HD (Vision+)",
+      "tvgId": "tvNMovies.id",
+      "group": "Korea",
+      "url": "https://astatv.karaa.web.id/api/s/170.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:20.106Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/23.m3u8",
+      "name": "JAKTV (Vision +)",
+      "tvgId": "JakTV.id",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/23.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:22.369Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/2669.m3u8",
+      "name": "Jowo Channel",
+      "tvgId": "2669",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/2669.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:22.833Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+      "name": "Kilisuci TV",
+      "tvgId": "KilisuciTV.id@SD",
+      "group": "Local Channels",
+      "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:58.803Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/2642.m3u8",
+      "name": "Kilisuci TV Kediri",
+      "tvgId": "2642",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/2642.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:23.363Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10039.m3u8",
+      "name": "Radar Tasikmalaya TV",
+      "tvgId": "radar.tasikmalaya.tv",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10039.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:24.205Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5470.m3u8",
+      "name": "Stara TV Bandung",
+      "tvgId": "5470",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5470.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:24.255Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/5471.m3u8",
+      "name": "Stara TV Banyumas",
+      "tvgId": "5471",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/5471.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:24.715Z",
+      "method": "hls-first-segment",
+      "httpStatus": 200,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/2649.m3u8",
+      "name": "TV Tabalong",
+      "tvgId": "tv.tabalong",
+      "group": "Local Channels",
+      "url": "https://astatv.karaa.web.id/api/s/2649.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:25.263Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://e.siar.us/live/tvmu.m3u8",
+      "name": "TVMu",
+      "tvgId": "auto.tvmu",
+      "group": "Moslem Channel",
+      "url": "https://e.siar.us/live/tvmu.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:59.226Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10104.m3u8",
+      "name": "BN Channel (2)",
+      "tvgId": "auto.bn.channel",
+      "group": "Nasional",
+      "url": "https://astatv.karaa.web.id/api/s/i10104.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:25.952Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/30.m3u8",
+      "name": "BTV",
+      "tvgId": "auto.btv",
+      "group": "Nasional",
+      "url": "https://astatv.karaa.web.id/api/s/30.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:25.992Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/28.m3u8",
+      "name": "Magna Channel",
+      "tvgId": "auto.magna.channel.2",
+      "group": "Nasional",
+      "url": "https://astatv.karaa.web.id/api/s/28.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:26.856Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
+      "name": "Euronews (Vision+)",
+      "tvgId": "Euronews.id",
+      "group": "News",
+      "url": "https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:59.374Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 4
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10125.m3u8",
+      "name": "NHK World Premium (Vision+)",
+      "tvgId": "NHKWorldPremium.id",
+      "group": "News",
+      "url": "https://astatv.karaa.web.id/api/s/i10125.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:27.075Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8",
+      "name": "3ABN Canada (720p)",
+      "tvgId": "3abn.canada",
+      "group": "Religious",
+      "url": "https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:59.876Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8",
+      "name": "3ABN International Network (720p)",
+      "tvgId": "3abn.international.network",
+      "group": "Religious",
+      "url": "https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:09:59.987Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "http://51.222.9.192:3589/stream/play.m3u8",
+      "name": "A&R Canal Adventista (720p)",
+      "tvgId": "a.r.canal.adventista",
+      "group": "Religious",
+      "url": "http://51.222.9.192:3589/stream/play.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:00.862Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8",
+      "name": "Aastha Kannada (480p)",
+      "tvgId": "aastha.kannada",
+      "group": "Religious",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:00.891Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8",
+      "name": "Aastha Prime 1 (720p)",
+      "tvgId": "aastha.prime.1",
+      "group": "Religious",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.131Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://vietprocast.app/hls/abhp/index.m3u8",
+      "name": "ABHP TV (480p)",
+      "tvgId": "abhp.tv",
+      "group": "Religious",
+      "url": "https://vietprocast.app/hls/abhp/index.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.258Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8",
+      "name": "ABN Afghanistan (540p)",
+      "tvgId": "abn.afghanistan",
+      "group": "Religious",
+      "url": "https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.520Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://mediaserver.abnvideos.com/streams/abnafrica.m3u8",
+      "name": "ABN Africa (480p)",
+      "tvgId": "abn.africa",
+      "group": "Religious",
+      "url": "https://mediaserver.abnvideos.com/streams/abnafrica.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:01.902Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
+      "name": "ABN China (720p)",
+      "tvgId": "abn.china",
+      "group": "Religious",
+      "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:02.041Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://mediaserver.abnvideos.com/streams/abntvindia.m3u8",
+      "name": "ABN TV India (540p)",
+      "tvgId": "abn.tv.india",
+      "group": "Religious",
+      "url": "https://mediaserver.abnvideos.com/streams/abntvindia.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:02.222Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8",
+      "name": "ABNsat (720p)",
+      "tvgId": "abnsat",
+      "group": "Religious",
+      "url": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:02.315Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
+      "name": "ADA TV (720p)",
+      "tvgId": "ada.tv",
+      "group": "Religious",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:02.064Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+      "name": "Angel TV Indonesia (720p)",
+      "tvgId": "AngelTV.in@Indonesia",
+      "group": "Religious",
+      "url": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
+      "sources": [
+        "angel-tv"
+      ],
+      "sourceNames": [
+        "Angel TV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:02.402Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/374.m3u8",
+      "name": "EWTN",
+      "tvgId": "EWTN",
+      "group": "Religious",
+      "url": "https://astatv.karaa.web.id/api/s/374.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:27.970Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 2
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
+      "name": "TVRI Sport HD",
+      "tvgId": "TVRISport.id@SD",
+      "group": "Sports",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
+      "sources": [
+        "tvri-official"
+      ],
+      "sourceNames": [
+        "TVRI Official"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:11.220Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8",
+      "name": "TVRI Ambon",
+      "tvgId": "591",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:13.583Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8",
+      "name": "TVRI Babel",
+      "tvgId": "593",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:15.061Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "name": "TVRI DKI",
+      "tvgId": "589",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:18.428Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
+      "name": "TVRI Jabar",
+      "tvgId": "596",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:19.317Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
+      "name": "TVRI Jateng",
+      "tvgId": "598",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:22.261Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
+      "name": "TVRI Jatim",
+      "tvgId": "599",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:23.215Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/617.m3u8",
+      "name": "TVRI Jogja",
+      "tvgId": "617",
+      "group": "TVRI",
+      "url": "https://astatv.karaa.web.id/api/s/617.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:27.996Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8",
+      "name": "TVRI Kalbar",
+      "tvgId": "600",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:26.246Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
+      "name": "TVRI Kalsel",
+      "tvgId": "601",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:27.211Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8",
+      "name": "TVRI Kalteng",
+      "tvgId": "602",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:30.218Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
+      "name": "TVRI Kaltim",
+      "tvgId": "603",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:31.297Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8",
+      "name": "TVRI NTB",
+      "tvgId": "606",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:34.388Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8",
+      "name": "TVRI NTT",
+      "tvgId": "607",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:35.107Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8",
+      "name": "TVRI Papua barat",
+      "tvgId": "618",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:38.273Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
+      "name": "TVRI Sulbar",
+      "tvgId": "610",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:39.071Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8",
+      "name": "TVRI Sulsel",
+      "tvgId": "588",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:42.997Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8",
+      "name": "TVRI Sulteng",
+      "tvgId": "611",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:43.598Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
+      "name": "TVRI Sultra",
+      "tvgId": "612",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:46.727Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
+      "name": "TVRI Sulut",
+      "tvgId": "613",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:47.318Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
+      "name": "TVRI Sumbar",
+      "tvgId": "614",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:50.487Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
+      "name": "TVRI Sumsel",
+      "tvgId": "615",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:51.146Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
+      "name": "TVRI Sumut",
+      "tvgId": "616",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "available",
+      "reason": "Playlist HLS dan segmen pertama terjangkau.",
+      "checkedAt": "2026-12-21T05:10:54.571Z",
+      "method": "hls-first-segment",
+      "httpStatus": 206,
+      "requestCount": 3
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/bbcearth/1024.m3u8",
+      "name": "BBC Earth (2)",
+      "tvgId": "BBCEarth.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/bbcearth/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:15.357Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/cgtndoc/512.m3u8",
+      "name": "CGTN DOCUMENTARY (2)",
+      "tvgId": "CGTNDocumentary.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/cgtndoc/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:15.358Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/crimeinvest/512.m3u8",
+      "name": "Crime Investigation (Vision+)",
+      "tvgId": "CrimeInvestigation.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/crimeinvest/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:15.800Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/globetrekker/1024.m3u8",
+      "name": "Global Trekker (Vision+)",
+      "tvgId": "GlobalTrekker.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/globetrekker/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:15.811Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/history/512.m3u8",
+      "name": "History HD (Vision+)",
+      "tvgId": "History.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/history/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:15.962Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/lovenature/1024.m3u8",
+      "name": "Love Nature (Vision+)",
+      "tvgId": "LoveNature.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/lovenature/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:15.977Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/outdoor/1024.m3u8",
+      "name": "Outdoor Channel (Vision+)",
+      "tvgId": "OutdoorChannel.id",
+      "group": "Documentary",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/outdoor/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:16.073Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/hitsnow/1024.m3u8",
+      "name": "Hits Now (Vision+)",
+      "tvgId": "HITS Now.id",
+      "group": "Entertainment",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/hitsnow/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:16.083Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/lifetime/512.m3u8",
+      "name": "Lifetime (Vision+)",
+      "tvgId": "Lifetime.id",
+      "group": "Entertainment",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/lifetime/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:16.092Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/rockaction/1024.m3u8",
+      "name": "Rock Action (Vision+)",
+      "tvgId": "ROCKAction.id",
+      "group": "Entertainment",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/rockaction/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:16.099Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/rockent/1024.m3u8",
+      "name": "Rock Entertainment (Vision+)",
+      "tvgId": "ROCKEntertainment.id",
+      "group": "Entertainment",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/rockent/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:16.111Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "http://125.227.210.55:1001/VideoInput/play.ts",
+      "name": "HBO Cinemax",
+      "tvgId": "HBOCinemax.id",
+      "group": "HBO Group",
+      "url": "http://125.227.210.55:1001/VideoInput/play.ts",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:15.360Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://afbtv.siar.us/live/afbtv.m3u8",
+      "name": "AFBTV Kupang (1080p) [Not 24/7]",
+      "tvgId": "AFBTVKupang.id@SD",
+      "group": "Indonesia",
+      "url": "https://afbtv.siar.us/live/afbtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:16.123Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://tv.aliman.id/aliman/live.m3u8",
+      "name": "Al-Iman TV (720p)",
+      "tvgId": "AlImanTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://tv.aliman.id/aliman/live.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (UND_ERR_SOCKET).",
+      "checkedAt": "2026-12-21T05:09:16.698Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://103.58.160.157:8278/720-ANTV/playlist.m3u8",
+      "name": "ANTV (720p)",
+      "tvgId": "ANTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://103.58.160.157:8278/720-ANTV/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 401 Unauthorized",
+      "checkedAt": "2026-12-21T05:09:16.992Z",
+      "method": "",
+      "httpStatus": 401,
+      "requestCount": 1
+    },
+    {
+      "id": "https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8",
+      "name": "Ashiil TV (480p)",
+      "tvgId": "AshiilTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://wahyu1ptv.pages.dev/AshiilTV-HD.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:16.994Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8",
+      "name": "Astha TV (1080p)",
+      "tvgId": "AsthaTV.id@HD",
+      "group": "Indonesia",
+      "url": "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:17.149Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8",
+      "name": "Atambua TV (720p)",
+      "tvgId": "AtambuaTV.id@HD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:17.372Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8",
+      "name": "BeritaSatu (1080p)",
+      "tvgId": "BeritaSatu.id@SD",
+      "group": "Indonesia",
+      "url": "https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:18.633Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8",
+      "name": "Biznet Adventure (1080p)",
+      "tvgId": "BiznetAdventure.id@SD",
+      "group": "Indonesia",
+      "url": "http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:18.647Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8",
+      "name": "Biznet Kids (1080p)",
+      "tvgId": "BiznetKids.id@SD",
+      "group": "Indonesia",
+      "url": "http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:18.671Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8",
+      "name": "Biznet Lifestyle (1080p)",
+      "tvgId": "BiznetLifestyle.id@SD",
+      "group": "Indonesia",
+      "url": "http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:18.719Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://175.158.57.130:8888/stream/channelid/1402218159",
+      "name": "BN Channel (576i)",
+      "tvgId": "BNChannel.id@SD",
+      "group": "Indonesia",
+      "url": "http://175.158.57.130:8888/stream/channelid/1402218159",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:18.751Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8",
+      "name": "Celebes TV [Not 24/7]",
+      "tvgId": "CelebesTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:19.363Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8",
+      "name": "Davika TV (480p)",
+      "tvgId": "DavikaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:19.424Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+      "name": "Dhamma TV (720p) [Not 24/7]",
+      "tvgId": "DhammaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://b.webcache.maxindo.net.id/dhamma/dhamma.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:19.609Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
+      "name": "Efarina TV (720p)",
+      "tvgId": "EfarinaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:20.893Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
+      "name": "Galaxy Premium (720p)",
+      "tvgId": "GalaxyPremium.id@SD",
+      "group": "Indonesia",
+      "url": "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Host mengarah ke alamat IP privat atau khusus.",
+      "checkedAt": "2026-12-21T05:09:21.460Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+      "name": "Garuda TV (1080p)",
+      "tvgId": "GarudaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:21.527Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://mncmedia.malingtv.workers.dev/gtv.m3u8",
+      "name": "GTV HD",
+      "tvgId": "GTV.id@HD",
+      "group": "Indonesia",
+      "url": "https://mncmedia.malingtv.workers.dev/gtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:21.769Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://202.150.172.59/GTVHD/index.m3u8",
+      "name": "GTV HD (1080p)",
+      "tvgId": "GTV.id@HD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/GTVHD/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:21.851Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://v3.siar.us/humabetangtv/live/playlist.m3u8",
+      "name": "Huma Betang TV (720p) [Not 24/7]",
+      "tvgId": "HumaBetangTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://v3.siar.us/humabetangtv/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:22.087Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://b1world.beritasatumedia.com/Beritasatu/B1World_manifest.m3u8",
+      "name": "IDTV (720p) [Not 24/7]",
+      "tvgId": "",
+      "group": "Indonesia",
+      "url": "https://b1world.beritasatumedia.com/Beritasatu/B1World_manifest.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:22.137Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://202.150.172.59/Indosiar/index.m3u8",
+      "name": "Indosiar HD (1080p)",
+      "tvgId": "Indosiar.id@HD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/Indosiar/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:22.267Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
+      "name": "Jogja Istimewa TV (720p)",
+      "tvgId": "JogjaIstimewaTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:23.360Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
+      "name": "JTV Madura (480p) [Not 24/7]",
+      "tvgId": "JTV.id@Madura",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:24.710Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://flv.intechmedia.net/live/ch118.m3u8",
+      "name": "KTV (720p)",
+      "tvgId": "KTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://flv.intechmedia.net/live/ch118.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (ECONNRESET).",
+      "checkedAt": "2026-12-21T05:09:25.683Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+      "name": "Madu TV (1080p) [Not 24/7]",
+      "tvgId": "MaduTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:26.090Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 2
+    },
+    {
+      "id": "http://202.150.172.59/MagnaChannel/index.m3u8",
+      "name": "Magna Channel (1080p)",
+      "tvgId": "MagnaChannel.id@SD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/MagnaChannel/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:29.851Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://stream.matrixtv.id/hls/0/stream.m3u8",
+      "name": "Matrix TV Yogyakarta (720p)",
+      "tvgId": "MatrixTVYogyakarta.id@HD",
+      "group": "Indonesia",
+      "url": "https://stream.matrixtv.id/hls/0/stream.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:26.751Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8",
+      "name": "MBG TV (1080p)",
+      "tvgId": "MBGTV.id@FHD",
+      "group": "Indonesia",
+      "url": "https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:26.943Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 2
+    },
+    {
+      "id": "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8",
+      "name": "MDTV (1080p)",
+      "tvgId": "MDTV.id@HD",
+      "group": "Indonesia",
+      "url": "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:27.610Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+      "name": "Metro TV",
+      "tvgId": "MetroTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:27.691Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
+      "name": "MGI TV (720p) [Geo-blocked]",
+      "tvgId": "MGITV.id@SD",
+      "group": "Indonesia",
+      "url": "https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:27.978Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://mic.siar.us/mic/live/mic.m3u8",
+      "name": "Music Information Channel (720p)",
+      "tvgId": "MusicInformationChannel.id@SD",
+      "group": "Indonesia",
+      "url": "https://mic.siar.us/mic/live/mic.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:29.205Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 3
+    },
+    {
+      "id": "https://www.naajiyatv.com/live/livestream.m3u8",
+      "name": "Naajiya TV (720p)",
+      "tvgId": "NaajiyaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://www.naajiyatv.com/live/livestream.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:29.528Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8",
+      "name": "Online TV Nusantara (720p) [Not 24/7]",
+      "tvgId": "OnlineTVNusantara.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:30.171Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+      "name": "Padang TV (720p) [Not 24/7]",
+      "tvgId": "PadangTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:30.206Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://pujatv.siar.us/live/pujatv.m3u8",
+      "name": "Puja TV Aceh (1080p) [Not 24/7]",
+      "tvgId": "PujaTVAceh.id@SD",
+      "group": "Indonesia",
+      "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:30.268Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 2
+    },
+    {
+      "id": "http://202.150.161.212:5000/live/channel23/playlist.m3u8",
+      "name": "Rajawali TV",
+      "tvgId": "",
+      "group": "Indonesia",
+      "url": "http://202.150.161.212:5000/live/channel23/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:31.042Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://202.150.172.59/RajawaliTV/index.m3u8",
+      "name": "Rajawali TV (1080p)",
+      "tvgId": "",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/RajawaliTV/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:31.066Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://175.158.57.130:8888/stream/channelid/412436804",
+      "name": "Rajawali TV (576i)",
+      "tvgId": "",
+      "group": "Indonesia",
+      "url": "http://175.158.57.130:8888/stream/channelid/412436804",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:31.121Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
+      "name": "RBTV Jogja (1080p) [Not 24/7]",
+      "tvgId": "RBTVJogja.id@SD",
+      "group": "Indonesia",
+      "url": "https://official.rbtvjogja.tv/live/mychannel.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:31.360Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://202.150.172.59/RCTIHD/index.m3u8",
+      "name": "RCTI HD (1080p)",
+      "tvgId": "RCTI.id@HD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/RCTIHD/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:37.852Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://mncmedia.malingtv.workers.dev/rcti.m3u8",
+      "name": "RCTI HD (720p)",
+      "tvgId": "RCTI.id@HD",
+      "group": "Indonesia",
+      "url": "https://mncmedia.malingtv.workers.dev/rcti.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 451 Unavailable For Legal Reasons",
+      "checkedAt": "2026-12-21T05:09:33.832Z",
+      "method": "",
+      "httpStatus": 451,
+      "requestCount": 1
+    },
+    {
+      "id": "https://v10.siar.us/rctv/live/playlist.m3u8",
+      "name": "RCTV (720p) [Not 24/7]",
+      "tvgId": "RCTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://v10.siar.us/rctv/live/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (CERT_HAS_EXPIRED).",
+      "checkedAt": "2026-12-21T05:09:33.934Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
+      "name": "Rinjani TV",
+      "tvgId": "RinjaniTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR).",
+      "checkedAt": "2026-12-21T05:09:35.531Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+      "name": "RRI Net (1080p)",
+      "tvgId": "RRINet.id@SD",
+      "group": "Indonesia",
+      "url": "https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:35.691Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
+      "name": "SCTV",
+      "tvgId": "SCTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:39.066Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://116.254.112.74/hls/cakralive.m3u8",
+      "name": "Semarang TV (720p)",
+      "tvgId": "SemarangTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://116.254.112.74/hls/cakralive.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:36.732Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8",
+      "name": "Simpang5 TV (360p) [Not 24/7]",
+      "tvgId": "Simpang5TV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:36.739Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+      "name": "STV (720p) [Not 24/7]",
+      "tvgId": "STV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:37.198Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
+      "name": "Surau TV",
+      "tvgId": "SurauTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "DNS gagal (ENOTFOUND).",
+      "checkedAt": "2026-12-21T05:09:38.123Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8",
+      "name": "Tegar TV Lampung (480p)",
+      "tvgId": "TegarTVLampung.id@SD",
+      "group": "Indonesia",
+      "url": "http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:38.502Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://5bf7b725107e5.streamlock.net/tegartv/tegartv/playlist.m3u8",
+      "name": "Tegar TV Lampung (480p)",
+      "tvgId": "TegarTVLampung.id@SD",
+      "group": "Indonesia",
+      "url": "https://5bf7b725107e5.streamlock.net/tegartv/tegartv/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:38.881Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://tvku.tv/hlsstream/hls/live.m3u8",
+      "name": "TVKU (720p)",
+      "tvgId": "TVKU.id@SD",
+      "group": "Indonesia",
+      "url": "https://tvku.tv/hlsstream/hls/live.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:39.299Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "http://103.18.181.69:1935/golive/livestream/playlist.m3u8",
+      "name": "TVR Parlemen (720p) [Not 24/7]",
+      "tvgId": "TVRParlemen.id@SD",
+      "group": "Indonesia",
+      "url": "http://103.18.181.69:1935/golive/livestream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (ECONNREFUSED).",
+      "checkedAt": "2026-12-21T05:09:39.435Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://ssv1.dpr.go.id/golive/livestream/playlist.m3u8",
+      "name": "TVR Parlemen (720p) [Not 24/7]",
+      "tvgId": "TVRParlemen.id@SD",
+      "group": "Indonesia",
+      "url": "https://ssv1.dpr.go.id/golive/livestream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (ECONNREFUSED).",
+      "checkedAt": "2026-12-21T05:09:39.618Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://202.150.172.59/TVRI/index.m3u8",
+      "name": "TVRI (1080p)",
+      "tvgId": "TVRI.id@HD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/TVRI/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:45.852Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "http://202.150.172.59/VTVHD/index.m3u8",
+      "name": "VTV HD (1080p)",
+      "tvgId": "VTV.id@HD",
+      "group": "Indonesia",
+      "url": "http://202.150.172.59/VTVHD/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:47.066Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10102.m3u8",
+      "name": "Crema TV",
+      "tvgId": "i10102",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10102.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 424 Failed Dependency",
+      "checkedAt": "2026-12-21T05:09:51.158Z",
+      "method": "",
+      "httpStatus": 424,
+      "requestCount": 2
+    },
+    {
+      "id": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
+      "name": "Global TV (RCTI+)",
+      "tvgId": "GTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:44.961Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/10.m3u8",
+      "name": "GTV",
+      "tvgId": "GTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/10.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 424 Failed Dependency",
+      "checkedAt": "2026-12-21T05:09:55.554Z",
+      "method": "",
+      "httpStatus": 424,
+      "requestCount": 1
+    },
+    {
+      "id": "http://125.227.210.55:1003/VideoInput/play.ts",
+      "name": "HBO",
+      "tvgId": "956",
+      "group": "Indonesia Channels",
+      "url": "http://125.227.210.55:1003/VideoInput/play.ts",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:45.207Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10023.m3u8",
+      "name": "I Am Channel (2)",
+      "tvgId": "i10023",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10023.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 424 Failed Dependency",
+      "checkedAt": "2026-12-21T05:09:55.922Z",
+      "method": "",
+      "httpStatus": 424,
+      "requestCount": 1
+    },
+    {
+      "id": "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8",
+      "name": "I Am Channel (576p)",
+      "tvgId": "IAmChannel.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:45.358Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/idx/1024.m3u8",
+      "name": "IDX (Vision+)",
+      "tvgId": "IDXChannel.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/idx/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:45.969Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10032.m3u8",
+      "name": "Madu TV",
+      "tvgId": "i10032",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10032.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 424 Failed Dependency",
+      "checkedAt": "2026-12-21T05:09:58.503Z",
+      "method": "",
+      "httpStatus": 424,
+      "requestCount": 2
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/moji/512.m3u8",
+      "name": "Moji TV (2)",
+      "tvgId": "Moji.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/moji/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:49.268Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8",
+      "name": "RTV (Indihome)",
+      "tvgId": "RTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:52.514Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 2
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/sindonews/512.m3u8",
+      "name": "SindoNews (Vision+)",
+      "tvgId": "SindoNewsTV.id",
+      "group": "Indonesia Channels",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/sindonews/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:53.209Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://astatv.karaa.web.id/api/s/i10053.m3u8",
+      "name": "The Indonesia Channel (2)",
+      "tvgId": "i10053",
+      "group": "Indonesia Channels",
+      "url": "https://astatv.karaa.web.id/api/s/i10053.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:10:12.105Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/celebrities/512.m3u8",
+      "name": "CelebritiesTV (Vision+)",
+      "tvgId": "CelebritiesTV.id",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/celebrities/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:56.880Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/mncent/512.m3u8",
+      "name": "Entertainment (Vision+)",
+      "tvgId": "Ent.id",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/mncent/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.264Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/foodtravel/512.m3u8",
+      "name": "Food Travel (Vision+)",
+      "tvgId": "FoodTravel.id",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/foodtravel/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.410Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/visionprime/1024.m3u8",
+      "name": "Vision Prime (Vision+)",
+      "tvgId": "VisionPrime.id",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/visionprime/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.513Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "http://125.227.210.55:3056/VideoInput/play.ts",
+      "name": "Animax (Vision+)",
+      "tvgId": "Animax.id",
+      "group": "Kids",
+      "url": "http://125.227.210.55:3056/VideoInput/play.ts",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 8000 ms habis.",
+      "checkedAt": "2026-12-21T05:09:57.518Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/buddystars/1024.m3u8",
+      "name": "Buddy Star (Vision+)",
+      "tvgId": "BuddyStar.id",
+      "group": "Kids",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/buddystars/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.686Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/cbeebies/512.m3u8",
+      "name": "Cbeebies (Vision+)",
+      "tvgId": "CBeebies.id",
+      "group": "Kids",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/cbeebies/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.689Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/dreamworks/1024.m3u8",
+      "name": "Dreamworks HD (Vision+)",
+      "tvgId": "DreamWorks.id",
+      "group": "Kids",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/dreamworks/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.692Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+      "name": "Mentari TV",
+      "tvgId": "MentariTV.id@SD",
+      "group": "Kids",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/kidstv/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.697Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/zoomoo/512.m3u8",
+      "name": "ZooMoo (Vision+)",
+      "tvgId": "ZooMoo.id",
+      "group": "Kids",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/zoomoo/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:57.703Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/balitv/512.m3u8",
+      "name": "Bali TV (Vision+)",
+      "tvgId": "26",
+      "group": "Local Channels",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/balitv/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:58.427Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+      "name": "JTV (Vision +)",
+      "tvgId": "auto.jtv.vision",
+      "group": "Local Channels",
+      "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-21T05:09:58.433Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/DMI/512.m3u8",
+      "name": "DMI TV (2)",
+      "tvgId": "auto.dmi.tv",
+      "group": "Moslem Channel",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/DMI/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.212Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/muslimtv/512.m3u8",
+      "name": "Muslim TV",
+      "tvgId": "auto.muslim.tv",
+      "group": "Moslem Channel",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/muslimtv/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.217Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/TV9/512.m3u8",
+      "name": "TV9 NU",
+      "tvgId": "auto.tv9.nu",
+      "group": "Moslem Channel",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/TV9/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.221Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/musiktv/1024.m3u8",
+      "name": "Musik TV",
+      "tvgId": "MusicTV.id@SD",
+      "group": "Music",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/musiktv/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.361Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/aljazeera/512.m3u8",
+      "name": "Al Jazeera English (Vision+)",
+      "tvgId": "AlJazeeraEnglish.id",
+      "group": "News",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/aljazeera/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.365Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/cna/512.m3u8",
+      "name": "Channel News Asia (Vision+)",
+      "tvgId": "CNA.id",
+      "group": "News",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/cna/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.370Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/foxnews/512.m3u8",
+      "name": "FOX News (Vision+)",
+      "tvgId": "FOXNews.id",
+      "group": "News",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/foxnews/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.817Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/france24/512.m3u8",
+      "name": "France 24 (2)",
+      "tvgId": "France24English.id",
+      "group": "News",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/france24/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.822Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/nhkworld/512.m3u8",
+      "name": "NHK World Japan (Channel Feed)",
+      "tvgId": "NHKWorldJapan.id",
+      "group": "News",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/nhkworld/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.827Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/axn/1024.m3u8",
+      "name": "AXN (Vision+)",
+      "tvgId": "AXN.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/axn/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.831Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/celestialclassic/512.m3u8",
+      "name": "CCM (Vision+)",
+      "tvgId": "CCM.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/celestialclassic/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.835Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/celestialmovies/512.m3u8",
+      "name": "Celestial Movies (Vision+)",
+      "tvgId": "CelestialMovies.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/celestialmovies/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.839Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/cineedge/1024.m3u8",
+      "name": "Cineedge (Vision+)",
+      "tvgId": "CineEdge.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/cineedge/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.843Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/galaxy/1024.m3u8",
+      "name": "Galaxy (Vision+)",
+      "tvgId": "Galaxy.id@SD",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/galaxy/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.847Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/galaxyprem/1024.m3u8",
+      "name": "Galaxy Premium (Vision+)",
+      "tvgId": "GALAXYPremium.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/galaxyprem/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.851Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/hitsmovies/1024.m3u8",
+      "name": "HitsMovies (Vision+)",
+      "tvgId": "HitsMovies.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/hitsmovies/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.855Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/kix/512.m3u8",
+      "name": "KIX (Vision+)",
+      "tvgId": "KIX.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/kix/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.859Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/originals/1024.m3u8",
+      "name": "ORIGINALS (Vision+)",
+      "tvgId": "Originals.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/originals/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.864Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/universal/1024.m3u8",
+      "name": "STUDIO UNIVERSAL (Vision+)",
+      "tvgId": "StudioUniversal.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/universal/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.867Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/superrix/1024.m3u8",
+      "name": "SUPERRIX (Vision+)",
+      "tvgId": "Superrix.id",
+      "group": "Premium Movies",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/superrix/1024.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:09:59.872Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/life/512.m3u8",
+      "name": "LIFE (Vision+)",
+      "tvgId": "LIFE.id",
+      "group": "Religious",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/life/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:10:02.539Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://dsgtq5sngxkde.cloudfront.net/reformed/512.m3u8",
+      "name": "Reformed21 (Vision+)",
+      "tvgId": "Reformed 21",
+      "group": "Religious",
+      "url": "https://dsgtq5sngxkde.cloudfront.net/reformed/512.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-21T05:10:02.544Z",
+      "method": "",
+      "httpStatus": 403,
+      "requestCount": 1
+    },
+    {
+      "id": "https://files.catbox.moe/scx9sh.mp4",
+      "name": "beIN Sports Xtra (Alt 2)",
+      "tvgId": "itzplay.id",
+      "group": "Sports",
+      "url": "https://files.catbox.moe/scx9sh.mp4",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (UND_ERR_SOCKET).",
+      "checkedAt": "2026-12-21T05:10:02.548Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
+    }
+  ]
+}
