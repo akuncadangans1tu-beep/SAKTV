@@ -42,7 +42,7 @@ export const SOURCE_CONFIG = [
     playlist: 'https://github.com/m3ulink/m3u/blob/main/denstv.m3u',
     filePath: path.join(PROJECT_ROOT, 'sources/dens-tv.m3u'),
     filter: 'curated',
-    description: 'Kandidat Local/International komunitas + tangkapan browser; bukan feed resmi Dens.TV',
+    description: 'Kandidat Local/International komunitas + endpoint alternatif dan tangkapan browser; bukan feed resmi Dens.TV',
   },
   {
     id: 'tvri-official',
