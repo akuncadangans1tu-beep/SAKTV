@@ -10,11 +10,11 @@ SAKTV menggabungkan tautan channel Indonesia dari dua playlist upstream dan bebe
 | --- | --- | --- |
 | [dhasap/dhanytv](https://github.com/dhasap/dhanytv) | `dhanytv-ott.m3u` | Mengambil channel ber-ID Indonesia atau kategori lokal yang dikenali. |
 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | `streams/id.m3u` | Mengambil daftar negara Indonesia. |
-| Dens.TV + komunitas | `sources/dens-tv.m3u` | Snapshot berisi 22 kandidat Local dan 15 International dari grup terkait pada [playlist komunitas m3ulink](https://github.com/m3ulink/m3u/blob/main/denstv.m3u); grup Premium dan URL DW TV bertoken dikecualikan. Ini bukan feed resmi Dens.TV, dan kandidat komunitas tidak membuktikan akses gratis saat ini atau hak redistribusi. |
+| Dens.TV + komunitas | `sources/dens-tv.m3u` | Snapshot berisi 22 kandidat Local dan 15 International dari grup [playlist komunitas m3ulink](https://github.com/m3ulink/m3u/blob/main/denstv.m3u), ditambah 5 URL alternatif Local yang sudah ada di katalog DhanyTV/iptv-org dan lolos satu pemeriksaan sesaat. Grup Premium dan URL DW TV bertoken dikecualikan. Ini bukan feed resmi Dens.TV; status gratis dan hak redistribusi tidak dibuktikan oleh playlist komunitas. |
 | [TVRI Official](https://tvri.go.id/saluran) | `sources/tvri-official.m3u` | Menggunakan HLS resmi TVRI Sport; menggantikan URL TVRI Sport lama yang timeout. |
 | [Angel TV](https://www.angeltv.org/livestream/indonesia) | `sources/angel-tv.m3u` | Menambahkan tautan HLS untuk siaran Angel TV Indonesia. |
 
-Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia. Snapshot `sources/dens-tv.m3u` saat ini memuat 37 kandidat (22 Local, 15 International) yang dikelompokkan oleh sumber komunitas; URL bertoken tidak disimpan. Semua kandidat tetap melewati pemeriksaan availability sebelum diterbitkan. Pemeriksaan itu hanya mengukur respons sesaat dan tidak menjamin pemutaran penuh, akses tanpa pembatasan wilayah, status gratis, atau hak redistribusi. Playlist ini bukan feed resmi Dens.TV.
+Kartu sumber menggunakan logo dari situs penyiar atau fallback teks bila gambar tidak tersedia. Snapshot `sources/dens-tv.m3u` saat ini memuat 42 entri kandidat (27 Local, 15 International): 37 dari grup playlist komunitas dan 5 endpoint alternatif yang URL-nya sudah ada lewat sumber lain. Lima endpoint alternatif itu menambah atribusi Dens.TV, bukan URL stream unik baru di katalog gabungan. Semua kandidat tetap melewati pemeriksaan availability sebelum diterbitkan; pemeriksaan hanya mengukur respons sesaat dan tidak menjamin pemutaran penuh, akses tanpa pembatasan wilayah, status gratis, atau hak redistribusi. Playlist ini bukan feed resmi Dens.TV.
 
 ### Menangkap URL HLS Dens.TV dari browser
 

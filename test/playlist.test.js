@@ -18,6 +18,13 @@ const OFFICIAL_TVRI_URL = 'https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/
 const ANGEL_TV_URL = 'https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8';
 const SHARED_DENS_URL = 'https://stream.example.test/dens-play.m3u8';
 const DENS_TV_URL = 'https://stream.example.test/dens-food.m3u8';
+const DENS_ALTERNATE_URLS = [
+  'https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8',
+  'https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8',
+  'https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8',
+  'https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-',
+  'https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8',
+];
 
 const DHANY_PLAYLIST = `#EXTM3U
 #EXTINF:-1 tvg-id="SCTV.id" tvg-name="SCTV" tvg-logo="https://logo.example.test/sctv.png" group-title="Indonesia Channels",SCTV HD
@@ -99,12 +106,14 @@ test('sumber Dens.TV berisi kandidat Local dan International tanpa Premium atau 
     [...new Set(scopedEntries.map((entry) => entry.group))]
       .map((group) => [group, scopedEntries.filter((entry) => entry.group === group).length]),
   );
-  assert.equal(scopedEntries.length, 37);
-  assert.deepEqual(countsByGroup, { 'Local Channel': 22, 'International Channel': 15 });
+  assert.equal(scopedEntries.length, 42);
+  assert.deepEqual(countsByGroup, { 'Local Channel': 27, 'International Channel': 15 });
+  assert.equal(new Set(entries.map((entry) => entry.url)).size, entries.length);
   assert.ok(entries.every((entry) => ['Local Channel', 'International Channel', 'Dens.TV'].includes(entry.group)));
   assert.equal(entries.some((entry) => /premium|dw tv/i.test(`${entry.group} ${entry.name}`)), false);
   assert.ok(scopedEntries.some((entry) => entry.name === 'Metro TV'));
   assert.ok(scopedEntries.some((entry) => entry.name === 'CNA'));
+  assert.deepEqual(entries.filter((entry) => DENS_ALTERNATE_URLS.includes(entry.url)).map((entry) => entry.url).sort(), [...DENS_ALTERNATE_URLS].sort());
 
   const catalog = buildCatalog({ ...TEST_SOURCE_TEXTS, [source.id]: sourceText }, { environment: {} });
   assert.equal(catalog.channels.filter((channel) => channel.sources.includes(source.id)).length, entries.length);
@@ -112,8 +121,20 @@ test('sumber Dens.TV berisi kandidat Local dan International tanpa Premium atau 
     const url = new URL(entry.url);
     assert.equal(url.protocol, 'https:');
     assert.ok(url.hostname === 'dens.tv' || url.hostname.endsWith('.dens.tv'));
-    assert.ok(entry.options.some((option) => option === '#EXTVLCOPT:http-referrer=https://www.dens.tv/'));
-    assert.ok(entry.options.some((option) => option === '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36'));
+    if (DENS_ALTERNATE_URLS.includes(entry.url)) {
+      if (entry.url === DENS_ALTERNATE_URLS[0]) {
+        assert.deepEqual(entry.options, []);
+      } else {
+        assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-referrer=https://')));
+        assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-user-agent=')));
+      }
+    } else if (entry.group === 'Dens.TV') {
+      assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-referrer=https://')));
+      assert.ok(entry.options.some((option) => option.startsWith('#EXTVLCOPT:http-user-agent=')));
+    } else {
+      assert.ok(entry.options.some((option) => option === '#EXTVLCOPT:http-referrer=https://www.dens.tv/'));
+      assert.ok(entry.options.some((option) => option === '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36'));
+    }
     for (const [name, value] of url.searchParams) {
       assert.doesNotMatch(name, /token|secret|credential|signature|authorization|auth|session|password|(?:api|access)[_-]?key|^jwt$|^sig$/i);
       if (/^(?:userid|user_id|user-id)$/i.test(name)) assert.ok(['lite', 'web'].includes(value.toLowerCase()));
@@ -126,21 +147,21 @@ test('kandidat Dens.TV Local/International hanya diterbitkan setelah lolos avail
   const sourceText = await readFile(source.filePath, 'utf8');
   const sourceEntries = parseM3U(sourceText, source.id);
   const candidates = buildCatalog({ ...TEST_SOURCE_TEXTS, [source.id]: sourceText }, { environment: {} });
-  const availableUrl = sourceEntries[0].url;
+  const availableUrls = new Set(DENS_ALTERNATE_URLS);
   const checkedAt = '2026-12-21T00:00:00.000Z';
   const checks = candidates.channels.map((channel) => ({
     url: channel.url,
-    status: channel.url === availableUrl ? 'available' : 'unavailable',
-    reason: channel.url === availableUrl ? 'Respons media awal terjangkau.' : 'Belum lolos pemeriksaan simulasi.',
+    status: availableUrls.has(channel.url) ? 'available' : 'unavailable',
+    reason: availableUrls.has(channel.url) ? 'Respons media awal terjangkau.' : 'Belum lolos pemeriksaan simulasi.',
     checkedAt,
     method: 'hls-first-segment',
   }));
   const { catalog, report } = separateCatalogByHealth(candidates, checks, { checkedAt });
 
-  assert.deepEqual(catalog.channels.map((channel) => channel.url), [availableUrl]);
-  assert.deepEqual(catalog.channels[0].sources, ['dens-tv']);
-  assert.equal(parseM3U(serializeM3U(catalog)).length, 1);
-  assert.equal(report.unavailable.filter((channel) => channel.sources.includes('dens-tv')).length, sourceEntries.length - 1);
+  assert.deepEqual(catalog.channels.map((channel) => channel.url).sort(), [...availableUrls].sort());
+  assert.ok(catalog.channels.every((channel) => channel.sources.includes('dens-tv')));
+  assert.equal(parseM3U(serializeM3U(catalog)).length, availableUrls.size);
+  assert.equal(report.unavailable.filter((channel) => channel.sources.includes('dens-tv')).length, sourceEntries.length - availableUrls.size);
 });
 
 test('parser menangani koma di atribut EXTINF yang dikutip', () => {
