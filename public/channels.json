@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:16:58.252Z",
+  "generatedAt": "2026-12-21T06:30:46.896Z",
   "playlistUrl": "https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u",
   "sources": [
     {
@@ -12,8 +12,8 @@
       "parsed": 2533,
       "matched": 208,
       "added": 208,
-      "available": 152,
-      "unavailable": 56
+      "available": 151,
+      "unavailable": 57
     },
     {
       "id": "iptv-org",
@@ -25,20 +25,20 @@
       "parsed": 182,
       "matched": 180,
       "added": 113,
-      "available": 115,
-      "unavailable": 65
+      "available": 117,
+      "unavailable": 63
     },
     {
       "id": "dens-tv",
       "name": "Dens.TV + komunitas",
       "repository": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
       "playlist": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
-      "description": "Kandidat Local/International komunitas + tangkapan browser; bukan feed resmi Dens.TV",
+      "description": "Kandidat Local/International komunitas + endpoint alternatif dan tangkapan browser; bukan feed resmi Dens.TV",
       "logoUrl": "",
-      "parsed": 37,
-      "matched": 37,
+      "parsed": 42,
+      "matched": 42,
       "added": 37,
-      "available": 0,
+      "available": 5,
       "unavailable": 37
     },
     {
@@ -69,7 +69,7 @@
     }
   ],
   "stats": {
-    "streams": 205,
+    "streams": 206,
     "channels": 188,
     "categories": 13
   },
@@ -111,7 +111,7 @@
       "identity": "id:carubantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.303Z",
+        "checkedAt": "2026-12-21T06:30:46.973Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -138,7 +138,7 @@
       "identity": "id:musicinformationchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.303Z",
+        "checkedAt": "2026-12-21T06:30:46.973Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -165,7 +165,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.303Z",
+        "checkedAt": "2026-12-21T06:30:46.973Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -192,7 +192,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.303Z",
+        "checkedAt": "2026-12-21T06:30:46.973Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -219,7 +219,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.303Z",
+        "checkedAt": "2026-12-21T06:30:46.974Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -244,7 +244,7 @@
       "identity": "id:aktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.955Z",
+        "checkedAt": "2026-12-21T06:30:48.406Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -267,7 +267,7 @@
       "identity": "id:albahjahtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:58.998Z",
+        "checkedAt": "2026-12-21T06:30:48.441Z",
         "method": "direct-stream-bytes",
         "httpStatus": 200
       }
@@ -290,7 +290,7 @@
       "identity": "id:alwafatarim",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:59.736Z",
+        "checkedAt": "2026-12-21T06:30:49.073Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -315,7 +315,7 @@
       "identity": "id:ashiiltv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:16:59.769Z",
+        "checkedAt": "2026-12-21T06:30:49.280Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -340,7 +340,7 @@
       "identity": "id:astroblitartv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:00.178Z",
+        "checkedAt": "2026-12-21T06:30:49.572Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -363,7 +363,7 @@
       "identity": "id:balikpapantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:00.467Z",
+        "checkedAt": "2026-12-21T06:30:49.775Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -386,7 +386,7 @@
       "identity": "id:bandungtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:00.729Z",
+        "checkedAt": "2026-12-21T06:30:50.022Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -409,7 +409,7 @@
       "identity": "id:banjartv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:00.774Z",
+        "checkedAt": "2026-12-21T06:30:50.087Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -432,30 +432,7 @@
       "identity": "id:bantentv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:00.934Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
-      "name": "Banyumas TV (720p) [Not 24/7]",
-      "tvgId": "BMSTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"BMSTV.id@SD\",Banyumas TV (720p) [Not 24/7]",
-      "identity": "id:bmstv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-21T06:17:01.336Z",
+        "checkedAt": "2026-12-21T06:30:50.568Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -478,7 +455,32 @@
       "identity": "id:batamtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:00.867Z",
+        "checkedAt": "2026-12-21T06:30:51.065Z",
+        "method": "hls-first-segment",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://flv.intechmedia.net/live/ch112.m3u8",
+      "name": "BN Channel (720p)",
+      "tvgId": "BNChannel.id@SD",
+      "logo": "",
+      "group": "Indonesia",
+      "url": "https://flv.intechmedia.net/live/ch112.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "options": [
+        "#EXTVLCOPT:http-referrer=https://youtv.live/"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"BNChannel.id@SD\",BN Channel (720p)",
+      "identity": "id:bnchannel",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-21T06:30:51.446Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -501,7 +503,7 @@
       "identity": "id:brtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:02.026Z",
+        "checkedAt": "2026-12-21T06:30:51.467Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -524,7 +526,7 @@
       "identity": "id:btv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:02.042Z",
+        "checkedAt": "2026-12-21T06:30:51.478Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -549,7 +551,7 @@
       "identity": "id:cnnindonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:02.218Z",
+        "checkedAt": "2026-12-21T06:30:51.980Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -562,17 +564,19 @@
       "group": "Indonesia",
       "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8",
       "sources": [
-        "iptv-org"
+        "iptv-org",
+        "dens-tv"
       ],
       "sourceNames": [
-        "iptv-org"
+        "iptv-org",
+        "Dens.TV + komunitas"
       ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"DensFoodChannel.id@SD\",Dens Food Channel [Not 24/7]",
       "identity": "id:densfoodchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:02.310Z",
+        "checkedAt": "2026-12-21T06:30:52.472Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -595,7 +599,7 @@
       "identity": "id:dhohotv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:02.843Z",
+        "checkedAt": "2026-12-21T06:30:52.528Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -618,7 +622,7 @@
       "identity": "id:dtvi",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:03.216Z",
+        "checkedAt": "2026-12-21T06:30:53.345Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -641,7 +645,7 @@
       "identity": "id:dutatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:03.819Z",
+        "checkedAt": "2026-12-21T06:30:54.037Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -664,7 +668,7 @@
       "identity": "id:fajartv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:04.054Z",
+        "checkedAt": "2026-12-21T06:30:54.325Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -687,7 +691,7 @@
       "identity": "id:ficomchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:04.092Z",
+        "checkedAt": "2026-12-21T06:30:54.631Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -712,7 +716,7 @@
       "identity": "id:indonesianatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:05.176Z",
+        "checkedAt": "2026-12-21T06:30:55.040Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -735,7 +739,7 @@
       "identity": "id:jambitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:05.413Z",
+        "checkedAt": "2026-12-21T06:30:55.826Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -760,7 +764,7 @@
       "identity": "id:jektv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:05.440Z",
+        "checkedAt": "2026-12-21T06:30:55.832Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -783,7 +787,7 @@
       "identity": "id:jogjatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:06.711Z",
+        "checkedAt": "2026-12-21T06:30:57.037Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -806,7 +810,7 @@
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:07.174Z",
+        "checkedAt": "2026-12-21T06:30:58.147Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -829,7 +833,7 @@
       "identity": "id:magnachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:08.613Z",
+        "checkedAt": "2026-12-21T06:30:59.659Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -855,7 +859,7 @@
       "identity": "id:mdtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:09.054Z",
+        "checkedAt": "2026-12-21T06:31:00.454Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -880,7 +884,7 @@
       "identity": "id:mgstv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:10.269Z",
+        "checkedAt": "2026-12-21T06:31:02.055Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -903,7 +907,7 @@
       "identity": "id:moji",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:10.378Z",
+        "checkedAt": "2026-12-21T06:31:02.408Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -926,7 +930,7 @@
       "identity": "id:mqtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:10.449Z",
+        "checkedAt": "2026-12-21T06:31:03.034Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -949,9 +953,34 @@
       "identity": "id:nabawitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:11.295Z",
+        "checkedAt": "2026-12-21T06:31:03.723Z",
         "method": "direct-stream-bytes",
         "httpStatus": 200
+      }
+    },
+    {
+      "id": "https://pujatv.siar.us/live/pujatv.m3u8",
+      "name": "Puja TV Aceh (1080p) [Not 24/7]",
+      "tvgId": "PujaTVAceh.id@SD",
+      "logo": "",
+      "group": "Indonesia",
+      "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "options": [
+        "#EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"PujaTVAceh.id@SD\",Puja TV Aceh (1080p) [Not 24/7]",
+      "identity": "id:pujatvaceh",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-21T06:31:04.382Z",
+        "method": "hls-first-segment",
+        "httpStatus": 206
       }
     },
     {
@@ -974,7 +1003,7 @@
       "identity": "id:radarlampungtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:12.003Z",
+        "checkedAt": "2026-12-21T06:31:04.485Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -997,7 +1026,7 @@
       "identity": "id:radartasikmalayatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:12.616Z",
+        "checkedAt": "2026-12-21T06:31:04.765Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1023,7 +1052,7 @@
       "identity": "id:rcti",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:14.305Z",
+        "checkedAt": "2026-12-21T06:31:06.173Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1046,7 +1075,7 @@
       "identity": "id:riautv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:16.201Z",
+        "checkedAt": "2026-12-21T06:31:07.311Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1069,7 +1098,7 @@
       "identity": "id:saliratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:17.701Z",
+        "checkedAt": "2026-12-21T06:31:08.814Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1092,7 +1121,7 @@
       "identity": "id:saliratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:17.777Z",
+        "checkedAt": "2026-12-21T06:31:09.156Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1115,7 +1144,7 @@
       "identity": "id:sampittv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:17.879Z",
+        "checkedAt": "2026-12-21T06:31:09.338Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1140,7 +1169,7 @@
       "identity": "id:selaparangtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:18.039Z",
+        "checkedAt": "2026-12-21T06:31:09.507Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1163,7 +1192,7 @@
       "identity": "id:smtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:18.733Z",
+        "checkedAt": "2026-12-21T06:31:10.309Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1188,7 +1217,7 @@
       "identity": "id:sriwijayatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:18.942Z",
+        "checkedAt": "2026-12-21T06:31:10.471Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1213,7 +1242,7 @@
       "identity": "id:suarasurabayavisualradio",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:19.189Z",
+        "checkedAt": "2026-12-21T06:31:11.006Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1236,7 +1265,7 @@
       "identity": "id:sultratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:19.775Z",
+        "checkedAt": "2026-12-21T06:31:11.452Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1259,7 +1288,7 @@
       "identity": "id:tatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:20.034Z",
+        "checkedAt": "2026-12-21T06:31:12.082Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1282,7 +1311,7 @@
       "identity": "id:transtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:20.684Z",
+        "checkedAt": "2026-12-21T06:31:12.961Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1305,7 +1334,7 @@
       "identity": "id:trans7",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:20.748Z",
+        "checkedAt": "2026-12-21T06:31:13.007Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1328,7 +1357,7 @@
       "identity": "id:tvtabalong",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:21.008Z",
+        "checkedAt": "2026-12-21T06:31:13.370Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1351,7 +1380,7 @@
       "identity": "id:tvri",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:21.307Z",
+        "checkedAt": "2026-12-21T06:31:14.201Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1376,9 +1405,32 @@
       "identity": "id:uchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:21.471Z",
+        "checkedAt": "2026-12-21T06:31:14.203Z",
         "method": "hls-first-segment",
         "httpStatus": 200
+      }
+    },
+    {
+      "id": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+      "name": "UGTV (720p)",
+      "tvgId": "UGTV.id@SD",
+      "logo": "",
+      "group": "Indonesia",
+      "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"UGTV.id@SD\",UGTV (720p)",
+      "identity": "id:ugtv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-21T06:31:14.300Z",
+        "method": "hls-first-segment",
+        "httpStatus": 206
       }
     },
     {
@@ -1401,7 +1453,7 @@
       "identity": "id:usmtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:21.757Z",
+        "checkedAt": "2026-12-21T06:31:14.782Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1424,7 +1476,7 @@
       "identity": "id:yoyinternational",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:21.899Z",
+        "checkedAt": "2026-12-21T06:31:15.155Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1449,7 +1501,7 @@
       "identity": "id:ahsantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:22.116Z",
+        "checkedAt": "2026-12-21T06:31:15.430Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1472,7 +1524,7 @@
       "identity": "id:i10003",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:22.271Z",
+        "checkedAt": "2026-12-21T06:31:15.669Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -1495,7 +1547,7 @@
       "identity": "id:77",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:22.271Z",
+        "checkedAt": "2026-12-21T06:31:16.193Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1518,7 +1570,7 @@
       "identity": "id:2667",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:24.303Z",
+        "checkedAt": "2026-12-21T06:31:18.025Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -1543,7 +1595,7 @@
       "identity": "id:antv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:25.099Z",
+        "checkedAt": "2026-12-21T06:31:18.833Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1566,7 +1618,7 @@
       "identity": "id:ashiiltv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:26.633Z",
+        "checkedAt": "2026-12-21T06:31:19.170Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1589,7 +1641,7 @@
       "identity": "id:i10005",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:27.068Z",
+        "checkedAt": "2026-12-21T06:31:21.174Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1612,7 +1664,7 @@
       "identity": "id:bandungtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:27.368Z",
+        "checkedAt": "2026-12-21T06:31:21.334Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -1635,7 +1687,7 @@
       "identity": "id:auto banjar tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:28.143Z",
+        "checkedAt": "2026-12-21T06:31:21.996Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1658,7 +1710,7 @@
       "identity": "id:auto banten tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:28.513Z",
+        "checkedAt": "2026-12-21T06:31:22.814Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1681,30 +1733,7 @@
       "identity": "id:berita satu",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:29.294Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://astatv.karaa.web.id/api/s/i10010.m3u8",
-      "name": "BMS TV",
-      "tvgId": "i10010",
-      "logo": "https://astatv.karaa.web.id/logo/i10010.png",
-      "group": "Indonesia Channels",
-      "url": "https://astatv.karaa.web.id/api/s/i10010.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"i10010\" tvg-name=\"BMS TV\" tvg-logo=\"https://astatv.karaa.web.id/logo/i10010.png\" group-title=\"Indonesia Channels\",BMS TV",
-      "identity": "id:i10010",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-21T06:17:29.692Z",
+        "checkedAt": "2026-12-21T06:31:23.327Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1727,7 +1756,7 @@
       "identity": "id:bn channel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:22.656Z",
+        "checkedAt": "2026-12-21T06:31:16.199Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1756,7 +1785,7 @@
       "identity": "id:bnchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:22.917Z",
+        "checkedAt": "2026-12-21T06:31:16.449Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1781,7 +1810,7 @@
       "identity": "id:auto bungo tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:23.056Z",
+        "checkedAt": "2026-12-21T06:31:17.963Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1804,7 +1833,7 @@
       "identity": "id:i10013",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:30.124Z",
+        "checkedAt": "2026-12-21T06:31:25.069Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -1827,7 +1856,7 @@
       "identity": "id:auto cnbc",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:30.478Z",
+        "checkedAt": "2026-12-21T06:31:25.221Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1855,7 +1884,7 @@
       "identity": "id:cnbcindonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:23.061Z",
+        "checkedAt": "2026-12-21T06:31:18.315Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1881,7 +1910,7 @@
       "identity": "id:cnn indonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:24.403Z",
+        "checkedAt": "2026-12-21T06:31:18.575Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1906,7 +1935,7 @@
       "identity": "id:daaitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:24.531Z",
+        "checkedAt": "2026-12-21T06:31:18.643Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1929,7 +1958,7 @@
       "identity": "id:5481",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:31.523Z",
+        "checkedAt": "2026-12-21T06:31:27.033Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1952,7 +1981,7 @@
       "identity": "id:auto dhoho tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.014Z",
+        "checkedAt": "2026-12-21T06:31:27.095Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -1975,7 +2004,7 @@
       "identity": "id:i10103",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.399Z",
+        "checkedAt": "2026-12-21T06:31:28.014Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -2000,7 +2029,7 @@
       "identity": "id:dmitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:24.544Z",
+        "checkedAt": "2026-12-21T06:31:18.743Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2023,7 +2052,7 @@
       "identity": "id:i10020",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.602Z",
+        "checkedAt": "2026-12-21T06:31:28.518Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2046,7 +2075,7 @@
       "identity": "id:auto ficom channel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:33.221Z",
+        "checkedAt": "2026-12-21T06:31:30.022Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2069,7 +2098,7 @@
       "identity": "id:5482",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:34.178Z",
+        "checkedAt": "2026-12-21T06:31:30.786Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2098,7 +2127,7 @@
       "identity": "id:garudatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:24.731Z",
+        "checkedAt": "2026-12-21T06:31:19.390Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2121,7 +2150,7 @@
       "identity": "id:i10023",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:35.632Z",
+        "checkedAt": "2026-12-21T06:31:32.549Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2148,7 +2177,7 @@
       "identity": "id:iamchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:25.361Z",
+        "checkedAt": "2026-12-21T06:31:20.058Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2175,7 +2204,7 @@
       "identity": "id:indonesiana tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:36.267Z",
+        "checkedAt": "2026-12-21T06:31:32.624Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2198,7 +2227,7 @@
       "identity": "id:indosiar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:37.394Z",
+        "checkedAt": "2026-12-21T06:31:33.919Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2221,7 +2250,7 @@
       "identity": "id:inews",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:25.435Z",
+        "checkedAt": "2026-12-21T06:31:20.566Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2244,7 +2273,7 @@
       "identity": "id:auto jambi tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:37.741Z",
+        "checkedAt": "2026-12-21T06:31:34.120Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2269,7 +2298,7 @@
       "identity": "id:jawapostv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:25.447Z",
+        "checkedAt": "2026-12-21T06:31:21.624Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2294,7 +2323,7 @@
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:26.675Z",
+        "checkedAt": "2026-12-21T06:31:22.835Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2319,7 +2348,7 @@
       "identity": "id:kawanuatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:27.031Z",
+        "checkedAt": "2026-12-21T06:31:23.365Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2342,7 +2371,7 @@
       "identity": "id:5485",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:37.922Z",
+        "checkedAt": "2026-12-21T06:31:34.719Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2355,10 +2384,12 @@
       "group": "Indonesia Channels",
       "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
       "sources": [
-        "dhanytv"
+        "dhanytv",
+        "dens-tv"
       ],
       "sourceNames": [
-        "DhanyTV"
+        "DhanyTV",
+        "Dens.TV + komunitas"
       ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
@@ -2371,7 +2402,7 @@
       "identity": "id:kompastv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:26.685Z",
+        "checkedAt": "2026-12-21T06:31:22.863Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2396,7 +2427,7 @@
       "identity": "id:auto lingkartv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:27.284Z",
+        "checkedAt": "2026-12-21T06:31:23.587Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2419,7 +2450,7 @@
       "identity": "id:1082",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:38.234Z",
+        "checkedAt": "2026-12-21T06:31:35.034Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2444,7 +2475,7 @@
       "identity": "id:madanitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:28.219Z",
+        "checkedAt": "2026-12-21T06:31:24.540Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2457,10 +2488,12 @@
       "group": "Indonesia Channels",
       "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8",
       "sources": [
-        "dhanytv"
+        "dhanytv",
+        "dens-tv"
       ],
       "sourceNames": [
-        "DhanyTV"
+        "DhanyTV",
+        "Dens.TV + komunitas"
       ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
@@ -2473,7 +2506,7 @@
       "identity": "id:magnachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:28.569Z",
+        "checkedAt": "2026-12-21T06:31:25.065Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2502,7 +2535,7 @@
       "identity": "id:mdtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:28.973Z",
+        "checkedAt": "2026-12-21T06:31:25.265Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2525,7 +2558,7 @@
       "identity": "id:725",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:39.385Z",
+        "checkedAt": "2026-12-21T06:31:36.614Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2548,7 +2581,7 @@
       "identity": "id:mnctv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:39.978Z",
+        "checkedAt": "2026-12-21T06:31:38.146Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2577,7 +2610,7 @@
       "identity": "id:moji",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:29.135Z",
+        "checkedAt": "2026-12-21T06:31:25.770Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2600,7 +2633,7 @@
       "identity": "id:i10035",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:40.687Z",
+        "checkedAt": "2026-12-21T06:31:39.109Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2623,7 +2656,7 @@
       "identity": "id:724",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:40.718Z",
+        "checkedAt": "2026-12-21T06:31:39.713Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -2646,7 +2679,7 @@
       "identity": "id:5486",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.489Z",
+        "checkedAt": "2026-12-21T06:31:40.656Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -2671,7 +2704,7 @@
       "identity": "id:nusantaratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:29.372Z",
+        "checkedAt": "2026-12-21T06:31:26.342Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2684,10 +2717,12 @@
       "group": "Indonesia Channels",
       "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
       "sources": [
-        "dhanytv"
+        "dhanytv",
+        "dens-tv"
       ],
       "sourceNames": [
-        "DhanyTV"
+        "DhanyTV",
+        "Dens.TV + komunitas"
       ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
@@ -2700,7 +2735,7 @@
       "identity": "id:auto nusantara tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:30.131Z",
+        "checkedAt": "2026-12-21T06:31:26.582Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2723,7 +2758,7 @@
       "identity": "id:i10037",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:42.824Z",
+        "checkedAt": "2026-12-21T06:31:42.385Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2750,7 +2785,7 @@
       "identity": "id:pktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:30.579Z",
+        "checkedAt": "2026-12-21T06:31:26.977Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2775,7 +2810,7 @@
       "identity": "id:pontv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:30.729Z",
+        "checkedAt": "2026-12-21T06:31:27.416Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2798,7 +2833,7 @@
       "identity": "id:rcti",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:43.668Z",
+        "checkedAt": "2026-12-21T06:31:43.445Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2821,7 +2856,7 @@
       "identity": "id:i10040",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:43.920Z",
+        "checkedAt": "2026-12-21T06:31:43.736Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2846,7 +2881,7 @@
       "identity": "id:110",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:31.937Z",
+        "checkedAt": "2026-12-21T06:31:27.782Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2871,7 +2906,7 @@
       "identity": "id:rtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.021Z",
+        "checkedAt": "2026-12-21T06:31:27.962Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2894,7 +2929,7 @@
       "identity": "id:i10042",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:44.644Z",
+        "checkedAt": "2026-12-21T06:31:46.311Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -2921,7 +2956,7 @@
       "identity": "id:salamtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.091Z",
+        "checkedAt": "2026-12-21T06:31:28.919Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2944,7 +2979,7 @@
       "identity": "id:i10043",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:45.230Z",
+        "checkedAt": "2026-12-21T06:31:46.618Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2971,7 +3006,7 @@
       "identity": "id:sangajitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.415Z",
+        "checkedAt": "2026-12-21T06:31:29.040Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -2994,7 +3029,7 @@
       "identity": "id:sctv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:45.597Z",
+        "checkedAt": "2026-12-21T06:31:47.059Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3017,7 +3052,7 @@
       "identity": "id:i10047",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:45.747Z",
+        "checkedAt": "2026-12-21T06:31:47.171Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3044,7 +3079,7 @@
       "identity": "id:smtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:32.915Z",
+        "checkedAt": "2026-12-21T06:31:29.160Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3067,7 +3102,7 @@
       "identity": "id:i10049",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:46.246Z",
+        "checkedAt": "2026-12-21T06:31:47.943Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -3094,7 +3129,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:33.007Z",
+        "checkedAt": "2026-12-21T06:31:29.194Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3121,7 +3156,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:33.315Z",
+        "checkedAt": "2026-12-21T06:31:29.308Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3148,7 +3183,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:33.499Z",
+        "checkedAt": "2026-12-21T06:31:30.305Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3171,7 +3206,7 @@
       "identity": "id:5480",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:46.316Z",
+        "checkedAt": "2026-12-21T06:31:48.954Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3198,7 +3233,7 @@
       "identity": "id:surautv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:33.780Z",
+        "checkedAt": "2026-12-21T06:31:30.411Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3221,7 +3256,7 @@
       "identity": "id:i10052",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:47.145Z",
+        "checkedAt": "2026-12-21T06:31:48.960Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3246,7 +3281,7 @@
       "identity": "id:theindonesiachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:34.334Z",
+        "checkedAt": "2026-12-21T06:31:30.707Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -3269,7 +3304,7 @@
       "identity": "id:i10053",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:47.844Z",
+        "checkedAt": "2026-12-21T06:31:50.084Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -3295,7 +3330,7 @@
       "identity": "id:trans7",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:34.340Z",
+        "checkedAt": "2026-12-21T06:31:31.353Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3321,7 +3356,7 @@
       "identity": "id:transtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:34.534Z",
+        "checkedAt": "2026-12-21T06:31:32.020Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3344,7 +3379,7 @@
       "identity": "id:5476",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:48.148Z",
+        "checkedAt": "2026-12-21T06:31:50.179Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3369,7 +3404,7 @@
       "identity": "id:tv9nusantara",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:34.744Z",
+        "checkedAt": "2026-12-21T06:31:32.274Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3383,11 +3418,13 @@
       "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
       "sources": [
         "dhanytv",
-        "iptv-org"
+        "iptv-org",
+        "dens-tv"
       ],
       "sourceNames": [
         "DhanyTV",
-        "iptv-org"
+        "iptv-org",
+        "Dens.TV + komunitas"
       ],
       "options": [
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -3400,7 +3437,7 @@
       "identity": "id:tvone",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:35.148Z",
+        "checkedAt": "2026-12-21T06:31:32.516Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3427,7 +3464,7 @@
       "identity": "id:auto tvri aceh",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:35.349Z",
+        "checkedAt": "2026-12-21T06:31:33.226Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3454,7 +3491,7 @@
       "identity": "id:auto tvri bali",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:35.930Z",
+        "checkedAt": "2026-12-21T06:31:33.718Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3481,7 +3518,7 @@
       "identity": "id:auto tvri bengkulu",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:36.446Z",
+        "checkedAt": "2026-12-21T06:31:34.894Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3508,7 +3545,7 @@
       "identity": "id:auto tvri gorontalo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:36.806Z",
+        "checkedAt": "2026-12-21T06:31:34.897Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3535,7 +3572,7 @@
       "identity": "id:auto tvri jambi",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.508Z",
+        "checkedAt": "2026-12-21T06:31:36.406Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3562,7 +3599,7 @@
       "identity": "id:auto tvri lampung",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.632Z",
+        "checkedAt": "2026-12-21T06:31:36.585Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3589,7 +3626,7 @@
       "identity": "id:tvri",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:45.739Z",
+        "checkedAt": "2026-12-21T06:31:41.535Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3616,7 +3653,7 @@
       "identity": "id:auto tvri papua",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:47.391Z",
+        "checkedAt": "2026-12-21T06:31:41.781Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3643,7 +3680,7 @@
       "identity": "id:auto tvri riau",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:49.804Z",
+        "checkedAt": "2026-12-21T06:31:45.706Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3670,7 +3707,7 @@
       "identity": "id:tvri world",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:54.243Z",
+        "checkedAt": "2026-12-21T06:31:46.026Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3693,7 +3730,7 @@
       "identity": "id:84",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:48.502Z",
+        "checkedAt": "2026-12-21T06:31:50.815Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3716,7 +3753,34 @@
       "identity": "id:i10057",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:48.973Z",
+        "checkedAt": "2026-12-21T06:31:51.078Z",
+        "method": "hls-first-segment",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://flv.intechmedia.net/live/ch107.m3u8",
+      "name": "VTV (720p)",
+      "tvgId": "VTV.id@SD",
+      "logo": "https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png",
+      "group": "Indonesia Channels",
+      "url": "https://flv.intechmedia.net/live/ch107.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "options": [
+        "#EXTVLCOPT:http-referrer=https://youtv.live/"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"VTV.id@SD\" tvg-logo=\"https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png\" group-title=\"Indonesia Channels\",VTV (720p)",
+      "identity": "id:vtv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-21T06:31:33.719Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3739,7 +3803,7 @@
       "identity": "id:i10059",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:49.601Z",
+        "checkedAt": "2026-12-21T06:31:51.780Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3768,7 +3832,7 @@
       "identity": "id:channel jowo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:36.507Z",
+        "checkedAt": "2026-12-21T06:31:34.007Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3791,7 +3855,7 @@
       "identity": "id:hanacarakatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:50.169Z",
+        "checkedAt": "2026-12-21T06:31:52.696Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3814,7 +3878,7 @@
       "identity": "id:nickelodeon",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:37.211Z",
+        "checkedAt": "2026-12-21T06:31:37.829Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3841,7 +3905,7 @@
       "identity": "id:kbs world",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:37.223Z",
+        "checkedAt": "2026-12-21T06:31:37.879Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3864,7 +3928,7 @@
       "identity": "id:tvnmovies",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:51.443Z",
+        "checkedAt": "2026-12-21T06:31:52.998Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3887,7 +3951,7 @@
       "identity": "id:jaktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:51.905Z",
+        "checkedAt": "2026-12-21T06:31:53.638Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3910,7 +3974,7 @@
       "identity": "id:2669",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:52.464Z",
+        "checkedAt": "2026-12-21T06:31:54.316Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3935,7 +3999,7 @@
       "identity": "id:kilisucitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:38.442Z",
+        "checkedAt": "2026-12-21T06:31:41.764Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3958,7 +4022,7 @@
       "identity": "id:2642",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:53.733Z",
+        "checkedAt": "2026-12-21T06:31:54.783Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -3981,7 +4045,7 @@
       "identity": "id:radar tasikmalaya tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:53.815Z",
+        "checkedAt": "2026-12-21T06:31:55.211Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4004,7 +4068,7 @@
       "identity": "id:5470",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:54.305Z",
+        "checkedAt": "2026-12-21T06:31:55.745Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -4027,7 +4091,7 @@
       "identity": "id:5471",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:54.483Z",
+        "checkedAt": "2026-12-21T06:31:55.825Z",
         "method": "hls-first-segment",
         "httpStatus": 200
       }
@@ -4050,7 +4114,7 @@
       "identity": "id:tv tabalong",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:55.266Z",
+        "checkedAt": "2026-12-21T06:31:56.835Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4075,7 +4139,7 @@
       "identity": "id:auto tvmu",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:38.731Z",
+        "checkedAt": "2026-12-21T06:31:42.257Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4101,7 +4165,7 @@
       "identity": "id:auto bn channel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:55.466Z",
+        "checkedAt": "2026-12-21T06:31:56.984Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4124,7 +4188,7 @@
       "identity": "id:auto btv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:56.041Z",
+        "checkedAt": "2026-12-21T06:31:57.822Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4147,7 +4211,7 @@
       "identity": "id:auto magna channel 2",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:56.456Z",
+        "checkedAt": "2026-12-21T06:31:58.117Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4170,7 +4234,7 @@
       "identity": "id:euronews",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:39.175Z",
+        "checkedAt": "2026-12-21T06:31:42.967Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4193,7 +4257,7 @@
       "identity": "id:nhkworldpremium",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:56.702Z",
+        "checkedAt": "2026-12-21T06:31:58.449Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4216,7 +4280,7 @@
       "identity": "id:3abn canada",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:39.674Z",
+        "checkedAt": "2026-12-21T06:31:43.253Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4239,7 +4303,7 @@
       "identity": "id:3abn international network",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:39.674Z",
+        "checkedAt": "2026-12-21T06:31:43.253Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4262,7 +4326,7 @@
       "identity": "id:a r canal adventista",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:40.006Z",
+        "checkedAt": "2026-12-21T06:31:43.682Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4285,7 +4349,7 @@
       "identity": "id:aastha kannada",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:40.321Z",
+        "checkedAt": "2026-12-21T06:31:43.735Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4308,7 +4372,7 @@
       "identity": "id:aastha prime 1",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:40.415Z",
+        "checkedAt": "2026-12-21T06:31:43.759Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4331,7 +4395,7 @@
       "identity": "id:abhp tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:40.502Z",
+        "checkedAt": "2026-12-21T06:31:43.775Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4354,7 +4418,7 @@
       "identity": "id:abn afghanistan",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.101Z",
+        "checkedAt": "2026-12-21T06:31:44.274Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4377,7 +4441,7 @@
       "identity": "id:abn africa",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.193Z",
+        "checkedAt": "2026-12-21T06:31:44.320Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4400,7 +4464,7 @@
       "identity": "id:abn china",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.638Z",
+        "checkedAt": "2026-12-21T06:31:44.429Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4423,7 +4487,7 @@
       "identity": "id:abn tv india",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.682Z",
+        "checkedAt": "2026-12-21T06:31:44.441Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4446,7 +4510,7 @@
       "identity": "id:abnsat",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.803Z",
+        "checkedAt": "2026-12-21T06:31:44.499Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4469,7 +4533,7 @@
       "identity": "id:ada tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.239Z",
+        "checkedAt": "2026-12-21T06:31:44.494Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4492,7 +4556,7 @@
       "identity": "id:angeltv in indonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:41.852Z",
+        "checkedAt": "2026-12-21T06:31:44.506Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4515,7 +4579,7 @@
       "identity": "id:ewtn",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:57.135Z",
+        "checkedAt": "2026-12-21T06:31:59.072Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4538,7 +4602,7 @@
       "identity": "id:tvrisport",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:54.922Z",
+        "checkedAt": "2026-12-21T06:31:47.041Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4565,7 +4629,7 @@
       "identity": "id:591",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:59.855Z",
+        "checkedAt": "2026-12-21T06:31:50.142Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4592,7 +4656,7 @@
       "identity": "id:593",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:00.033Z",
+        "checkedAt": "2026-12-21T06:31:51.523Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4619,7 +4683,7 @@
       "identity": "id:589",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:03.812Z",
+        "checkedAt": "2026-12-21T06:31:54.600Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4646,7 +4710,7 @@
       "identity": "id:596",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:05.165Z",
+        "checkedAt": "2026-12-21T06:31:55.425Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4673,7 +4737,7 @@
       "identity": "id:598",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:07.811Z",
+        "checkedAt": "2026-12-21T06:31:56.682Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4700,7 +4764,7 @@
       "identity": "id:599",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:10.607Z",
+        "checkedAt": "2026-12-21T06:32:00.326Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4723,7 +4787,7 @@
       "identity": "id:617",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:17:57.629Z",
+        "checkedAt": "2026-12-21T06:31:59.492Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4750,7 +4814,7 @@
       "identity": "id:600",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:11.813Z",
+        "checkedAt": "2026-12-21T06:32:01.077Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4777,7 +4841,7 @@
       "identity": "id:601",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:15.678Z",
+        "checkedAt": "2026-12-21T06:32:05.226Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4804,7 +4868,7 @@
       "identity": "id:602",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:16.857Z",
+        "checkedAt": "2026-12-21T06:32:05.491Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4831,7 +4895,7 @@
       "identity": "id:603",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:19.786Z",
+        "checkedAt": "2026-12-21T06:32:09.713Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4858,7 +4922,7 @@
       "identity": "id:606",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:23.570Z",
+        "checkedAt": "2026-12-21T06:32:09.774Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4885,7 +4949,7 @@
       "identity": "id:607",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:23.592Z",
+        "checkedAt": "2026-12-21T06:32:14.441Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4912,7 +4976,7 @@
       "identity": "id:618",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:27.203Z",
+        "checkedAt": "2026-12-21T06:32:15.429Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4939,7 +5003,7 @@
       "identity": "id:610",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:30.484Z",
+        "checkedAt": "2026-12-21T06:32:18.781Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4966,7 +5030,7 @@
       "identity": "id:588",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:30.896Z",
+        "checkedAt": "2026-12-21T06:32:22.736Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -4993,7 +5057,7 @@
       "identity": "id:611",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:34.397Z",
+        "checkedAt": "2026-12-21T06:32:22.890Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -5020,7 +5084,7 @@
       "identity": "id:612",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:38.325Z",
+        "checkedAt": "2026-12-21T06:32:27.235Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -5047,7 +5111,7 @@
       "identity": "id:613",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:38.393Z",
+        "checkedAt": "2026-12-21T06:32:29.684Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -5074,34 +5138,7 @@
       "identity": "id:614",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:41.942Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
-      "name": "TVRI Sumsel",
-      "tvgId": "615",
-      "logo": "https://astatv.karaa.web.id/api/lg?t=sF1BXA6a499otOevS0duIPwcXjPGb0uvd3Xk-LHhO4AcaizIj0rxg5AhPNUS_nUX3aTyGtW9fdk8COP4xj0OswZvf3R_C1eDITuUbV3lmv1GxslX9hXZGhc0Jum2COrOMGMIGH6UIvXQlFncQyy_PTe4vgzEBkpAyOQPNqLFFMPXlNntYe2IfTpSneyTeV7gtHyUks-S08hKbPbdNzxSu0wRmLw0-zA5xmto5ZMK7iY",
-      "group": "TVRI",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"615\" tvg-name=\"TVRI Sumsel\" tvg-logo=\"https://astatv.karaa.web.id/api/lg?t=sF1BXA6a499otOevS0duIPwcXjPGb0uvd3Xk-LHhO4AcaizIj0rxg5AhPNUS_nUX3aTyGtW9fdk8COP4xj0OswZvf3R_C1eDITuUbV3lmv1GxslX9hXZGhc0Jum2COrOMGMIGH6UIvXQlFncQyy_PTe4vgzEBkpAyOQPNqLFFMPXlNntYe2IfTpSneyTeV7gtHyUks-S08hKbPbdNzxSu0wRmLw0-zA5xmto5ZMK7iY\" group-title=\"TVRI\",TVRI Sumsel",
-      "identity": "id:615",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-21T06:18:42.830Z",
+        "checkedAt": "2026-12-21T06:32:31.950Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
@@ -5128,18 +5165,18 @@
       "identity": "id:616",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-21T06:18:45.501Z",
+        "checkedAt": "2026-12-21T06:32:38.784Z",
         "method": "hls-first-segment",
         "httpStatus": 206
       }
     }
   ],
   "healthCheck": {
-    "checkedAt": "2026-12-21T06:18:48.827Z",
+    "checkedAt": "2026-12-21T06:32:46.189Z",
     "method": "HTTP GET; HLS playlist and first media segment, or first bytes for direct streams",
     "candidates": 360,
     "checked": 360,
-    "available": 205,
-    "unavailable": 155
+    "available": 206,
+    "unavailable": 154
   }
 }
