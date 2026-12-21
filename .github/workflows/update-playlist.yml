@@ -1,26 +1,32 @@
-name: Update Indonesia playlist
+name: Update and deploy SAKTV
 
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 4 * * *'
   push:
+    branches:
+      - main
     paths:
       - 'src/**'
       - 'scripts/**'
       - 'test/**'
+      - 'public/**'
       - 'package.json'
       - '.github/workflows/update-playlist.yml'
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: update-indonesia-playlist-${{ github.ref }}
+  group: saktv-update-and-pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   update:
+    name: Refresh playlist data
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -52,3 +58,29 @@ jobs:
           git add public/channels.json public/indonesia.m3u
           git commit -m "chore: update Indonesia playlist"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  deploy:
+    name: Publish GitHub Pages
+    if: github.ref == 'refs/heads/main'
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main, including refreshed playlist
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload dashboard and playlist
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
