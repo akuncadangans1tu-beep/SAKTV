@@ -15,9 +15,13 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon',
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
   '.m3u': 'audio/x-mpegurl; charset=utf-8',
   '.m3u8': 'application/vnd.apple.mpegurl; charset=utf-8',
+  '.png': 'image/png',
   '.svg': 'image/svg+xml',
+  '.webp': 'image/webp',
 };
 
 let lastRefreshAt = 0;
