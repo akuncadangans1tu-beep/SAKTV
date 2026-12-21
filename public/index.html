@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="Katalog link IPTV Indonesia dari DhanyTV dan iptv-org. Cari channel, salin link, atau unduh playlist M3U." />
+    <title>SAKTV — IPTV Indonesia</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b1220'/%3E%3Cpath d='M17 20h30v24H17z' fill='none' stroke='%232dd4bf' stroke-width='4'/%3E%3Cpath d='M24 51h16M32 44v7M25 14l7 6 7-6' fill='none' stroke='%232dd4bf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+        <a class="brand" href="./" aria-label="SAKTV beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M7 10h18v14H7zM11 6l5 4 5-4M12 28h8M16 24v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 15.5h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand-copy"><strong>SAKTV</strong><small>SIARAN INDONESIA</small></span>
+        </a>
+
+        <div class="side-label">WORKSPACE</div>
+        <nav class="side-nav">
+          <a class="nav-link active" href="#beranda">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>
+            <span>Ringkasan</span>
+          </a>
+          <a class="nav-link" href="#katalog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h.01M11 9h6M7 14h10"/></svg>
+            <span>Katalog channel</span>
+            <span class="nav-count" id="nav-count">—</span>
+          </a>
+          <a class="nav-link" href="#sumber">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.5 15M15.5 7.5 13.5 15M9 6h6"/></svg>
+            <span>Sumber data</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+
+        <div class="sidebar-playlist">
+          <div class="playlist-spark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <p class="eyebrow">SIAP UNTUK PLAYER IPTV?</p>
+          <p class="sidebar-playlist-copy">Pakai satu link M3U untuk seluruh daftar channel Indonesia.</p>
+          <button class="button button-small button-full button-outline" id="sidebar-copy" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>
+            Salin link playlist
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <span class="footer-dot"></span>
+          <span id="sidebar-status">Memuat katalog</span>
+          <span class="version-tag">v1.0</span>
+        </div>
+      </aside>
+
+      <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+      <main class="main-content" id="beranda">
+        <header class="topbar">
+          <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong>IPTV Indonesia</strong></div>
+          <div class="topbar-right">
+            <span class="status-chip"><span class="pulse-dot"></span><span>LINK PUBLIK</span></span>
+            <span class="topbar-divider"></span>
+            <span class="topbar-date" id="today-label">—</span>
+            <div class="avatar" aria-label="SAKTV">S</div>
+          </div>
+        </header>
+
+        <div class="page-wrap">
+          <section class="hero-card" aria-labelledby="hero-title">
+            <div class="hero-glow hero-glow-one"></div>
+            <div class="hero-glow hero-glow-two"></div>
+            <div class="hero-copy">
+              <div class="hero-kicker"><span class="kicker-line"></span> KATALOG IPTV <span class="kicker-separator">/</span> INDONESIA</div>
+              <h1 id="hero-title">Semua siaran,<br /><span>dalam satu daftar.</span></h1>
+              <p class="hero-description">Jelajahi link channel Indonesia dari dua sumber publik. Sinkronkan daftar, lalu gunakan playlist M3U di aplikasi IPTV favoritmu.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" id="copy-playlist" type="button">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>
+                  <span>Salin link M3U</span>
+                </button>
+                <a class="button button-quiet" id="download-playlist" href="./indonesia.m3u" download="saktv-indonesia.m3u">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+                  Unduh playlist
+                </a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="visual-orbit orbit-one"></div>
+              <div class="visual-orbit orbit-two"></div>
+              <div class="visual-ring"></div>
+              <div class="visual-tv">
+                <div class="tv-topline"><span></span><span></span><span></span><i>SAK<span>TV</span></i></div>
+                <div class="tv-screen">
+                  <div class="screen-grid"></div>
+                  <div class="screen-play"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z" fill="currentColor" stroke="none"/></svg></div>
+                  <div class="screen-wave wave-a"></div><div class="screen-wave wave-b"></div>
+                </div>
+                <div class="tv-stand"></div>
+              </div>
+              <div class="floating-tag tag-channel"><span class="mini-signal"><i></i><i></i><i></i></span><span><b id="hero-stream-count">—</b><small>stream tersedia</small></span></div>
+              <div class="floating-tag tag-country"><span class="flag-id" aria-hidden="true"><i></i></span><span><b>Indonesia</b><small>konten lokal</small></span></div>
+              <div class="visual-caption"><span class="caption-dot"></span> DATA DARI 2 SUMBER PUBLIK</div>
+            </div>
+          </section>
+
+          <section class="stats-grid" aria-label="Statistik katalog">
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon icon-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg></span><span class="stat-trend"><span class="pulse-dot"></span> TERKUMPUL</span></div>
+              <div class="stat-value" id="stat-streams">—</div>
+              <div class="stat-label">Link stream</div>
+              <div class="stat-foot"><span class="stat-foot-dot"></span> Gabungan dari seluruh sumber</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon icon-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20v-1.5a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4V20M16 5.3a3.5 3.5 0 0 1 0 6.5M18 14.7a4 4 0 0 1 3 3.8V20"/></svg></span><span class="stat-trend">CHANNEL</span></div>
+              <div class="stat-value" id="stat-channels">—</div>
+              <div class="stat-label">Channel unik</div>
+              <div class="stat-foot"><span class="stat-foot-dot blue-dot"></span> Dikelompokkan berdasarkan ID/nama</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-top"><span class="stat-icon icon-violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v3A1.5 1.5 0 0 1 18.5 10h-13A1.5 1.5 0 0 1 4 8.5zM4 15.5A1.5 1.5 0 0 1 5.5 14h13a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5z"/><path d="M8 7h.01M8 17h.01"/></svg></span><span class="stat-trend">KATALOG</span></div>
+              <div class="stat-value" id="stat-categories">—</div>
+              <div class="stat-label">Kategori</div>
+              <div class="stat-foot"><span class="stat-foot-dot violet-dot"></span> Genre & kanal lokal</div>
+            </article>
+            <article class="stat-card stat-updated">
+              <div class="stat-top"><span class="stat-icon icon-amber"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></span><span class="stat-trend">SINKRONISASI</span></div>
+              <div class="stat-value stat-date" id="stat-updated">—</div>
+              <div class="stat-label">Pembaruan terakhir</div>
+              <div class="stat-foot"><span class="stat-foot-dot amber-dot"></span><span id="source-health">Memeriksa sumber</span></div>
+            </article>
+          </section>
+
+          <section class="catalog-section" id="katalog" aria-labelledby="catalog-title">
+            <div class="section-heading">
+              <div>
+                <div class="section-kicker">BROWSE CHANNEL</div>
+                <h2 id="catalog-title">Katalog channel</h2>
+                <p>Temukan stream yang kamu cari dan salin link-nya.</p>
+              </div>
+              <button class="button button-outline refresh-button" id="refresh-button" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18 6l2 2M4 16l2 2a7 7 0 0 0 12.4-3"/></svg>
+                <span>Perbarui sumber</span>
+              </button>
+            </div>
+
+            <div class="catalog-panel">
+              <div class="catalog-toolbar">
+                <label class="search-field" for="search-input">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+                  <input id="search-input" type="search" placeholder="Cari channel, kategori, atau link..." autocomplete="off" />
+                  <kbd>/</kbd>
+                </label>
+                <label class="category-select-wrap" for="category-filter">
+                  <span class="sr-only">Filter kategori</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"/></svg>
+                  <select id="category-filter"><option value="all">Semua kategori</option></select>
+                  <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                </label>
+              </div>
+              <div class="filter-row">
+                <div class="source-filters" role="group" aria-label="Filter sumber">
+                  <button type="button" class="filter-pill active" data-source="all">Semua sumber <span id="all-count">—</span></button>
+                  <button type="button" class="filter-pill" data-source="dhanytv"><span class="source-dot dot-dhany"></span> DhanyTV</button>
+                  <button type="button" class="filter-pill" data-source="iptv-org"><span class="source-dot dot-iptv"></span> iptv-org</button>
+                </div>
+                <div class="results-label" id="results-label">Memuat channel…</div>
+              </div>
+
+              <div class="channel-list" id="channel-list" aria-live="polite">
+                <div class="loading-state"><span class="spinner"></span><span>Memuat daftar channel…</span></div>
+              </div>
+              <div class="pagination-row">
+                <span id="page-caption">—</span>
+                <div class="pagination-controls">
+                  <button class="icon-button page-button" id="prev-page" type="button" aria-label="Halaman sebelumnya" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                  <span id="page-number">1</span>
+                  <button class="icon-button page-button" id="next-page" type="button" aria-label="Halaman berikutnya" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="sources-section" id="sumber" aria-labelledby="sources-title">
+            <div class="section-heading sources-heading">
+              <div>
+                <div class="section-kicker">UPSTREAM DATA</div>
+                <h2 id="sources-title">Sumber data</h2>
+                <p>Daftar dibangun dari playlist yang tersedia secara publik.</p>
+              </div>
+              <span class="sources-count"><span class="pulse-dot"></span> <span id="sources-live-label">2 sumber aktif</span></span>
+            </div>
+            <div class="source-cards" id="source-cards">
+              <article class="source-card source-card-loading"><span class="spinner"></span><span>Memuat metadata sumber…</span></article>
+            </div>
+          </section>
+
+          <footer class="page-footer">
+            <div class="footer-brand"><span class="footer-brand-mark">S</span><span>SAKTV <small>Indonesia</small></span></div>
+            <p>SAKTV hanya mengindeks tautan playlist. Kami tidak meng-host atau mem-proxy siaran video. Hak cipta dan ketersediaan stream berada pada pemilik sumber masing-masing.</p>
+            <a href="https://github.com/akuncadangans1tu-beep/SAKTV" target="_blank" rel="noreferrer">Tentang proyek <span aria-hidden="true">↗</span></a>
+          </footer>
+        </div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

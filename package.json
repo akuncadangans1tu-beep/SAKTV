@@ -1,0 +1,16 @@
+{
+  "name": "saktv-indonesia-playlist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Katalog dan generator playlist IPTV Indonesia dari sumber publik.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "update": "node scripts/update-playlist.js",
+    "test": "node --test"
+  }
+}
