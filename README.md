@@ -41,7 +41,7 @@ Workflow yang sama membangun dashboard dari folder `public/` dan menerbitkannya 
 - **M3U di Pages:** <https://akuncadangans1tu-beep.github.io/SAKTV/indonesia.m3u>
 - **M3U Raw untuk aplikasi IPTV:** <https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u>
 
-Di dashboard, tombol **Salin link M3U** menyalin URL Raw. File Pages juga bisa dipakai sebagai URL playlist. Masukkan salah satu URL M3U ke fitur **Add Playlist / M3U URL** di player IPTV.
+Di dashboard, tombol **Salin link M3U** menyalin URL Raw. File Pages juga bisa dipakai sebagai URL playlist. Masukkan salah satu URL M3U ke fitur **Add Playlist / M3U URL** di player IPTV. Navigasi sidebar memakai halaman terpisah berbasis hash (`#/ringkasan`, `#/katalog`, `#/sumber`) supaya routing tetap cocok dengan GitHub Pages dan tombol back/forward browser.
 
 Workflow [Update and deploy SAKTV](.github/workflows/update-playlist.yml) berjalan setiap hari pukul 04:17 UTC, atau manual lewat **Actions → Update and deploy SAKTV → Run workflow**. Workflow menjalankan tes, memperbarui `public/channels.json` dan `public/indonesia.m3u`, lalu menerbitkan isi folder `public/` ke Pages. Link Raw di atas stabil selama repo dan branch `main` tetap sama.
 

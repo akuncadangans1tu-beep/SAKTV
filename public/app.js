@@ -120,6 +120,8 @@ function fillSummary(catalog) {
   document.querySelector('#stat-categories').textContent = formatNumber(stats.categories);
   document.querySelector('#hero-stream-count').textContent = formatNumber(stats.streams);
   document.querySelector('#nav-count').textContent = formatNumber(stats.channels);
+  document.querySelector('#overview-channel-count').textContent = `${formatNumber(stats.channels)} channel`;
+  document.querySelector('#overview-source-count').textContent = `${catalog.sources?.length || 0} sumber`;
   document.querySelector('#stat-updated').textContent = formatDate(catalog.generatedAt);
   document.querySelector('#source-health').textContent = `${catalog.sources?.length || 0} sumber terhubung`;
   document.querySelector('#sidebar-status').textContent = `${formatNumber(stats.channels)} channel siap`;
@@ -330,6 +332,38 @@ async function refreshCatalog() {
   }
 }
 
+const PAGE_INFO = {
+  ringkasan: { title: 'Ringkasan' },
+  katalog: { title: 'Katalog channel' },
+  sumber: { title: 'Sumber data' },
+};
+
+function renderRoute() {
+  const rawRoute = window.location.hash.startsWith('#/')
+    ? window.location.hash.slice(2)
+    : '';
+  const page = Object.hasOwn(PAGE_INFO, rawRoute) ? rawRoute : 'ringkasan';
+
+  if (rawRoute !== page) window.history.replaceState(null, '', `#/` + page);
+
+  document.querySelectorAll('.page-view').forEach((view) => {
+    const isActive = view.dataset.page === page;
+    view.classList.toggle('is-active', isActive);
+    view.setAttribute('aria-hidden', String(!isActive));
+  });
+  document.querySelectorAll('.nav-link[data-route]').forEach((link) => {
+    const isActive = link.dataset.route === page;
+    link.classList.toggle('active', isActive);
+    if (isActive) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+
+  const title = PAGE_INFO[page].title;
+  document.querySelector('#breadcrumb-title').textContent = title;
+  document.title = `${title} — SAKTV`;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 function setMobileMenu(open) {
   elements.sidebar.classList.toggle('open', open);
   elements.scrim.classList.toggle('show', open);
@@ -379,10 +413,19 @@ document.addEventListener('keydown', (event) => {
   const targetIsTyping = event.target instanceof HTMLElement && ['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName);
   if (event.key === '/' && !targetIsTyping) {
     event.preventDefault();
-    elements.search.focus();
+    const activePage = document.querySelector('.page-view.is-active')?.dataset.page;
+    if (activePage !== 'katalog') {
+      window.location.hash = '#/katalog';
+      window.setTimeout(() => elements.search.focus(), 80);
+    } else {
+      elements.search.focus();
+    }
   }
   if (event.key === 'Escape' && elements.sidebar.classList.contains('open')) setMobileMenu(false);
 });
+
+window.addEventListener('hashchange', renderRoute);
+renderRoute();
 
 loadCatalog().catch((error) => {
   elements.channelList.innerHTML = `<div class="empty-state"><strong>Katalog belum tersedia</strong><span>${escapeHtml(error.message)}<br />Jalankan <code>npm run update</code> untuk mengambil data awal.</span></div>`;
