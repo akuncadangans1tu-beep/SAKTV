@@ -787,10 +787,10 @@ async function readContinuousMedia(response, contentType, context, durationMs) {
       try {
         result = await readWithIdleTimeout(reader, waitMs, context);
       } catch (error) {
-        const afterReadElapsed = Date.now() - startedAt;
         const afterReadIdle = Date.now() - lastProgressAt;
         if (context.signal.aborted || Date.now() >= context.deadline) throw error;
-        if (afterReadElapsed >= durationMs && afterReadIdle < context.directIdleTimeoutMs) continue;
+        const isIdleReadTimeout = error instanceof ProbeError && /^Tidak ada data baru selama \d+ ms\.$/.test(error.message);
+        if (isIdleReadTimeout && afterReadIdle < context.directIdleTimeoutMs) continue;
         if (afterReadIdle >= context.directIdleTimeoutMs) {
           throw new ProbeError(`Stream langsung macet: tidak ada byte baru selama ${context.directIdleTimeoutMs} ms.`, {
             httpStatus: response.status,

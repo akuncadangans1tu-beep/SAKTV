@@ -8,7 +8,7 @@
     <title>SAKTV — IPTV Indonesia</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b1220'/%3E%3Cpath d='M17 20h30v24H17z' fill='none' stroke='%232dd4bf' stroke-width='4'/%3E%3Cpath d='M24 51h16M32 44v7M25 14l7 6 7-6' fill='none' stroke='%232dd4bf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./styles.css" />
-    <script src="./app.js" defer></script>
+    <script type="module" src="./app.js"></script>
   </head>
   <body>
     <div class="app-shell">
@@ -34,6 +34,18 @@
           <a class="nav-link" href="#/sumber" data-route="sumber">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.5 15M15.5 7.5 13.5 15M9 6h6"/></svg>
             <span>Sumber data</span>
+          </a>
+          <a class="nav-link" href="#/diagnosis" data-route="diagnosis">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6z"/><path d="M8 12h2l1.2-3 2.1 6 1.2-3H17"/></svg>
+            <span>Diagnosis</span>
+          </a>
+          <a class="nav-link" href="#/tren" data-route="tren">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-4 3 2 5-6"/><path d="M16 7h3v3"/></svg>
+            <span>Tren kesehatan</span>
+          </a>
+          <a class="nav-link" href="#/tools" data-route="tools">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 0 0-5 5L4 16a2.1 2.1 0 0 0 3 3l5-5a4 4 0 0 0 5-5l-2.3 2.3-2.5-.5-.5-2.5z"/><path d="m15 15 4 4"/></svg>
+            <span>Tools &amp; audit</span>
           </a>
         </nav>
 
@@ -179,7 +191,7 @@
               <div class="catalog-toolbar">
                 <label class="search-field" for="search-input">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
-                  <input id="search-input" type="search" placeholder="Cari channel, kategori, atau link..." autocomplete="off" />
+                  <input id="search-input" type="search" placeholder="Coba: berita, anak, film, olahraga…" autocomplete="off" aria-describedby="search-hint" />
                   <kbd>/</kbd>
                 </label>
                 <label class="category-select-wrap" for="category-filter">
@@ -189,6 +201,7 @@
                   <svg class="select-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
                 </label>
               </div>
+              <p class="search-hint" id="search-hint" aria-live="polite">Pencarian lokal mengenali sinonim kategori; coba “berita”, “anak”, atau “olahraga”.</p>
               <div class="filter-row">
                 <div class="source-filters" role="group" aria-label="Filter sumber">
                   <button type="button" class="filter-pill active" data-source="all">Semua sumber <span id="all-count">—</span></button>
@@ -222,7 +235,7 @@
               <div>
                 <div class="section-kicker">UPSTREAM &amp; OFFICIAL</div>
                 <h2 id="sources-title">Sumber data</h2>
-                <p>Daftar dibangun dari playlist publik dan stream resmi yang dipilih.</p>
+                <p>Asal metadata ditampilkan terpisah dari status hak; waktu probe terakhir memakai zona waktu browser. Izin per URL tetap perlu dicek ke pemiliknya.</p>
               </div>
               <span class="sources-count"><span class="pulse-dot"></span> <span id="sources-live-label">Memuat sumber…</span></span>
             </div>
@@ -230,6 +243,98 @@
               <article class="source-card source-card-loading"><span class="spinner"></span><span>Memuat metadata sumber…</span></article>
             </div>
           </section>
+          </div>
+
+          <div class="page-view" data-page="diagnosis" aria-hidden="true">
+            <section class="tool-section" aria-labelledby="diagnosis-title">
+              <div class="section-heading">
+                <div>
+                  <div class="section-kicker">BANTUAN PEMUTARAN</div>
+                  <h2 id="diagnosis-title">Diagnosis stream</h2>
+                  <p>Gabungkan hasil probe SAKTV dengan player, perangkat, jaringan, dan gejala yang kamu lihat.</p>
+                </div>
+              </div>
+              <div class="diagnosis-grid">
+                <form class="tool-card form-card" id="diagnosis-form">
+                  <label class="form-field"><span>Nama kanal <b>*</b></span><input id="diagnosis-channel" name="channel" list="diagnosis-channel-list" maxlength="120" required placeholder="Contoh: Nickelodeon" /><datalist id="diagnosis-channel-list"></datalist></label>
+                  <label class="form-field"><span>TVG ID (opsional)</span><input id="diagnosis-tvg-id" name="tvgId" maxlength="80" placeholder="Contoh: Nickelodeon.id" /></label>
+                  <div class="form-two-column">
+                    <label class="form-field"><span>Player</span><select id="diagnosis-player" name="player"><option value="">Pilih player…</option><option>VLC</option><option>TiviMate</option><option>IPTV Smarters</option><option>Kodi</option><option>OTT Navigator</option><option>Lainnya</option></select></label>
+                    <label class="form-field"><span>Perangkat</span><select id="diagnosis-device" name="device"><option value="">Pilih perangkat…</option><option>Windows PC/laptop</option><option>Android phone/tablet</option><option>Android TV / Google TV</option><option>Apple TV / iOS</option><option>Lainnya</option></select></label>
+                  </div>
+                  <div class="form-two-column">
+                    <label class="form-field"><span>Versi OS</span><input id="diagnosis-os" name="os" maxlength="80" placeholder="Contoh: Windows 11 / Android 14" /></label>
+                    <label class="form-field"><span>Jaringan</span><select id="diagnosis-network" name="network"><option value="">Pilih jika tahu…</option><option>Wi-Fi rumah</option><option>Ethernet rumah</option><option>Data seluler</option><option>Jaringan kantor/sekolah</option><option>Belum dibandingkan</option></select></label>
+                  </div>
+                  <label class="form-field form-field-short"><span>Hang setelah (detik, perkiraan)</span><input id="diagnosis-seconds" name="hangAfterSeconds" type="number" min="0" max="3600" placeholder="20" /></label>
+                  <label class="check-field"><input id="diagnosis-multi-player" name="multiPlayer" type="checkbox" /><span>Terjadi pada lebih dari satu player/perangkat</span></label>
+                  <label class="form-field"><span>Gejala/pesan error (jangan tempel URL atau token)</span><textarea id="diagnosis-symptoms" name="symptoms" maxlength="400" rows="3" placeholder="Contoh: gambar berhenti, audio masih ada, lalu player reconnect…"></textarea></label>
+                  <label class="check-field ai-consent" id="diagnosis-ai-consent-wrap" hidden><input id="diagnosis-ai-consent" name="consentToAI" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama kanal, detail perangkat/gejala yang disamarkan, dan ringkasan health probe ke AI yang dikonfigurasi server. Ringkasan hanya diminta jika hasil probe masih baru dan cukup dalam; cek awal saja belum cukup.</span></label>
+                  <p class="privacy-note">Diagnosis lokal tidak mengirim data. URL stream, header, cookie, dan token tidak dimasukkan ke laporan dukungan.</p>
+                  <button class="button button-primary" id="diagnosis-submit" type="submit">Analisis gejala</button>
+                </form>
+                <section class="tool-card result-card" id="diagnosis-result" aria-live="polite" hidden>
+                  <div class="result-heading"><span class="result-icon">i</span><div><div class="section-kicker">HASIL BERDASARKAN BUKTI</div><h3 id="diagnosis-result-title">Diagnosis lokal</h3></div></div>
+                  <p class="diagnosis-summary" id="diagnosis-summary"></p>
+                  <div class="evidence-block"><h4>Data probe &amp; laporan pengguna</h4><ul id="diagnosis-observations"></ul></div>
+                  <div class="evidence-block"><h4>Langkah berikutnya</h4><ul id="diagnosis-next-steps"></ul></div>
+                  <p class="limitation-note" id="diagnosis-limitation"></p>
+                  <p class="ai-state-note" id="diagnosis-ai-status" hidden></p>
+                  <div class="ai-summary" id="diagnosis-ai-result" hidden><h4>Interpretasi AI (dugaan &amp; saran)</h4><p>Status/metode probe dan laporan pengguna di bagian atas adalah data tercatat; teks AI bukan hasil ukur atau playback baru.</p><pre id="diagnosis-ai-text"></pre></div>
+                  <div class="tool-actions"><button class="button button-outline" id="copy-support-report" type="button">Salin laporan dukungan</button><button class="button button-quiet" id="download-support-report" type="button">Unduh JSON</button></div>
+                  <p class="privacy-note" id="diagnosis-report-privacy">Laporan yang dibagikan tidak berisi URL stream atau kredensial.</p>
+                </section>
+              </div>
+            </section>
+          </div>
+
+          <div class="page-view" data-page="tren" aria-hidden="true">
+            <section class="tool-section" aria-labelledby="trend-title">
+              <div class="section-heading">
+                <div>
+                  <div class="section-kicker">RIWAYAT PROBE</div>
+                  <h2 id="trend-title">Tren kesehatan</h2>
+                  <p>Ringkasan agregat 90 pemeriksaan terakhir. Riwayat tidak menyimpan URL stream atau query token.</p>
+                </div>
+                <span class="sources-count" id="history-count">Memuat riwayat…</span>
+              </div>
+              <div class="trend-summary-grid" id="trend-summary"></div>
+              <div class="tool-card trend-card">
+                <div class="tool-card-heading"><div><h3>Ketersediaan dari waktu ke waktu</h3><p>Persentase dihitung per snapshot; baris paling baru berada di bawah.</p></div></div>
+                <div class="trend-chart" id="health-history-chart" aria-live="polite"><p class="empty-note">Menunggu riwayat pemeriksaan.</p></div>
+              </div>
+              <div class="tool-card trend-card">
+                <div class="tool-card-heading"><div><h3>Rincian sumber terakhir</h3><p>Kategori error diagregasi; tidak ada URL per kanal di arsip tren.</p></div></div>
+                <div class="source-trend-list" id="source-trends"></div>
+              </div>
+            </section>
+          </div>
+
+          <div class="page-view" data-page="tools" aria-hidden="true">
+            <section class="tool-section" aria-labelledby="tools-title">
+              <div class="section-heading">
+                <div>
+                  <div class="section-kicker">VALIDASI &amp; BANTUAN AI</div>
+                  <h2 id="tools-title">Tools &amp; audit</h2>
+                  <p>Audit statis memberi petunjuk kompatibilitas; hasilnya bukan playback nyata pada player.</p>
+                </div>
+                <a class="button button-quiet" href="./compatibility.json" download="saktv-compatibility.json">Unduh audit JSON</a>
+              </div>
+              <div class="tool-card compatibility-card">
+                <div class="tool-card-heading"><div><h3>Audit playlist M3U</h3><p id="compatibility-limitation">Memeriksa format URL, opsi player, duplikasi, dan marker; tidak memutar video.</p></div></div>
+                <div class="compatibility-stats" id="compatibility-stats"></div>
+                <div class="compatibility-detail-grid"><div><h4>Temuan</h4><ul id="compatibility-warnings"></ul></div><div><h4>Catatan player</h4><ul id="compatibility-player-notes"></ul></div></div>
+              </div>
+              <div class="tool-card metadata-card">
+                <div class="tool-card-heading"><div><h3>Saran metadata AI</h3><p>AI hanya menyarankan nama, kategori, atau TVG ID. Tidak ada perubahan yang diterapkan otomatis.</p></div><span class="ai-state" id="ai-capability-status">AI opsional: memeriksa konfigurasi…</span></div>
+                <form id="metadata-form" class="metadata-form">
+                  <label class="form-field"><span>Kanal untuk ditinjau</span><select id="metadata-channel" required><option value="">Pilih kanal…</option></select></label>
+                  <label class="check-field" id="metadata-ai-consent-wrap" hidden><input id="metadata-ai-consent" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama, TVG ID, kategori, dan atribusi sumber kanal ini ke AI yang dikonfigurasi server (tanpa URL stream).</span></label>
+                  <button class="button button-outline" id="metadata-suggest" type="submit" disabled>Minta saran metadata</button>
+                </form>
+                <pre class="metadata-result" id="metadata-result" aria-live="polite">Saran AI bersifat dugaan dan wajib ditinjau manusia.</pre>
+              </div>
+            </section>
           </div>
 
           <footer class="page-footer">

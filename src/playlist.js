@@ -10,6 +10,8 @@ import {
   DEFAULT_HEALTH_CHECK_TIMEOUT_MS,
   HEALTH_CHECK_METHOD,
 } from './health-check.js';
+import { appendHealthSnapshot } from './health-history.js';
+import { auditChannels } from '../public/playlist-audit.js';
 import { mergeM3uOptions } from './m3u-options.js';
 
 const execFile = promisify(execFileCallback);
@@ -26,6 +28,9 @@ export const SOURCE_CONFIG = [
     apiUrl: 'https://api.github.com/repos/dhasap/dhanytv/contents/dhanytv-ott.m3u?ref=main',
     filter: 'dhanytv',
     description: 'Playlist OTT-friendly · channel Indonesia',
+    provenanceType: 'community',
+    rightsStatus: 'unverified',
+    rightsNote: 'Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV.',
   },
   {
     id: 'iptv-org',
@@ -35,6 +40,9 @@ export const SOURCE_CONFIG = [
     apiUrl: 'https://api.github.com/repos/iptv-org/iptv/contents/streams/id.m3u?ref=master',
     filter: 'country',
     description: 'Playlist negara Indonesia · streams/id.m3u',
+    provenanceType: 'community',
+    rightsStatus: 'unverified',
+    rightsNote: 'Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya.',
   },
   {
     id: 'dens-tv',
@@ -44,6 +52,9 @@ export const SOURCE_CONFIG = [
     filePath: path.join(PROJECT_ROOT, 'sources/dens-tv.m3u'),
     filter: 'curated',
     description: 'Kandidat Local/International komunitas + endpoint alternatif dan tangkapan browser; bukan feed resmi Dens.TV',
+    provenanceType: 'community',
+    rightsStatus: 'unverified',
+    rightsNote: 'Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi.',
   },
   {
     id: 'tvri-official',
@@ -53,6 +64,9 @@ export const SOURCE_CONFIG = [
     filePath: path.join(PROJECT_ROOT, 'sources/tvri-official.m3u'),
     filter: 'curated',
     description: 'HLS resmi · TVRI Sport HD',
+    provenanceType: 'official',
+    rightsStatus: 'unverified',
+    rightsNote: 'Endpoint dirujuk dari situs penyiar; tetap ikuti syarat akses dan distribusi TVRI.',
     logoUrl: 'https://tvri.go.id/assets/images/tvrilogo.png',
     supersedesUrls: ['http://202.150.172.59/TVRISport/index.m3u8'],
   },
@@ -64,6 +78,9 @@ export const SOURCE_CONFIG = [
     filePath: path.join(PROJECT_ROOT, 'sources/angel-tv.m3u'),
     filter: 'curated',
     description: 'Siaran Angel TV Indonesia · 720p',
+    provenanceType: 'official',
+    rightsStatus: 'unverified',
+    rightsNote: 'URL dirujuk dari halaman penyiar; ikuti syarat akses dan distribusi Angel TV.',
     logoUrl: 'https://www.angeltv.org/assets/css/img/logo.png',
   },
 ];
@@ -82,6 +99,8 @@ const DRM_OPTION_PATTERN = /(?:license[_-]?type|license[_-]?key|widevine|playrea
 const CHANNELS_FILE = 'channels.json';
 const PLAYLIST_FILE = 'indonesia.m3u';
 const HEALTH_REPORT_FILE = 'health-report.json';
+const HEALTH_HISTORY_FILE = 'health-history.json';
+const COMPATIBILITY_FILE = 'compatibility.json';
 
 function splitExtinf(line) {
   const valueStart = line.indexOf(':') + 1;
@@ -289,12 +308,16 @@ export function buildCatalog(sourceTexts, options = {}) {
       playlist: source.playlist,
       description: source.description || '',
       logoUrl: source.logoUrl || '',
+      provenanceType: source.provenanceType || 'unknown',
+      rightsStatus: source.rightsStatus || 'unverified',
+      rightsNote: source.rightsNote || 'Hak akses dan redistribusi belum diverifikasi.',
       parsed: parsed.length,
       matched: matching.length,
       added: uniqueForSource,
     });
   }
 
+  const sourceById = Object.fromEntries(SOURCE_CONFIG.map((source) => [source.id, source]));
   const sourceNameById = Object.fromEntries(SOURCE_CONFIG.map(({ id, name }) => [id, name]));
   const channels = [...byUrl.values()]
     .map((entry) => ({
@@ -306,6 +329,17 @@ export function buildCatalog(sourceTexts, options = {}) {
       url: entry.url,
       sources: entry.sources,
       sourceNames: entry.sources.map((id) => sourceNameById[id] || id),
+      sourceProvenance: entry.sources.map((id) => {
+        const source = sourceById[id];
+        return {
+          id,
+          name: source?.name || id,
+          repository: source?.repository || '',
+          type: source?.provenanceType || 'unknown',
+          rightsStatus: source?.rightsStatus || 'unverified',
+          rightsNote: source?.rightsNote || 'Hak akses dan redistribusi belum diverifikasi.',
+        };
+      }),
       options: entry.options,
       extinf: entry.extinf,
       identity: identityFor(entry),
@@ -458,6 +492,7 @@ function healthRecord(channel, result, status, checkedAt) {
     url: channel.url,
     sources: channel.sources,
     sourceNames: channel.sourceNames,
+    sourceProvenance: channel.sourceProvenance || [],
     status,
     reason: result?.reason || (status === 'unavailable' ? 'Hasil pemeriksaan tidak tersedia; stream tidak dimasukkan.' : ''),
     checkedAt: result?.checkedAt || checkedAt,
@@ -563,15 +598,28 @@ export async function refreshPlaylist({
   const checkedAt = new Date().toISOString();
   const { catalog, report } = separateCatalogByHealth(candidateCatalog, healthResults, { checkedAt });
   const m3u = serializeM3U(catalog);
+  const compatibility = auditChannels(catalog.channels, { checkedAt });
+  const historyPath = path.join(outputDir, HEALTH_HISTORY_FILE);
+  let previousHistory = { snapshots: [] };
+  try {
+    previousHistory = JSON.parse(await readFile(historyPath, 'utf8'));
+  } catch (error) {
+    if (error.code !== 'ENOENT' && !(error instanceof SyntaxError)) throw error;
+  }
+  const history = appendHealthSnapshot(previousHistory, report);
   const json = `${JSON.stringify(catalog, null, 2)}\n`;
   const healthJson = `${JSON.stringify(report, null, 2)}\n`;
+  const historyJson = `${JSON.stringify(history, null, 2)}\n`;
+  const compatibilityJson = `${JSON.stringify(compatibility, null, 2)}\n`;
 
   await mkdir(outputDir, { recursive: true });
   await Promise.all([
     atomicWrite(path.join(outputDir, CHANNELS_FILE), json),
     atomicWrite(path.join(outputDir, PLAYLIST_FILE), m3u),
     atomicWrite(path.join(outputDir, HEALTH_REPORT_FILE), healthJson),
+    atomicWrite(historyPath, historyJson),
+    atomicWrite(path.join(outputDir, COMPATIBILITY_FILE), compatibilityJson),
   ]);
 
-  return { catalog, report, playlist: m3u };
+  return { catalog, report, playlist: m3u, history, compatibility };
 }

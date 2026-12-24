@@ -1,5 +1,14 @@
+import { buildSupportReport, diagnoseChannel, sanitizeSupportInput } from './diagnostics.js';
+import { auditChannels } from './playlist-audit.js';
+import { matchesChannelQuery, searchHint } from './search.js';
+
 const state = {
   catalog: null,
+  healthReport: null,
+  healthHistory: null,
+  compatibility: null,
+  aiCapabilities: { enabled: false },
+  supportReport: null,
   search: '',
   source: 'all',
   category: 'all',
@@ -50,17 +59,63 @@ const SOURCE_PRESENTATION = {
 
 const SOURCE_DEFAULTS = [
   {
+    id: 'dhanytv',
+    name: 'DhanyTV',
+    repository: 'https://github.com/dhasap/dhanytv',
+    description: 'Playlist OTT-friendly · channel Indonesia',
+    provenanceType: 'community',
+    rightsStatus: 'unverified',
+    rightsNote: 'Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV.',
+  },
+  {
+    id: 'iptv-org',
+    name: 'iptv-org',
+    repository: 'https://github.com/iptv-org/iptv',
+    description: 'Playlist negara Indonesia · streams/id.m3u',
+    provenanceType: 'community',
+    rightsStatus: 'unverified',
+    rightsNote: 'Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya.',
+  },
+  {
     id: 'dens-tv',
     name: 'Dens.TV + komunitas',
     repository: 'https://github.com/m3ulink/m3u/blob/main/denstv.m3u',
-    description: 'Kandidat komunitas; menunggu pemeriksaan pada refresh katalog.',
+    description: 'Kandidat komunitas; bukan feed resmi Dens.TV.',
+    provenanceType: 'community',
+    rightsStatus: 'unverified',
+    rightsNote: 'Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi.',
+  },
+  {
+    id: 'tvri-official',
+    name: 'TVRI Official',
+    repository: 'https://tvri.go.id/saluran',
+    description: 'HLS resmi · TVRI Sport HD',
+    provenanceType: 'official',
+    rightsStatus: 'unverified',
+    rightsNote: 'Endpoint dirujuk dari situs penyiar; tetap ikuti syarat akses dan distribusi TVRI.',
+  },
+  {
+    id: 'angel-tv',
+    name: 'Angel TV',
+    repository: 'https://www.angeltv.org/livestream/indonesia',
+    description: 'Siaran Angel TV Indonesia · 720p',
+    provenanceType: 'official',
+    rightsStatus: 'unverified',
+    rightsNote: 'URL dirujuk dari halaman penyiar; ikuti syarat akses dan distribusi Angel TV.',
   },
 ];
 
 function sourcesForCatalog(catalog) {
-  const sources = Array.isArray(catalog.sources) ? [...catalog.sources] : [];
+  const sources = Array.isArray(catalog.sources) ? catalog.sources.map((source) => ({ ...source })) : [];
   for (const fallback of SOURCE_DEFAULTS) {
-    if (!sources.some((source) => source.id === fallback.id)) sources.push(fallback);
+    const existing = sources.find((source) => source.id === fallback.id);
+    if (!existing) {
+      sources.push({ ...fallback });
+      continue;
+    }
+    for (const [key, value] of Object.entries(fallback)) {
+      if (!existing[key]) existing[key] = value;
+    }
   }
   return sources;
 }
@@ -245,14 +300,10 @@ function channelRow(channel) {
 
 function filteredChannels() {
   const channels = state.catalog?.channels || [];
-  const query = state.search.trim().toLocaleLowerCase('id');
   return channels.filter((channel) => {
     if (state.source !== 'all' && !(channel.sources || []).includes(state.source)) return false;
     if (state.category !== 'all' && channel.group !== state.category) return false;
-    if (!query) return true;
-    return [channel.name, channel.tvgId, channel.group, channel.url, ...(channel.sourceNames || [])]
-      .filter(Boolean)
-      .some((value) => String(value).toLocaleLowerCase('id').includes(query));
+    return matchesChannelQuery(channel, state.search);
   });
 }
 
@@ -309,17 +360,22 @@ function renderSources(catalog) {
       : Number.isInteger(source.matched)
         ? `${formatNumber(source.matched)} kandidat · belum diuji`
         : 'Belum ada hasil tes';
-    const sourceStatus = hasSourceHealth ? 'Terhubung' : 'Menunggu tes';
+    const sourceStatus = hasSourceHealth ? 'Diperiksa' : 'Menunggu tes';
     const sourceStatusClass = hasSourceHealth ? '' : ' pending';
-    const checkedAt = hasSourceHealth
-      ? formatDate(catalog.healthCheck?.checkedAt || catalog.generatedAt, true)
-      : 'Belum diuji';
+    const checkedAtValue = catalog.healthCheck?.checkedAt || catalog.generatedAt;
+    const checkedAt = hasSourceHealth ? formatDate(checkedAtValue, true) : 'Belum diuji';
+    const provenanceType = source.provenanceType || 'unknown';
+    const provenanceLabel = provenanceType === 'official'
+      ? 'Situs penyiar'
+      : provenanceType === 'community' ? 'Komunitas' : 'Tidak diketahui';
+    const rightsNote = source.rightsNote || 'Hak akses dan redistribusi belum diverifikasi.';
     return `<article class="source-card">
       <div class="${logoClass}" aria-hidden="true">${logoMarkup}<span class="source-logo-fallback">${escapeHtml(fallback)}</span></div>
       <div class="source-info">
-        <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-active${sourceStatusClass}">${sourceStatus}</span></div>
+        <div class="source-title-row"><span class="source-title">${escapeHtml(name)}</span><span class="source-type-badge">${escapeHtml(provenanceLabel)}</span><span class="source-active${sourceStatusClass}">${sourceStatus}</span></div>
         <div class="source-description">${escapeHtml(description)}</div>
-        <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${linkSummary}</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${escapeHtml(checkedAt)}</span></div>
+        <div class="source-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><path d="m10 9 5 3-5 3z"/></svg>${linkSummary}</span><span title="${escapeHtml(checkedAtValue || 'Waktu belum tersedia')}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>${escapeHtml(checkedAt)}</span></div>
+        <div class="source-rights-note">${escapeHtml(rightsNote)}</div>
       </div>
       ${sourceLink}
     </article>`;
@@ -339,6 +395,54 @@ function setPlaylistAnchors() {
   download.download = 'saktv-indonesia.m3u';
 }
 
+async function fetchOptionalJson(relativePath) {
+  try {
+    const url = new URL(relativePath, document.baseURI);
+    url.searchParams.set('v', Date.now());
+    const response = await fetch(url, { cache: 'no-store' });
+    if (!response.ok) return null;
+    return await response.json();
+  } catch {
+    return null;
+  }
+}
+
+function fillDiagnosisChannelOptions() {
+  const entries = [
+    ...(Array.isArray(state.healthReport?.available) ? state.healthReport.available : []),
+    ...(Array.isArray(state.healthReport?.unavailable) ? state.healthReport.unavailable : []),
+  ];
+  const unique = new Map();
+  for (const entry of entries) {
+    const key = `${entry.name || ''}|${entry.tvgId || ''}`;
+    if (!unique.has(key)) unique.set(key, entry);
+  }
+  const options = [...unique.values()].map((entry) => {
+    const option = document.createElement('option');
+    option.value = entry.name || '';
+    option.label = entry.tvgId || '';
+    return option;
+  });
+  document.querySelector('#diagnosis-channel-list').replaceChildren(...options);
+}
+
+function fillMetadataChannelOptions() {
+  const select = document.querySelector('#metadata-channel');
+  const options = (state.catalog?.channels || []).map((channel, index) => {
+    const option = document.createElement('option');
+    option.value = String(index);
+    option.textContent = `${channel.name} · ${channel.group || 'Indonesia'}`;
+    return option;
+  });
+  select.replaceChildren(new Option('Pilih kanal…', ''), ...options);
+  document.querySelector('#metadata-suggest').disabled = !state.aiCapabilities.enabled;
+  document.querySelector('#metadata-ai-consent-wrap').hidden = !state.aiCapabilities.enabled;
+  document.querySelector('#diagnosis-ai-consent-wrap').hidden = !state.aiCapabilities.enabled;
+  document.querySelector('#ai-capability-status').textContent = state.aiCapabilities.enabled
+    ? 'AI aktif di server · persetujuan tetap diperlukan'
+    : 'AI belum dikonfigurasi · diagnosis lokal tetap tersedia';
+}
+
 async function loadCatalog() {
   const dataUrl = new URL('./channels.json', document.baseURI);
   dataUrl.searchParams.set('v', Date.now());
@@ -347,11 +451,278 @@ async function loadCatalog() {
   const catalog = await response.json();
   if (!Array.isArray(catalog.channels) || !catalog.stats) throw new Error('Format data katalog tidak dikenali.');
   state.catalog = catalog;
+  const [healthReport, history, compatibility, capabilities] = await Promise.all([
+    fetchOptionalJson('./health-report.json'),
+    fetchOptionalJson('./health-history.json'),
+    fetchOptionalJson('./compatibility.json'),
+    fetchOptionalJson('./api/capabilities'),
+  ]);
+  state.healthReport = healthReport || { available: [], unavailable: [] };
+  state.healthHistory = history && Array.isArray(history.snapshots) ? history : { snapshots: [] };
+  state.compatibility = compatibility || auditChannels(catalog.channels);
+  state.aiCapabilities = capabilities?.ai || { enabled: false };
   fillSummary(catalog);
   fillCategoryFilter(catalog);
   renderSources(catalog);
   renderChannels();
+  renderHealthHistory();
+  renderCompatibility();
+  fillDiagnosisChannelOptions();
+  fillMetadataChannelOptions();
   setPlaylistAnchors();
+}
+
+function trendStat(value, label) {
+  return `<article class="trend-stat"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></article>`;
+}
+
+function renderHealthHistory() {
+  const snapshots = Array.isArray(state.healthHistory?.snapshots) ? state.healthHistory.snapshots : [];
+  const latest = snapshots.at(-1);
+  const previous = snapshots.at(-2);
+  const summary = document.querySelector('#trend-summary');
+  const chart = document.querySelector('#health-history-chart');
+  const sourceHost = document.querySelector('#source-trends');
+  document.querySelector('#history-count').textContent = `${snapshots.length} snapshot · tối đa 90`;
+
+  if (!latest) {
+    summary.innerHTML = [
+      trendStat('—', 'Ketersediaan terakhir'),
+      trendStat('—', 'Stream lolos / kandidat'),
+      trendStat('—', 'Perubahan vs snapshot sebelumnya'),
+      trendStat('—', 'Waktu snapshot terakhir'),
+    ].join('');
+    chart.innerHTML = '<p class="empty-note">Riwayat mulai dibuat saat refresh berikutnya. Tidak ada URL stream yang disimpan di tren.</p>';
+    sourceHost.innerHTML = '<p class="empty-note">Rincian sumber akan muncul setelah ada snapshot.</p>';
+    return;
+  }
+
+  const delta = previous ? latest.availabilityPercent - previous.availabilityPercent : null;
+  summary.innerHTML = [
+    trendStat(`${latest.availabilityPercent}%`, 'Ketersediaan terakhir'),
+    trendStat(`${latest.available}/${latest.candidates}`, 'Stream lolos / kandidat'),
+    trendStat(delta === null ? '—' : `${delta > 0 ? '+' : ''}${delta} pp`, 'Perubahan vs snapshot sebelumnya'),
+    trendStat(formatDate(latest.checkedAt, true), 'Waktu snapshot terakhir'),
+  ].join('');
+
+  const recent = snapshots.slice(-20);
+  chart.innerHTML = recent.map((snapshot) => {
+    const percentage = Math.max(0, Math.min(100, Number(snapshot.availabilityPercent) || 0));
+    return `<div class="trend-row"><span>${escapeHtml(formatDate(snapshot.checkedAt))}</span><div class="trend-bar-track" role="img" aria-label="${percentage}% lolos"><div class="trend-bar${percentage < 50 ? ' low' : ''}" style="width:${percentage}%"></div></div><span class="trend-value">${percentage}% · ${formatNumber(snapshot.available)}/${formatNumber(snapshot.candidates)}</span></div>`;
+  }).join('');
+
+  const sources = Array.isArray(latest.bySource) ? latest.bySource : [];
+  sourceHost.innerHTML = sources.length
+    ? sources.map((source) => {
+      const percentage = source.candidates ? Math.round((source.available / source.candidates) * 100) : 0;
+      return `<div class="source-trend-row"><span>${escapeHtml(SOURCE_NAMES[source.id] || source.id)}</span><div class="trend-bar-track" role="img" aria-label="${percentage}% lolos"><div class="trend-bar${percentage < 50 ? ' low' : ''}" style="width:${percentage}%"></div></div><span class="trend-value">${formatNumber(source.available)}/${formatNumber(source.candidates)} · ${percentage}%</span></div>`;
+    }).join('')
+    : '<p class="empty-note">Belum ada rincian per sumber pada snapshot ini.</p>';
+}
+
+function renderCompatibility() {
+  const audit = state.compatibility || auditChannels(state.catalog?.channels || []);
+  const summary = audit.summary || {};
+  const metrics = [
+    ['channels', 'Channel di M3U'],
+    ['validLinks', 'URL valid'],
+    ['invalidLinks', 'URL tidak valid'],
+    ['httpLinks', 'HTTP non-TLS'],
+    ['linksWithVlcOptions', 'Opsi VLC'],
+    ['linksWithKodiOptions', 'Opsi Kodi'],
+    ['linksWithExtHttp', 'Header EXTHTTP'],
+    ['duplicateLinks', 'Duplikat'],
+    ['linksWithCredentialLikeQuery', 'Query sensitif*'],
+    ['linksWithDrmOrDashMarkers', 'Marker DRM/DASH'],
+  ];
+  document.querySelector('#compatibility-stats').innerHTML = metrics
+    .map(([key, label]) => `<div class="audit-stat"><strong>${formatNumber(summary[key])}</strong><span>${escapeHtml(label)}</span></div>`)
+    .join('');
+  document.querySelector('#compatibility-limitation').textContent = audit.limitation
+    || 'Audit struktur M3U, bukan tes playback nyata.';
+  const warningHost = document.querySelector('#compatibility-warnings');
+  warningHost.innerHTML = (audit.warnings || []).length
+    ? audit.warnings.map((warning) => `<li><strong>${escapeHtml(warning.severity || 'info')} · ${formatNumber(warning.count)}</strong> — ${escapeHtml(warning.message)}</li>`).join('')
+    : '<li>Tidak ada temuan statis pada subset link yang diaudit.</li>';
+  const notesHost = document.querySelector('#compatibility-player-notes');
+  notesHost.innerHTML = (audit.playerNotes || []).map((item) => `<li><strong>${escapeHtml(item.player)}:</strong> ${escapeHtml(item.note)}</li>`).join('')
+    || '<li>Catatan player belum tersedia.</li>';
+}
+
+function renderDiagnosisResult(diagnosis, aiSummary = '', aiNotice = '') {
+  const result = document.querySelector('#diagnosis-result');
+  const categoryNames = {
+    access_denied: 'Akses ditolak',
+    ambiguous_match: 'Kecocokan kanal ambigu',
+    direct_stream_stalled: 'Byte stream terhenti',
+    hls_later_segment_reachable: 'Segmen HLS lanjutan terjangkau',
+    hls_short_vod_segment_reachable: 'Segmen VOD pendek terjangkau',
+    hls_stalled: 'Playlist HLS tidak maju',
+    initial_reachability_only: 'Baru reachability awal',
+    network_or_dns: 'DNS/jaringan',
+    no_current_evidence: 'Belum ada bukti terkini',
+    non_media_response: 'Respons bukan media',
+    not_found: 'Resource tidak ditemukan',
+    probe_progressed: 'Probe melihat progres',
+    rate_limited: 'Dibatasi upstream (HTTP 429)',
+    timeout: 'Timeout',
+    upstream_server_error: 'Error server upstream',
+    other: 'Perlu pemeriksaan manual',
+  };
+  document.querySelector('#diagnosis-result-title').textContent = `${categoryNames[diagnosis.category] || 'Diagnosis lokal'} · keyakinan ${diagnosis.confidence}`;
+  document.querySelector('#diagnosis-summary').textContent = diagnosis.summary;
+  const observations = [...(diagnosis.observations || [])];
+  if (!diagnosis.evidence && diagnosis.possibleMatches?.length) {
+    observations.push(`Kanal serupa di report: ${diagnosis.possibleMatches.map((item) => `${item.name}${item.tvgId ? ` (${item.tvgId})` : ''}`).join(', ')}`);
+  }
+  document.querySelector('#diagnosis-observations').innerHTML = observations.map((item) => `<li>${escapeHtml(item)}</li>`).join('')
+    || '<li>Belum ada data pemeriksaan yang cocok.</li>';
+  document.querySelector('#diagnosis-next-steps').innerHTML = (diagnosis.nextSteps || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
+  document.querySelector('#diagnosis-limitation').textContent = diagnosis.limitation;
+  const aiBox = document.querySelector('#diagnosis-ai-result');
+  aiBox.hidden = !aiSummary;
+  document.querySelector('#diagnosis-ai-text').textContent = aiSummary;
+  const aiStatus = document.querySelector('#diagnosis-ai-status');
+  aiStatus.hidden = !aiNotice;
+  aiStatus.textContent = aiNotice;
+  result.hidden = false;
+}
+
+function downloadJson(filename, value) {
+  const blob = new Blob([`${JSON.stringify(value, null, 2)}\n`], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = filename;
+  link.click();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1_000);
+}
+
+function profileFromDiagnosisForm() {
+  return sanitizeSupportInput({
+    channel: document.querySelector('#diagnosis-channel').value,
+    tvgId: document.querySelector('#diagnosis-tvg-id').value,
+    player: document.querySelector('#diagnosis-player').value,
+    device: document.querySelector('#diagnosis-device').value,
+    os: document.querySelector('#diagnosis-os').value,
+    network: document.querySelector('#diagnosis-network').value,
+    hangAfterSeconds: document.querySelector('#diagnosis-seconds').value,
+    symptoms: document.querySelector('#diagnosis-symptoms').value,
+    multiPlayer: document.querySelector('#diagnosis-multi-player').checked,
+    consentToAI: document.querySelector('#diagnosis-ai-consent').checked,
+  });
+}
+
+async function submitDiagnosis(event) {
+  event.preventDefault();
+  const profile = profileFromDiagnosisForm();
+  if (profile.consentToAI) document.querySelector('#diagnosis-ai-consent').checked = false;
+  let diagnosis = diagnoseChannel(profile, state.healthReport || {});
+  state.supportReport = buildSupportReport(profile, diagnosis);
+  renderDiagnosisResult(diagnosis);
+
+  if (!profile.consentToAI) return;
+  if (!state.aiCapabilities.enabled) {
+    renderDiagnosisResult(diagnosis, '', 'AI tidak dikonfigurasi; diagnosis lokal tetap tersedia.');
+    return;
+  }
+  if (!diagnosis.aiEligible) {
+    renderDiagnosisResult(diagnosis, '', 'Ringkasan AI menunggu bukti probe terbaru yang cukup; cek awal saja belum cukup. Diagnosis lokal tetap tersedia.');
+    return;
+  }
+
+  const button = document.querySelector('#diagnosis-submit');
+  button.disabled = true;
+  button.textContent = 'Meminta ringkasan AI…';
+  try {
+    const response = await fetch(new URL('./api/diagnose', document.baseURI), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(profile),
+    });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(payload.error || 'Permintaan diagnosis AI gagal.');
+    diagnosis = payload.diagnosis || diagnosis;
+    state.supportReport = payload.supportReport || buildSupportReport(profile, diagnosis);
+    const aiSummary = payload.aiSummary || '';
+    const statusNotes = {
+      'not-configured': 'AI tidak dikonfigurasi; diagnosis lokal tetap tersedia.',
+      'insufficient-data': 'Ringkasan AI menunggu bukti probe terbaru yang cukup; cek awal saja belum cukup.',
+      failed: 'Ringkasan AI gagal dibuat; diagnosis lokal tetap tersedia.',
+    };
+    const aiNotice = statusNotes[payload.aiStatus] || '';
+    renderDiagnosisResult(diagnosis, aiSummary, aiNotice);
+    if (aiNotice) showToast(aiNotice, { error: payload.aiStatus !== 'insufficient-data' });
+  } catch (error) {
+    const notice = `${error.message} Diagnosis lokal tetap tersedia.`;
+    renderDiagnosisResult(diagnosis, '', notice);
+    showToast(notice, { error: true });
+  } finally {
+    button.disabled = false;
+    button.textContent = 'Analisis gejala';
+  }
+}
+
+async function requestMetadataSuggestion(event) {
+  event.preventDefault();
+  const select = document.querySelector('#metadata-channel');
+  const selectedIndex = select.value.trim() === '' ? Number.NaN : Number(select.value);
+  const channel = Number.isInteger(selectedIndex) ? state.catalog?.channels?.[selectedIndex] : null;
+  const result = document.querySelector('#metadata-result');
+  if (!channel) {
+    result.textContent = 'Pilih kanal terlebih dahulu.';
+    return;
+  }
+  if (!state.aiCapabilities.enabled) {
+    result.textContent = 'AI belum dikonfigurasi. Untuk mengaktifkannya, lihat pengaturan SAKTV_AI_* di README.';
+    return;
+  }
+  const consent = document.querySelector('#metadata-ai-consent');
+  if (!consent.checked) {
+    result.textContent = 'Centang persetujuan sebelum metadata non-rahasia dikirim ke AI.';
+    return;
+  }
+  consent.checked = false;
+
+  const button = document.querySelector('#metadata-suggest');
+  button.disabled = true;
+  result.textContent = 'Meminta saran…';
+  try {
+    const response = await fetch(new URL('./api/metadata-suggestions', document.baseURI), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        consentToAI: true,
+        metadata: {
+          name: channel.name,
+          tvgId: channel.tvgId,
+          group: channel.group,
+          sourceNames: channel.sourceNames,
+        },
+      }),
+    });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(payload.error || 'Saran metadata gagal.');
+    result.textContent = `${payload.suggestion || 'Tidak ada saran.'}\n\nTinjau manusia wajib dilakukan; tidak ada perubahan yang diterapkan otomatis.`;
+  } catch (error) {
+    result.textContent = `${error.message}\nSaran tidak dibuat.`;
+    showToast(error.message || 'Saran metadata gagal.', { error: true });
+  } finally {
+    button.disabled = false;
+  }
+}
+
+function bindDiagnosticTools() {
+  document.querySelector('#diagnosis-form').addEventListener('submit', submitDiagnosis);
+  document.querySelector('#metadata-form').addEventListener('submit', requestMetadataSuggestion);
+  document.querySelector('#copy-support-report').addEventListener('click', () => {
+    if (!state.supportReport) return showToast('Buat diagnosis terlebih dahulu.', { error: true });
+    copyText(JSON.stringify(state.supportReport, null, 2), 'Laporan tersanitasi disalin.');
+  });
+  document.querySelector('#download-support-report').addEventListener('click', () => {
+    if (!state.supportReport) return showToast('Buat diagnosis terlebih dahulu.', { error: true });
+    downloadJson('saktv-diagnosis-report.json', state.supportReport);
+  });
 }
 
 async function refreshCatalog() {
@@ -406,6 +777,9 @@ const PAGE_INFO = {
   ringkasan: { title: 'Ringkasan' },
   katalog: { title: 'Katalog channel' },
   sumber: { title: 'Sumber data' },
+  diagnosis: { title: 'Diagnosis stream' },
+  tren: { title: 'Tren kesehatan' },
+  tools: { title: 'Tools & audit' },
 };
 
 function renderRoute() {
@@ -447,6 +821,8 @@ elements.refresh.addEventListener('click', refreshCatalog);
 elements.search.addEventListener('input', () => {
   state.search = elements.search.value;
   state.page = 1;
+  const hint = document.querySelector('#search-hint');
+  hint.textContent = searchHint(state.search) || 'Pencarian lokal tidak mengirim kueri ke server.';
   renderChannels();
 });
 elements.category.addEventListener('change', () => {
@@ -496,6 +872,7 @@ document.addEventListener('keydown', (event) => {
 
 window.addEventListener('hashchange', renderRoute);
 renderRoute();
+bindDiagnosticTools();
 
 loadCatalog().catch((error) => {
   elements.channelList.innerHTML = `<div class="empty-state"><strong>Katalog belum tersedia</strong><span>${escapeHtml(error.message)}<br />Jalankan <code>npm run update</code> untuk mengambil data awal.</span></div>`;

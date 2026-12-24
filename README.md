@@ -42,7 +42,11 @@ npm start      # jalankan dashboard di http://localhost:4173
 
 Pemeriksaan berjalan paralel dengan batas (default: 8 koneksi total dan maksimal 2 per host). Jendela stabilitas default 25 detik; timeout total per stream default 40 detik. Workflow refresh diberi batas 45 menit untuk mengakomodasi probe semua kandidat. Atur `SAKTV_HEALTH_CHECK_CONCURRENCY` (1–32), `SAKTV_HEALTH_CHECK_STABILITY_MS` (0–50000; nilai 0 menonaktifkan probe lanjutan), atau `SAKTV_HEALTH_CHECK_TIMEOUT_MS` (500–60000; setidaknya sebesar jendela stabilitas ditambah waktu jaringan). Status `available` berarti segmen HLS maju/segmen lanjutan bisa diakses atau byte stream langsung terus masuk saat probe—bukan verifikasi decoder/player.
 
-Dashboard menyediakan pencarian, filter kategori/sumber, salin URL per channel, unduh playlist, serta tombol sinkronisasi manual. Tombol sinkronisasi memanggil GitHub API dari server Node; **jangan mengekspos endpoint sinkronisasi ke internet tanpa proteksi**. Jika menjalankan server secara publik, atur token rahasia dan isi token saat diminta UI:
+Dashboard menyediakan pencarian lokal dengan sinonim Bahasa Indonesia, filter kategori/sumber, salin URL per channel, unduh playlist, serta tombol sinkronisasi manual. Halaman **Tren kesehatan** menyimpan sampai 90 snapshot agregat tanpa URL stream; riwayat mulai terisi setelah refresh baru dan tidak menganggap laporan probe lama sebagai data terkini. **Diagnosis** membandingkan gejala dengan hasil probe, lalu dapat menyalin/mengunduh laporan dukungan yang menyamarkan URL dan kredensial. **Tools & audit** memeriksa struktur/marker M3U, bukan playback pada player. Kartu sumber menunjukkan repositori asal, jenis metadata, catatan hak yang belum diverifikasi, dan waktu pemeriksaan terakhir.
+
+Fitur AI opsional nonaktif jika belum dikonfigurasi. Untuk mengaktifkannya, set `SAKTV_AI_MODEL` dan `SAKTV_AI_API_KEY` untuk endpoint chat-completions kompatibel (`SAKTV_AI_ENDPOINT` opsional; default endpoint OpenAI), atau gunakan endpoint lokal HTTP pada loopback tanpa API key. AI tidak dipanggil tanpa persetujuan eksplisit; ringkasan diagnosis hanya diminta jika ada hasil probe yang cocok, masih baru, dan cukup dalam (misalnya probe stabil atau segmen HLS lanjutan; cek awal saja tidak cukup). Hanya metadata/gejala yang disanitasi dan ringkasan probe yang dikirim—URL stream, query bertoken, cookie, token, serta header autentikasi tidak dikirim. Saran metadata tidak pernah diterapkan otomatis dan tetap memerlukan tinjauan manusia. Jangan simpan API key di frontend atau repositori.
+
+Tombol sinkronisasi manual memanggil GitHub API dari server Node; **jangan mengekspos endpoint sinkronisasi ke internet tanpa proteksi**. Jika menjalankan server secara publik, atur token rahasia dan isi token saat diminta UI:
 
 ```bash
 REFRESH_TOKEN="token-panjang-dan-acak" npm start
@@ -57,11 +61,13 @@ Workflow yang sama membangun dashboard dari folder `public/` dan menerbitkannya 
 - **Dashboard:** <https://akuncadangans1tu-beep.github.io/SAKTV/>
 - **M3U di Pages:** <https://akuncadangans1tu-beep.github.io/SAKTV/indonesia.m3u>
 - **Laporan hasil tes:** <https://akuncadangans1tu-beep.github.io/SAKTV/health-report.json>
+- **Riwayat tren health:** <https://akuncadangans1tu-beep.github.io/SAKTV/health-history.json>
+- **Audit kompatibilitas M3U:** <https://akuncadangans1tu-beep.github.io/SAKTV/compatibility.json>
 - **M3U Raw untuk aplikasi IPTV:** <https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u>
 
-Di dashboard, tombol **Salin link M3U** menyalin URL Raw. File Pages juga bisa dipakai sebagai URL playlist. Masukkan salah satu URL M3U ke fitur **Add Playlist / M3U URL** di player IPTV. Navigasi sidebar memakai halaman terpisah berbasis hash (`#/ringkasan`, `#/katalog`, `#/sumber`) supaya routing tetap cocok dengan GitHub Pages dan tombol back/forward browser.
+Di dashboard, tombol **Salin link M3U** menyalin URL Raw. File Pages juga bisa dipakai sebagai URL playlist. Masukkan salah satu URL M3U ke fitur **Add Playlist / M3U URL** di player IPTV. Navigasi sidebar memakai halaman terpisah berbasis hash (`#/ringkasan`, `#/katalog`, `#/sumber`, `#/diagnosis`, `#/tren`, `#/tools`) supaya routing tetap cocok dengan GitHub Pages dan tombol back/forward browser.
 
-Workflow [Update and deploy SAKTV](.github/workflows/update-playlist.yml) berjalan setiap hari pukul 04:17 UTC, atau manual lewat **Actions → Update and deploy SAKTV → Run workflow**. Workflow menjalankan tes, memperbarui `public/channels.json` dan `public/indonesia.m3u`, lalu menerbitkan isi folder `public/` ke Pages. Link Raw di atas stabil selama repo dan branch `main` tetap sama.
+Workflow [Update and deploy SAKTV](.github/workflows/update-playlist.yml) berjalan setiap hari pukul 04:17 UTC, atau manual lewat **Actions → Update and deploy SAKTV → Run workflow**. Workflow menjalankan tes, memperbarui katalog, M3U, laporan health, riwayat agregat, dan audit kompatibilitas di `public/`, lalu menerbitkan isi folder `public/` ke Pages. Link Raw di atas stabil selama repo dan branch `main` tetap sama.
 
 Jika deployment pertama kali gagal karena Pages belum diaktifkan, buka **Settings → Pages → Build and deployment**, pilih **Source: GitHub Actions**, lalu jalankan ulang workflow. Pastikan juga **Settings → Actions → General → Workflow permissions** mengizinkan `contents: write`; workflow menggunakan `GITHUB_TOKEN` bawaan dan tidak memerlukan token pribadi.
 
@@ -74,7 +80,12 @@ Untuk membangun file secara lokal, jalankan `npm run update`. Saat dashboard lok
 | `/` | Dashboard |
 | `/channels.json` atau `/api/data` | Katalog yang hanya memuat stream lolos pemeriksaan |
 | `/health-report.json` | Hasil terpisah: stream tersedia dan stream gagal/tidak teruji, dengan alasan |
+| `/health-history.json` atau `/api/health-history` | Hingga 90 snapshot agregat tanpa URL stream |
+| `/compatibility.json` atau `/api/compatibility` | Temuan statis M3U; bukan hasil playback |
 | `/indonesia.m3u`, `/playlist.m3u`, atau `/api/playlist.m3u` | Playlist M3U berisi stream lolos pemeriksaan |
+| `GET /api/capabilities` | Status konfigurasi AI tanpa membuka nilai rahasia |
+| `POST /api/diagnose` | Diagnosis lokal; AI opsional dengan persetujuan dan bukti probe yang cocok |
+| `POST /api/metadata-suggestions` | Saran metadata AI; persetujuan eksplisit diperlukan dan hasil tidak diterapkan otomatis |
 | `POST /api/refresh` | Sinkronisasi manual dari upstream dan pemeriksaan semua kandidat |
 | `/health` | Health check |
 

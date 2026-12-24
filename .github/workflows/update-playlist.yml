@@ -49,15 +49,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit generated catalog, playlist, and report
+      - name: Commit generated catalog, playlist, reports, history, and audit
         run: |
-          if git diff --quiet -- public/channels.json public/indonesia.m3u public/health-report.json; then
-            echo "Playlist dan laporan tes tidak berubah."
+          if [ -z "$(git status --porcelain -- public/channels.json public/indonesia.m3u public/health-report.json public/health-history.json public/compatibility.json)" ]; then
+            echo "Playlist, laporan, riwayat, dan audit tidak berubah."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/channels.json public/indonesia.m3u public/health-report.json
+          git add public/channels.json public/indonesia.m3u public/health-report.json public/health-history.json public/compatibility.json
           git commit -m "chore: update Indonesia playlist"
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
