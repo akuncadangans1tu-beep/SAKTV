@@ -749,7 +749,7 @@ async function refreshCatalog() {
 
     const result = await response.json().catch(() => ({}));
     if (response.status === 404 || response.status === 405) {
-      showToast('Sinkronisasi manual tersedia saat server Node.js berjalan. Pembaruan terjadwal tetap dapat digunakan.', { error: true });
+      showToast('Refresh manual tidak tersedia pada deployment Cloudflare ini. Gunakan workflow GitHub Actions untuk memperbarui katalog.', { error: true });
     } else if (response.status === 429) {
       showToast(`Sumber baru saja disinkronkan. Coba lagi dalam ${result.retryAfterSeconds || 1} detik.`, { error: true });
     } else if (response.status === 202) {

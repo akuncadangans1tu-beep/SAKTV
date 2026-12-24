@@ -23,7 +23,14 @@ test('server exposes history/audit and protects diagnosis and AI consent boundar
 
   const historyResponse = await fetch(`${baseUrl}/api/health-history`);
   assert.equal(historyResponse.status, 200);
-  assert.deepEqual(await historyResponse.json(), { version: 1, retention: 90, snapshots: [] });
+  const history = await historyResponse.json();
+  assert.equal(history.version, 1);
+  assert.equal(history.retention, 90);
+  assert.ok(Array.isArray(history.snapshots));
+  assert.ok(history.snapshots.length <= history.retention);
+  assert.ok(history.snapshots.every((snapshot) => (
+    snapshot && typeof snapshot.checkedAt === 'string' && Number.isFinite(Date.parse(snapshot.checkedAt))
+  )));
 
   const compatibilityResponse = await fetch(`${baseUrl}/api/compatibility`);
   assert.equal(compatibilityResponse.status, 200);

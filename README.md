@@ -73,6 +73,29 @@ Jika deployment pertama kali gagal karena Pages belum diaktifkan, buka **Setting
 
 Untuk membangun file secara lokal, jalankan `npm run update`. Saat dashboard lokal berjalan, tombol salin menggunakan URL M3U dari host lokal tersebut.
 
+## Deployment Cloudflare Workers
+
+Repo ini disiapkan untuk layar **Workers Builds**: Worker `src/cloudflare-worker.js` menangani API, sedangkan binding aset Wrangler menyajikan isi `public/`. Ini bukan server Node yang selalu hidup; `/api/refresh` sengaja mengembalikan 405 agar probe panjang tetap dijalankan lewat workflow GitHub Actions.
+
+Pada Cloudflare **Workers Builds**, hubungkan repo ini dan branch `main`, dengan root repo sebagai build root. Gunakan:
+
+- Build command: `npm test` (opsional, tetapi disarankan agar deploy hanya lanjut jika tes lulus; aset tidak perlu dibangun ulang).
+- Deploy command: `npm run cloudflare:deploy`
+- Preview command: `npm run cloudflare:preview`
+- Aktifkan Preview builds bila ingin deployment preview untuk branch/PR.
+
+Nama Worker production adalah `saktv-dashboard`; environment `preview` menerbitkan Worker terpisah bernama `saktv-dashboard-preview` sesuai `wrangler.toml`.
+
+Di **Workers & Pages → saktv-dashboard → Settings → Variables and Secrets**, isi untuk Production (dan Preview bila ingin AI tersedia di preview):
+
+- Variable `SAKTV_AI_ENDPOINT` = `https://openrouter.ai/api/v1/chat/completions`
+- Variable `SAKTV_AI_MODEL` = slug model yang tersedia di OpenRouter
+- Secret `SAKTV_AI_API_KEY` = API key OpenRouter
+
+Setelah deploy, gunakan domain Worker (`*.workers.dev`) dan cek `/api/capabilities`; `ai.enabled` akan `true` jika ketiga nilai AI valid. API key tetap di server, bukan browser. Diagnosis AI masih memerlukan persetujuan eksplisit dan probe yang cocok, baru, serta cukup. Pembaruan katalog tetap lewat workflow GitHub Actions. Free-tier dan kuota provider dapat berubah.
+
+Untuk uji lokal, salin `.dev.vars.example` menjadi `.dev.vars`, isi nilai lokal tanpa meng-commit file itu, lalu jalankan `npm run cloudflare:dev`. `.dev.vars` sudah diabaikan Git. Perintah ini menjalankan Worker lokal; untuk menerbitkan ke Cloudflare gunakan perintah deploy di atas.
+
 ## Endpoint server lokal
 
 | Path | Fungsi |
