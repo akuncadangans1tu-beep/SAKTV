@@ -2,7 +2,7 @@ import { lookup as dnsLookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 
 export const HEALTH_CHECK_METHOD = 'HTTP GET; repeated HLS playlist progress/segment around 25 seconds, or sustained direct-stream bytes';
-export const DEFAULT_HEALTH_CHECK_CONCURRENCY = 8;
+export const DEFAULT_HEALTH_CHECK_CONCURRENCY = 16;
 export const DEFAULT_HEALTH_CHECK_PER_HOST_CONCURRENCY = 2;
 export const DEFAULT_HEALTH_CHECK_TIMEOUT_MS = 40_000;
 export const DEFAULT_HEALTH_CHECK_STABILITY_WINDOW_MS = 25_000;
