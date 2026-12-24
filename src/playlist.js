@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import {
   checkStreams,
   DEFAULT_HEALTH_CHECK_CONCURRENCY,
+  DEFAULT_HEALTH_CHECK_STABILITY_WINDOW_MS,
   DEFAULT_HEALTH_CHECK_TIMEOUT_MS,
   HEALTH_CHECK_METHOD,
 } from './health-check.js';
@@ -555,6 +556,7 @@ export async function refreshPlaylist({
   const candidateCatalog = buildCatalog(sourceTexts, { environment });
   const healthResults = await healthChecker(candidateCatalog.channels, {
     concurrency: environment.SAKTV_HEALTH_CHECK_CONCURRENCY ?? DEFAULT_HEALTH_CHECK_CONCURRENCY,
+    stabilityWindowMs: environment.SAKTV_HEALTH_CHECK_STABILITY_MS ?? DEFAULT_HEALTH_CHECK_STABILITY_WINDOW_MS,
     timeoutMs: environment.SAKTV_HEALTH_CHECK_TIMEOUT_MS ?? DEFAULT_HEALTH_CHECK_TIMEOUT_MS,
     ...healthCheckOptions,
   });

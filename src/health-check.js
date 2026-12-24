@@ -1,16 +1,18 @@
 import { lookup as dnsLookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 
-export const HEALTH_CHECK_METHOD = 'HTTP GET; HLS playlist and first media segment, or first bytes for direct streams';
+export const HEALTH_CHECK_METHOD = 'HTTP GET; repeated HLS playlist progress/segment around 25 seconds, or sustained direct-stream bytes';
 export const DEFAULT_HEALTH_CHECK_CONCURRENCY = 8;
 export const DEFAULT_HEALTH_CHECK_PER_HOST_CONCURRENCY = 2;
-export const DEFAULT_HEALTH_CHECK_TIMEOUT_MS = 8_000;
+export const DEFAULT_HEALTH_CHECK_TIMEOUT_MS = 40_000;
+export const DEFAULT_HEALTH_CHECK_STABILITY_WINDOW_MS = 25_000;
 
 const MAX_REDIRECTS = 5;
 const MAX_HLS_DEPTH = 3;
 const MAX_PLAYLIST_BYTES = 512 * 1024;
 const MAX_DIRECT_BYTES = 16 * 1024;
 const MAX_SEGMENT_BYTES = 1_024;
+const MAX_DIRECT_IDLE_MS = 5_000;
 const REDIRECT_STATUSES = new Set([301, 302, 303, 307, 308]);
 const SENSITIVE_REDIRECT_HEADERS = new Set(['authorization', 'cookie', 'proxy-authorization']);
 const BLOCKED_REQUEST_HEADERS = new Set([
@@ -271,22 +273,26 @@ function hasTransportStreamSync(bytes) {
   return bytes.length < 376 || bytes[188] === 0x47;
 }
 
-function parseHlsUri(text) {
-  const lines = String(text).replace(/^\uFEFF/, '').split(/\r?\n/).map((line) => line.trim());
-  if (!lines.some((line) => line === '#EXTM3U')) return null;
+function hlsLines(text) {
+  return String(text).replace(/^\uFEFF/, '').split(/\r?\n/).map((line) => line.trim());
+}
 
-  const nextUri = (start) => {
-    for (let index = start; index < lines.length; index += 1) {
-      if (!lines[index] || lines[index].startsWith('#')) continue;
-      return lines[index];
-    }
-    return '';
-  };
+function nextHlsUri(lines, start) {
+  for (let index = start; index < lines.length; index += 1) {
+    if (!lines[index] || lines[index].startsWith('#')) continue;
+    return lines[index];
+  }
+  return '';
+}
+
+function parseHlsUri(text) {
+  const lines = hlsLines(text);
+  if (!lines.some((line) => line === '#EXTM3U')) return null;
 
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index];
     if (line.startsWith('#EXT-X-STREAM-INF:')) {
-      const uri = nextUri(index + 1);
+      const uri = nextHlsUri(lines, index + 1);
       if (uri) return { uri, kind: 'playlist' };
     }
     if (line.startsWith('#EXT-X-I-FRAME-STREAM-INF:')) {
@@ -302,7 +308,7 @@ function parseHlsUri(text) {
       if (match) return { uri: match[1], kind: 'segment' };
     }
     if (line.startsWith('#EXTINF:')) {
-      const uri = nextUri(index + 1);
+      const uri = nextHlsUri(lines, index + 1);
       if (uri) return { uri, kind: 'segment' };
     }
   }
@@ -310,7 +316,57 @@ function parseHlsUri(text) {
   return null;
 }
 
-async function readResponseBytes(response, limit) {
+function parseHlsDetails(text) {
+  const lines = hlsLines(text);
+  if (!lines.some((line) => line === '#EXTM3U')) return null;
+  const next = parseHlsUri(text);
+  if (!next) return null;
+  if (next.kind === 'playlist') return { next, isLive: false, segments: [] };
+
+  const sequenceLine = lines.find((line) => line.startsWith('#EXT-X-MEDIA-SEQUENCE:')) || '';
+  const targetLine = lines.find((line) => line.startsWith('#EXT-X-TARGETDURATION:')) || '';
+  const mediaSequence = sequenceLine ? Number(sequenceLine.split(':', 2)[1]) : null;
+  const targetDuration = Number(targetLine.split(':', 2)[1]);
+  const segments = [];
+  const parts = [];
+  let pendingDuration = null;
+  let elapsedSeconds = 0;
+
+  for (let index = 0; index < lines.length; index += 1) {
+    const line = lines[index];
+    if (line.startsWith('#EXT-X-PART:')) {
+      const uri = line.match(/\bURI="([^"]+)"/i)?.[1];
+      const duration = Number(line.match(/\bDURATION=([0-9.]+)/i)?.[1]);
+      if (uri) parts.push({ uri, duration: Number.isFinite(duration) ? duration : 0 });
+      continue;
+    }
+    if (line.startsWith('#EXTINF:')) {
+      const rawDuration = line.slice('#EXTINF:'.length).split(',', 1)[0];
+      const duration = Number(rawDuration);
+      pendingDuration = Number.isFinite(duration) && duration > 0 ? duration : 0;
+      continue;
+    }
+    if (pendingDuration !== null && line && !line.startsWith('#')) {
+      segments.push({ uri: line, duration: pendingDuration, startSeconds: elapsedSeconds });
+      elapsedSeconds += pendingDuration;
+      pendingDuration = null;
+    }
+  }
+
+  const firstMedia = segments[0] || parts[0];
+  const latestMedia = parts.at(-1) || segments.at(-1);
+  if (!firstMedia) return null;
+  return {
+    next: { uri: firstMedia.uri, kind: 'segment' },
+    isLive: !lines.includes('#EXT-X-ENDLIST'),
+    mediaSequence: Number.isSafeInteger(mediaSequence) ? mediaSequence : null,
+    targetDuration: Number.isFinite(targetDuration) && targetDuration > 0 ? targetDuration : null,
+    latestUri: latestMedia?.uri || firstMedia.uri,
+    segments,
+  };
+}
+
+async function readResponseBytes(response, limit, context, { firstChunkOnly = false } = {}) {
   if (!response.body) return Buffer.alloc(0);
   const reader = response.body.getReader();
   const chunks = [];
@@ -319,7 +375,14 @@ async function readResponseBytes(response, limit) {
 
   try {
     while (total < limit) {
-      const { done, value } = await reader.read();
+      let result;
+      try {
+        result = await readWithIdleTimeout(reader, context.directIdleTimeoutMs, context);
+      } catch (error) {
+        if (firstChunkOnly && total > 0 && !context.signal.aborted && Date.now() < context.deadline) break;
+        throw error;
+      }
+      const { done, value } = result;
       if (done) {
         complete = true;
         break;
@@ -331,7 +394,7 @@ async function readResponseBytes(response, limit) {
         chunks.push(accepted);
         total += accepted.length;
       }
-      if (accepted.length < chunk.length || total >= limit) break;
+      if (accepted.length < chunk.length || total >= limit || (firstChunkOnly && total > 0)) break;
     }
   } finally {
     if (!complete) {
@@ -432,7 +495,12 @@ function statusReason(response) {
   return `HTTP ${response.status}${label}`;
 }
 
-async function inspectUrl(rawUrl, headers, context, { depth = 0, expectedSegment = false, seen = new Set() } = {}) {
+async function inspectUrl(
+  rawUrl,
+  headers,
+  context,
+  { depth = 0, expectedSegment = false, seen = new Set(), manifestOnly = false } = {},
+) {
   if (depth > MAX_HLS_DEPTH) throw new ProbeError('Playlist HLS terlalu dalam untuk diperiksa.');
   const { response, finalUrl, requestHeaders } = await fetchWithRedirects(rawUrl, headers, context, { range: expectedSegment });
 
@@ -443,7 +511,12 @@ async function inspectUrl(rawUrl, headers, context, { depth = 0, expectedSegment
 
   const contentType = response.headers.get('content-type') || '';
   const playlistHint = isPlaylistUrl(finalUrl) || isPlaylistContentType(contentType);
-  const bytes = await readResponseBytes(response, playlistHint ? MAX_PLAYLIST_BYTES : expectedSegment ? MAX_SEGMENT_BYTES : MAX_DIRECT_BYTES);
+  const bytes = await readResponseBytes(
+    response,
+    playlistHint ? MAX_PLAYLIST_BYTES : expectedSegment ? MAX_SEGMENT_BYTES : MAX_DIRECT_BYTES,
+    context,
+    { firstChunkOnly: !playlistHint && !expectedSegment },
+  );
   if (!bytes.length) throw new ProbeError('Respons stream kosong.', { httpStatus: response.status });
 
   const playlistBody = beginsWithPlaylist(bytes);
@@ -452,7 +525,8 @@ async function inspectUrl(rawUrl, headers, context, { depth = 0, expectedSegment
     const finalKey = new URL(finalUrl).href;
     if (seen.has(finalKey)) throw new ProbeError('Terjadi loop playlist HLS.', { httpStatus: response.status });
     const nextSeen = new Set(seen).add(finalKey);
-    const next = parseHlsUri(bytes.toString('utf8'));
+    const manifest = parseHlsDetails(bytes.toString('utf8'));
+    const next = manifest?.next;
     if (!next) throw new ProbeError('Playlist HLS tidak memiliki varian atau segmen media.', { httpStatus: response.status });
 
     let childUrl;
@@ -466,16 +540,49 @@ async function inspectUrl(rawUrl, headers, context, { depth = 0, expectedSegment
     if (new URL(finalUrl).origin !== new URL(childUrl).origin) {
       for (const header of SENSITIVE_REDIRECT_HEADERS) childHeaders.delete(header);
     }
+    if (next.kind === 'playlist') {
+      return inspectUrl(childUrl, childHeaders, context, {
+        depth: depth + 1,
+        seen: nextSeen,
+        manifestOnly,
+      });
+    }
+
+    let latestSegmentUrl = childUrl;
+    const segments = [];
+    try {
+      if (manifest.latestUri) latestSegmentUrl = new URL(manifest.latestUri, finalUrl).href;
+      for (const segment of manifest.segments) {
+        segments.push({
+          url: new URL(segment.uri, finalUrl).href,
+          duration: segment.duration,
+          startSeconds: segment.startSeconds,
+        });
+      }
+    } catch {
+      throw new ProbeError('URI media di dalam playlist HLS tidak valid.', { httpStatus: response.status });
+    }
+
+    const hls = {
+      playlistUrl: finalUrl,
+      firstSegmentUrl: childUrl,
+      isLive: manifest.isLive,
+      mediaSequence: manifest.mediaSequence,
+      targetDuration: manifest.targetDuration,
+      latestSegmentUrl,
+      segments,
+      playlistHeaders: new Headers(requestHeaders),
+    };
+    if (manifestOnly) {
+      return { method: 'hls-manifest', httpStatus: response.status, finalUrl, hls };
+    }
+
     const childResult = await inspectUrl(childUrl, childHeaders, context, {
       depth: depth + 1,
-      expectedSegment: next.kind === 'segment',
+      expectedSegment: true,
       seen: nextSeen,
     });
-    return {
-      method: 'hls-first-segment',
-      httpStatus: childResult.httpStatus,
-      finalUrl: childResult.finalUrl,
-    };
+    return { ...childResult, method: 'hls-first-segment', hls };
   }
 
   if (!isLikelyMedia(contentType, bytes)) {
@@ -488,6 +595,268 @@ async function inspectUrl(rawUrl, headers, context, { depth = 0, expectedSegment
     httpStatus: response.status,
     finalUrl,
   };
+}
+
+async function waitForStabilityWindow(durationMs, context) {
+  if (durationMs <= 0) return;
+  const remainingMs = Math.ceil(context.deadline - Date.now());
+  if (remainingMs < durationMs || context.signal.aborted) {
+    throw new ProbeError(`Waktu tunggu ${context.timeoutMs} ms habis.`, { code: 'TIMEOUT' });
+  }
+
+  await new Promise((resolve, reject) => {
+    let timer;
+    const cleanup = () => {
+      clearTimeout(timer);
+      context.signal.removeEventListener('abort', onAbort);
+    };
+    const onAbort = () => {
+      cleanup();
+      reject(new ProbeError(`Waktu tunggu ${context.timeoutMs} ms habis.`, { code: 'TIMEOUT' }));
+    };
+    timer = setTimeout(() => {
+      cleanup();
+      resolve();
+    }, durationMs);
+    context.signal.addEventListener('abort', onAbort, { once: true });
+  });
+}
+
+function safeMediaHeaders(playlistInfo, mediaUrl) {
+  const headers = new Headers(playlistInfo.playlistHeaders);
+  if (new URL(playlistInfo.playlistUrl).origin !== new URL(mediaUrl).origin) {
+    for (const header of SENSITIVE_REDIRECT_HEADERS) headers.delete(header);
+  }
+  return headers;
+}
+
+function safeHlsPollInterval(value) {
+  if (value === undefined || value === null) return null;
+  const number = Number(value);
+  if (!Number.isFinite(number)) return null;
+  return Math.max(1, Math.min(Math.floor(number), 10_000));
+}
+
+function hlsPollInterval(targetDurationSeconds, configuredIntervalMs) {
+  if (configuredIntervalMs !== null) return configuredIntervalMs;
+  if (!Number.isFinite(targetDurationSeconds) || targetDurationSeconds <= 0) return 5_000;
+  return Math.max(1_000, Math.min(Math.round(targetDurationSeconds * 500), 5_000));
+}
+
+function didHlsAdvance(previous, current) {
+  if (previous.mediaSequence !== null && current.mediaSequence !== null
+    && current.mediaSequence > previous.mediaSequence) return true;
+  return current.latestSegmentUrl !== previous.latestSegmentUrl;
+}
+
+async function verifyHlsStability(rawUrl, headers, initialResult, context, stabilityWindowMs) {
+  const initial = initialResult.hls;
+  if (stabilityWindowMs <= 0 || !initial) return initialResult;
+
+  if (!initial.isLive) {
+    const targetSeconds = stabilityWindowMs / 1_000;
+    const laterSegment = initial.segments.find((segment) => segment.startSeconds + segment.duration >= targetSeconds)
+      || initial.segments.at(-1);
+    if (!laterSegment) {
+      throw new ProbeError(`Playlist HLS VOD tidak memuat segmen sampai sekitar ${Math.ceil(targetSeconds)} detik.`);
+    }
+    const laterResult = laterSegment.url === initial.firstSegmentUrl
+      ? initialResult
+      : await inspectUrl(
+        laterSegment.url,
+        safeMediaHeaders(initial, laterSegment.url),
+        context,
+        { expectedSegment: true },
+      );
+    const reachesWindow = laterSegment.startSeconds + laterSegment.duration >= targetSeconds;
+    return {
+      ...laterResult,
+      method: reachesWindow ? 'hls-later-segment' : 'hls-short-vod',
+      hls: initial,
+    };
+  }
+
+  const startedAt = Date.now();
+  const pollIntervalMs = hlsPollInterval(initial.targetDuration, context.hlsPollIntervalMs);
+  let latest = initialResult;
+  let lastProgressAt = startedAt;
+  let sawProgress = false;
+  const targetDurationMs = Number.isFinite(initial.targetDuration)
+    ? Math.ceil(initial.targetDuration * 1_000)
+    : 10_000;
+  const stagnantLimitMs = Math.max(targetDurationMs, pollIntervalMs * 2);
+
+  while (Date.now() - startedAt < stabilityWindowMs) {
+    const remainingMs = stabilityWindowMs - (Date.now() - startedAt);
+    await waitForStabilityWindow(Math.min(pollIntervalMs, remainingMs), context);
+    const sample = await inspectUrl(rawUrl, new Headers(headers), context, { manifestOnly: true });
+    if (!sample.hls?.isLive) {
+      throw new ProbeError(`Playlist HLS live tidak dapat diperiksa ulang setelah ${stabilityWindowMs} ms.`);
+    }
+
+    const progressed = didHlsAdvance(latest.hls, sample.hls);
+    latest = sample;
+    if (progressed) {
+      sawProgress = true;
+      lastProgressAt = Date.now();
+    } else if (Date.now() - lastProgressAt >= stagnantLimitMs) {
+      throw new ProbeError(`Playlist HLS tidak lagi maju selama sekitar ${stagnantLimitMs} ms.`);
+    }
+  }
+
+  if (!sawProgress) {
+    throw new ProbeError(`Playlist HLS tidak maju selama probe ${stabilityWindowMs} ms.`);
+  }
+  if (Date.now() - lastProgressAt >= stagnantLimitMs) {
+    throw new ProbeError(`Playlist HLS tidak lagi maju selama sekitar ${stagnantLimitMs} ms.`);
+  }
+
+  const latestInfo = latest.hls;
+  const latestResult = await inspectUrl(
+    latestInfo.latestSegmentUrl,
+    safeMediaHeaders(latestInfo, latestInfo.latestSegmentUrl),
+    context,
+    { expectedSegment: true },
+  );
+  return { ...latestResult, method: 'hls-stability-window', hls: latestInfo };
+}
+
+function readWithIdleTimeout(reader, idleTimeoutMs, context) {
+  const remainingMs = Math.ceil(context.deadline - Date.now());
+  if (remainingMs <= 0 || context.signal.aborted) {
+    return Promise.reject(new ProbeError(`Waktu tunggu ${context.timeoutMs} ms habis.`, { code: 'TIMEOUT' }));
+  }
+
+  const reachesDeadline = remainingMs <= idleTimeoutMs;
+  const timeoutMs = Math.min(idleTimeoutMs, remainingMs);
+  return new Promise((resolve, reject) => {
+    let timer;
+    const cleanup = () => clearTimeout(timer);
+    timer = setTimeout(() => {
+      cleanup();
+      if (reachesDeadline || context.signal.aborted || Date.now() >= context.deadline) {
+        reject(new ProbeError(`Waktu tunggu ${context.timeoutMs} ms habis.`, { code: 'TIMEOUT' }));
+      } else {
+        reject(new ProbeError(`Tidak ada data baru selama ${timeoutMs} ms.`));
+      }
+    }, timeoutMs);
+    reader.read().then(
+      (result) => {
+        cleanup();
+        resolve(result);
+      },
+      (error) => {
+        cleanup();
+        reject(error);
+      },
+    );
+  });
+}
+
+function safeDirectIdleTimeout(value) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return MAX_DIRECT_IDLE_MS;
+  return Math.max(100, Math.min(Math.floor(number), 15_000));
+}
+
+async function readContinuousMedia(response, contentType, context, durationMs) {
+  if (!response.body) throw new ProbeError('Respons stream tidak memiliki body media.', { httpStatus: response.status });
+  const reader = response.body.getReader();
+  const sample = [];
+  let sampleBytes = 0;
+  let totalBytes = 0;
+  let complete = false;
+  const startedAt = Date.now();
+  let lastProgressAt = startedAt;
+
+  try {
+    while (true) {
+      const now = Date.now();
+      const elapsedMs = now - startedAt;
+      const remainingWindowMs = durationMs - elapsedMs;
+      const idleMs = now - lastProgressAt;
+      if (remainingWindowMs <= 0 && idleMs >= context.directIdleTimeoutMs) {
+        throw new ProbeError(`Stream langsung macet: tidak ada byte baru selama ${context.directIdleTimeoutMs} ms.`, {
+          httpStatus: response.status,
+        });
+      }
+
+      const idleRemainingMs = context.directIdleTimeoutMs - idleMs;
+      const waitMs = Math.max(1, Math.min(idleRemainingMs, remainingWindowMs > 0 ? remainingWindowMs : idleRemainingMs));
+      let result;
+      try {
+        result = await readWithIdleTimeout(reader, waitMs, context);
+      } catch (error) {
+        const afterReadElapsed = Date.now() - startedAt;
+        const afterReadIdle = Date.now() - lastProgressAt;
+        if (context.signal.aborted || Date.now() >= context.deadline) throw error;
+        if (afterReadElapsed >= durationMs && afterReadIdle < context.directIdleTimeoutMs) continue;
+        if (afterReadIdle >= context.directIdleTimeoutMs) {
+          throw new ProbeError(`Stream langsung macet: tidak ada byte baru selama ${context.directIdleTimeoutMs} ms.`, {
+            httpStatus: response.status,
+          });
+        }
+        throw error;
+      }
+
+      if (result.done) {
+        complete = true;
+        if (Date.now() - startedAt < durationMs) {
+          throw new ProbeError(`Stream langsung selesai sebelum probe ${durationMs} ms.`, { httpStatus: response.status });
+        }
+        break;
+      }
+
+      const chunk = Buffer.from(result.value);
+      if (!chunk.length) continue;
+      lastProgressAt = Date.now();
+      totalBytes += chunk.length;
+      if (sampleBytes < MAX_DIRECT_BYTES) {
+        const accepted = chunk.subarray(0, MAX_DIRECT_BYTES - sampleBytes);
+        sample.push(accepted);
+        sampleBytes += accepted.length;
+      }
+      if (Date.now() - startedAt >= durationMs) break;
+    }
+  } finally {
+    if (!complete) {
+      try {
+        await reader.cancel();
+      } catch {
+        // Closing a long-running response is best effort after the stability window.
+      }
+    }
+    reader.releaseLock();
+  }
+
+  const sampleBytesBuffer = Buffer.concat(sample, sampleBytes);
+  if (!totalBytes || !isLikelyMedia(contentType, sampleBytesBuffer)) {
+    const detail = contentType ? ` (${contentType.split(';')[0]})` : '';
+    throw new ProbeError(`Respons bukan data media${detail}.`, { httpStatus: response.status });
+  }
+  return totalBytes;
+}
+
+async function verifyDirectStability(rawUrl, headers, context, stabilityWindowMs) {
+  const { response, finalUrl } = await fetchWithRedirects(rawUrl, headers, context);
+  if (!response.ok) {
+    await cancelBody(response);
+    throw new ProbeError(statusReason(response), { httpStatus: response.status });
+  }
+  const contentType = response.headers.get('content-type') || '';
+  const receivedBytes = await readContinuousMedia(response, contentType, context, stabilityWindowMs);
+  return {
+    method: 'direct-stream-stability',
+    httpStatus: response.status,
+    finalUrl,
+    receivedBytes,
+  };
+}
+
+function safeStabilityWindow(value) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return DEFAULT_HEALTH_CHECK_STABILITY_WINDOW_MS;
+  return Math.max(0, Math.min(Math.floor(number), 50_000));
 }
 
 function failureReason(error) {
@@ -512,6 +881,10 @@ function safeConcurrency(value) {
 export async function checkStream(channel, options = {}) {
   const checkedAt = options.checkedAt || new Date().toISOString();
   const timeoutMs = safeTimeout(options.timeoutMs ?? DEFAULT_HEALTH_CHECK_TIMEOUT_MS);
+  const stabilityWindowMs = safeStabilityWindow(
+    options.stabilityWindowMs ?? DEFAULT_HEALTH_CHECK_STABILITY_WINDOW_MS,
+  );
+  const directIdleTimeoutMs = safeDirectIdleTimeout(options.directIdleTimeoutMs);
   const fetchImpl = options.fetchImpl || globalThis.fetch;
   const lookupFn = options.lookupFn || dnsLookup;
   const url = typeof channel?.url === 'string' ? channel.url : '';
@@ -533,19 +906,44 @@ export async function checkStream(channel, options = {}) {
     fetchImpl,
     lookupFn,
     timeoutMs,
+    stabilityWindowMs,
+    directIdleTimeoutMs,
+    hlsPollIntervalMs: safeHlsPollInterval(options.hlsPollIntervalMs),
     deadline: Date.now() + timeoutMs,
     signal: AbortSignal.timeout(timeoutMs),
     httpStatuses: [],
   };
 
   try {
-    const result = await inspectUrl(url, headersForChannel(channel?.options), context);
+    const requestHeaders = headersForChannel(channel?.options);
+    const initialResult = await inspectUrl(url, requestHeaders, context);
+    let result = initialResult;
+    if (stabilityWindowMs > 0) {
+      if (initialResult.hls) {
+        result = await verifyHlsStability(url, requestHeaders, initialResult, context, stabilityWindowMs);
+      } else if (initialResult.method === 'direct-stream-bytes') {
+        result = await verifyDirectStability(url, requestHeaders, context, stabilityWindowMs);
+      }
+    }
+
+    let reason;
+    if (result.method === 'hls-stability-window') {
+      reason = `Playlist HLS maju dan segmen terbaru terjangkau setelah ${stabilityWindowMs} ms.`;
+    } else if (result.method === 'hls-later-segment') {
+      reason = `Segmen HLS pada sekitar ${stabilityWindowMs} ms playback terjangkau.`;
+    } else if (result.method === 'hls-short-vod') {
+      reason = 'Segmen terakhir HLS VOD yang lebih pendek dari jendela probe terjangkau.';
+    } else if (result.method === 'direct-stream-stability') {
+      reason = `Byte media terus diterima selama ${stabilityWindowMs} ms.`;
+    } else if (result.method === 'hls-first-segment') {
+      reason = 'Playlist HLS dan segmen pertama terjangkau.';
+    } else {
+      reason = 'Byte awal stream langsung terjangkau.';
+    }
     return {
       ...baseResult,
       status: 'available',
-      reason: result.method === 'hls-first-segment'
-        ? 'Playlist HLS dan segmen pertama terjangkau.'
-        : 'Byte awal stream langsung terjangkau.',
+      reason,
       method: result.method,
       httpStatus: result.httpStatus,
       requestCount: context.httpStatuses.length,
