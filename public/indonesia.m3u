@@ -78,9 +78,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="NabawiTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Nabawi TV (720p)
 http://202.150.161.117:8000/play/NabawiTV
 
-#EXTINF:-1 tvg-id="RadarTasikmalayaTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Radar Tasikmalaya TV (720p) [Not 24/7]
-https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
-
 #EXTINF:-1 tvg-id="RCTI.id@HD" group-title="Indonesia" saktv-source="iptv-org",RCTI HD
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-user-agent=android-R+
@@ -111,9 +108,6 @@ https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SultraTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Sultra TV (720p) [Not 24/7]
-http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TransTV.id@HD" group-title="Indonesia" saktv-source="iptv-org",Trans TV HD (720p)
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
@@ -125,10 +119,6 @@ https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVRI.id@Yogyakarta" group-title="Indonesia" saktv-source="iptv-org",TVRI Yogyakarta (720p)
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
-
-#EXTINF:-1 tvg-id="VTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",VTV (720p)
-#EXTVLCOPT:http-referrer=https://youtv.live/
-https://flv.intechmedia.net/live/ch107.m3u8
 
 #EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-logo="https://i.imgur.com/dZdUbYd.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
@@ -150,9 +140,6 @@ https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindones
 #EXTINF:-1 tvg-id="i10004" tvg-name="Ashiil TV" tvg-logo="/logo/i10004.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Ashiil TV
 #EXTVLCOPT:http-referrer=https://ashiil.tv/
 https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BandungTV.id@SD" tvg-logo="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Bandung TV (360p)
-http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 
 #EXTINF:-1 tvg-id="auto.banjar.tv" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Banjar TV
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
@@ -207,24 +194,15 @@ https://cdnjktbpid01.transvision.co.id/riutx01-1e53a0a17dec3e103432eeb8b5cdb31b/
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/h/h244/index.m3u8
 
-#EXTINF:-1 tvg-id="auto.dhoho.tv" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Dhoho TV
-https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
-
 #EXTINF:-1 tvg-id="i10103" tvg-name="DIM TV" tvg-logo="https://pic.dens.tv/tv_183x174/DIM_TV_1.jpg" group-title="Indonesia Channels" saktv-source="DhanyTV",DIM TV
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",DMI TV (576i)
 https://tvstreamcast.com/tawaftv.m3u8
 
-#EXTINF:-1 tvg-id="i10020" tvg-name="Duta TV" tvg-logo="/logo/i10020.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Duta TV
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
-
 #EXTINF:-1 tvg-id="i10021" tvg-name="Efarina TV" tvg-logo="/logo/i10021.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Efarina TV
 #EXTVLCOPT:http-referrer=https://live.efarinatv.net/
 https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
-
-#EXTINF:-1 tvg-id="auto.ficom.channel" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Ficom Channel
-https://v3.siar.us/ficomchannel/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="5482" tvg-name="France 24" tvg-logo="" group-title="Indonesia Channels" saktv-source="DhanyTV",France 24
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
@@ -330,9 +308,6 @@ http://91.235.165.117:8001/play/a01u/index.m3u8
 #EXTINF:-1 tvg-id="5486" tvg-name="NET TV" tvg-logo="" group-title="Indonesia Channels" saktv-source="DhanyTV",NET TV
 http://45.226.205.96:48000/play/a09p/index.m3u8
 
-#EXTINF:-1 tvg-id="NusantaraTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/npPL9VlWMJ5owmeupR7ucPjdGl4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7432/bfecbc.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Nusantara TV (ChannelFeed)
-https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
-
 #EXTINF:-1 tvg-id="auto.nusantara.tv" tvg-logo="https://thumbor.prod.vidiocdn.com/npPL9VlWMJ5owmeupR7ucPjdGl4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7432/bfecbc.png" group-title="Indonesia Channels" saktv-source="DhanyTV + Dens.TV + komunitas",Nusantara TV (DensTV)
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
@@ -389,9 +364,6 @@ https://sy.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="i10051" tvg-name="Surau TV" tvg-logo="/logo/i10051.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Surau TV
 #EXTVLCOPT:http-referrer=https://surau.tv/
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
-
-#EXTINF:-1 tvg-id="i10052" tvg-name="TATV" tvg-logo="/logo/i10052.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",TATV
-https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-logo="https://i.imgur.com/jAAPgpV.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",The Indonesia Channel (1080p)
 https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
