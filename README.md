@@ -28,19 +28,19 @@ Tool `scripts/capture-dens-urls.js` mengekstrak hanya permintaan GET HTTPS ke ma
 
 HAR dapat memuat cookie/token sesi meskipun tool tidak menyalinnya: simpan file HAR hanya secara lokal, jangan unggah atau commit, dan hapus setelah digunakan. Periksa URL/query hasil gabungan sebelum commit karena parameter tertentu bisa bersifat sementara. Tangkapan browser maupun URL dari playlist komunitas tetap hanya kandidat; jalankan `npm run update` agar semuanya melewati pemeriksaan availability sebelum masuk katalog/M3U. Pemeriksaan yang gagal/timeout hanya menyatakan akses gagal pada saat tes, bukan bukti bahwa stream pasti mati.
 
-Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Sebelum katalog dan M3U dibuat, pemeriksa mengirim permintaan HTTP GET ke setiap kandidat: untuk HLS, ia memeriksa playlist dan mengambil byte awal segmen pertama; untuk stream langsung, ia memeriksa byte awal respons. Header user-agent/referer dari opsi sumber ikut dipakai. Hanya hasil berstatus `available` masuk ke `channels.json` dan `indonesia.m3u`; kegagalan, timeout, serta kandidat tanpa hasil dipisahkan di `health-report.json` dengan alasan pemeriksaan. Laporan ini adalah pemeriksaan akses sesaat, bukan jaminan pemutaran penuh, kualitas siaran, izin redistribusi, atau ketersediaan di semua wilayah.
+Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Pemeriksa memulai dengan playlist HLS dan segmen awal; untuk HLS live, ia memeriksa playlist berulang selama jendela stabilitas 25 detik secara default (interval 1–5 detik menurut target duration), mensyaratkan media sequence/segmen terbaru maju selama jendela itu, dan mengakses segmen terbaru. Untuk HLS VOD, ia memeriksa segmen pada posisi playback sekitar 25 detik bila tersedia. Untuk stream langsung, byte media harus terus diterima selama jendela itu tanpa jeda lebih dari 5 detik. Header user-agent/referer dari opsi sumber ikut dipakai. Hanya hasil berstatus `available` masuk ke `channels.json` dan `indonesia.m3u`; kegagalan, timeout, serta kandidat tanpa hasil dipisahkan di `health-report.json` dengan alasan. Probe ini lebih kuat daripada tes segmen pertama, tetapi tetap bukan playback lewat decoder/player dan tidak menjamin kualitas siaran, izin redistribusi, atau akses di semua wilayah.
 
 ## Mulai lokal
 
 Persyaratan: Node.js 20 atau lebih baru. Tidak ada dependency npm eksternal.
 
 ```bash
-npm test       # tes parser, capture HAR, filter, pemeriksa HTTP/HLS (respons simulasi), dan M3U
+npm test       # tes parser, capture HAR, filter, probe HLS berkelanjutan (respons simulasi), dan M3U
 npm run update # ambil sumber, tes stream, lalu buat katalog/M3U/laporan di public/
 npm start      # jalankan dashboard di http://localhost:4173
 ```
 
-Pemeriksaan berjalan paralel dengan batas (default: 8 koneksi total, maksimal 2 per host, timeout 8 detik per stream). Atur `SAKTV_HEALTH_CHECK_CONCURRENCY` (1–32) atau `SAKTV_HEALTH_CHECK_TIMEOUT_MS` (500–60000) bila perlu. Stream hanya disebut `available` jika respons media awal atau playlist HLS beserta segmen pertamanya berhasil diakses saat tes.
+Pemeriksaan berjalan paralel dengan batas (default: 8 koneksi total dan maksimal 2 per host). Jendela stabilitas default 25 detik; timeout total per stream default 40 detik. Workflow refresh diberi batas 45 menit untuk mengakomodasi probe semua kandidat. Atur `SAKTV_HEALTH_CHECK_CONCURRENCY` (1–32), `SAKTV_HEALTH_CHECK_STABILITY_MS` (0–50000; nilai 0 menonaktifkan probe lanjutan), atau `SAKTV_HEALTH_CHECK_TIMEOUT_MS` (500–60000; setidaknya sebesar jendela stabilitas ditambah waktu jaringan). Status `available` berarti segmen HLS maju/segmen lanjutan bisa diakses atau byte stream langsung terus masuk saat probe—bukan verifikasi decoder/player.
 
 Dashboard menyediakan pencarian, filter kategori/sumber, salin URL per channel, unduh playlist, serta tombol sinkronisasi manual. Tombol sinkronisasi memanggil GitHub API dari server Node; **jangan mengekspos endpoint sinkronisasi ke internet tanpa proteksi**. Jika menjalankan server secara publik, atur token rahasia dan isi token saat diminta UI:
 
