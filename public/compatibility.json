@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-24T11:31:58.831Z",
+  "summary": {
+    "channels": 159,
+    "validLinks": 159,
+    "invalidLinks": 0,
+    "httpLinks": 19,
+    "duplicateLinks": 0,
+    "linksWithVlcOptions": 77,
+    "linksWithKodiOptions": 16,
+    "linksWithExtHttp": 13,
+    "linksWithDrmOrDashMarkers": 0,
+    "linksWithCredentialLikeQuery": 1
+  },
+  "warnings": [
+    {
+      "code": "unencrypted-http",
+      "severity": "warning",
+      "count": 19,
+      "message": "Sebagian link memakai HTTP tanpa enkripsi; player atau jaringan dapat menolaknya."
+    },
+    {
+      "code": "player-specific-options",
+      "severity": "info",
+      "count": 77,
+      "message": "Sebagian opsi playlist bergantung pada dukungan player dan versi aplikasi."
+    },
+    {
+      "code": "credential-like-query",
+      "severity": "warning",
+      "count": 1,
+      "message": "Ada URL dengan parameter mirip kredensial; audit tidak menyimpan atau menampilkan nilainya."
+    }
+  ],
+  "playerNotes": [
+    {
+      "player": "VLC",
+      "note": "Opsi #EXTVLCOPT dapat berlaku di VLC; aplikasi lain mungkin mengabaikannya."
+    },
+    {
+      "player": "Kodi",
+      "note": "#KODIPROP bergantung pada Kodi dan add-on InputStream yang sesuai."
+    },
+    {
+      "player": "Player IPTV lain",
+      "note": "Dukungan #EXTHTTP, header, dan opsi M3U berbeda menurut aplikasi dan versi."
+    }
+  ],
+  "limitation": "Audit ini memeriksa struktur dan marker playlist, bukan menjalankan decoder atau menguji pemutaran pada player tertentu."
+}

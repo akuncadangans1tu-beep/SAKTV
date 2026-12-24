@@ -202,6 +202,8 @@ test('katalog memakai TVRI resmi, menekan URL lama, dan menambahkan Angel TV', (
   assert.equal(catalog.channels.some((channel) => channel.url === SUPERSEDED_TVRI_URL), false);
   assert.equal(tvriSport.name, 'TVRI Sport HD');
   assert.equal(tvriSport.sources.includes('tvri-official'), true);
+  assert.equal(tvriSport.sourceProvenance[0].type, 'official');
+  assert.equal(tvriSport.sourceProvenance[0].rightsStatus, 'unverified');
   assert.equal(tvriSport.identity, 'id:tvrisport');
   assert.equal(angelTv.name, 'Angel TV Indonesia (720p)');
   assert.deepEqual(angelTv.sources, ['angel-tv']);
@@ -309,7 +311,7 @@ test('hasil tes yang hilang diperlakukan sebagai tidak lolos, bukan dianggap ter
 test('refreshPlaylist menulis M3U dan katalog tersaring bersama laporan health terpisah', async () => {
   const outputDir = await mkdtemp(path.join(os.tmpdir(), 'saktv-health-test-'));
   try {
-    const { catalog, report, playlist } = await refreshPlaylist({
+    const { catalog, report, playlist, history, compatibility } = await refreshPlaylist({
       outputDir,
       environment: {},
       sourceTexts: TEST_SOURCE_TEXTS,
@@ -326,6 +328,8 @@ test('refreshPlaylist menulis M3U dan katalog tersaring bersama laporan health t
     const savedCatalog = JSON.parse(await readFile(path.join(outputDir, 'channels.json'), 'utf8'));
     const savedReport = JSON.parse(await readFile(path.join(outputDir, 'health-report.json'), 'utf8'));
     const savedPlaylist = await readFile(path.join(outputDir, 'indonesia.m3u'), 'utf8');
+    const savedHistory = JSON.parse(await readFile(path.join(outputDir, 'health-history.json'), 'utf8'));
+    const savedCompatibility = JSON.parse(await readFile(path.join(outputDir, 'compatibility.json'), 'utf8'));
 
     assert.equal(catalog.stats.streams, 1);
     assert.equal(savedCatalog.channels.length, 1);
@@ -333,6 +337,11 @@ test('refreshPlaylist menulis M3U dan katalog tersaring bersama laporan health t
     assert.equal(savedPlaylist, playlist);
     assert.equal(parseM3U(savedPlaylist).length, 1);
     assert.ok(savedReport.unavailable.length > 0);
+    assert.equal(savedHistory.snapshots.length, 1);
+    assert.equal(savedHistory.snapshots[0].checkedAt, report.checkedAt);
+    assert.equal(savedHistory.snapshots[0].available, report.summary.available);
+    assert.equal(savedCompatibility.summary.channels, compatibility.summary.channels);
+    assert.equal(savedCompatibility.summary.channels, catalog.channels.length);
   } finally {
     await rm(outputDir, { recursive: true, force: true });
   }

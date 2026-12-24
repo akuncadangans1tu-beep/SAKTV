@@ -2,6 +2,8 @@ import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { aiCapabilities, summarizeDiagnosis, suggestChannelMetadata } from './ai-assistant.js';
+import { buildSupportReport, diagnoseChannel, sanitizeSupportInput } from '../public/diagnostics.js';
 import { PUBLIC_DIR, refreshPlaylist } from './playlist.js';
 
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -9,6 +11,9 @@ const PORT = Number.parseInt(process.env.PORT || '4173', 10);
 const HOST = process.env.HOST || '0.0.0.0';
 const REFRESH_COOLDOWN_MS = Number.parseInt(process.env.REFRESH_COOLDOWN_MS || '120000', 10);
 const REFRESH_TOKEN = process.env.REFRESH_TOKEN || '';
+const AI_RATE_LIMIT_WINDOW_MS = 60_000;
+const AI_RATE_LIMIT_MAX = 5;
+const aiRequestsByAddress = new Map();
 const MIME_TYPES = {
   '.css': 'text/css; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
@@ -47,7 +52,7 @@ async function sendFile(response, filePath, requestMethod = 'GET') {
   }
 
   const extension = path.extname(filePath).toLowerCase();
-  const isGeneratedData = ['channels.json', 'health-report.json', 'indonesia.m3u'].includes(path.basename(filePath));
+  const isGeneratedData = ['channels.json', 'health-report.json', 'health-history.json', 'compatibility.json', 'indonesia.m3u'].includes(path.basename(filePath));
   response.writeHead(200, {
     'Content-Type': MIME_TYPES[extension] || 'application/octet-stream',
     'Content-Length': fileStats.size,
@@ -69,10 +74,129 @@ async function readRequestBody(request, maxBytes = 4096) {
   const chunks = [];
   for await (const chunk of request) {
     size += chunk.length;
-    if (size > maxBytes) throw new Error('Request terlalu besar.');
+    if (size > maxBytes) {
+      const error = new Error('Request terlalu besar.');
+      error.statusCode = 413;
+      throw error;
+    }
     chunks.push(chunk);
   }
   return Buffer.concat(chunks).toString('utf8');
+}
+
+async function readJsonBody(request, maxBytes = 8192) {
+  const contentType = String(request.headers['content-type'] || '');
+  if (!/^application\/json(?:\s*;|$)/i.test(contentType)) {
+    const error = new Error('Content-Type application/json diperlukan.');
+    error.statusCode = 415;
+    throw error;
+  }
+  const text = await readRequestBody(request, maxBytes);
+  let body;
+  try {
+    body = JSON.parse(text || '{}');
+  } catch {
+    const error = new Error('Body harus berupa JSON yang valid.');
+    error.statusCode = 400;
+    throw error;
+  }
+  if (!body || typeof body !== 'object' || Array.isArray(body)) {
+    const error = new Error('Body JSON harus berupa object.');
+    error.statusCode = 400;
+    throw error;
+  }
+  return body;
+}
+
+function aiRateLimit(request) {
+  const address = request.socket?.remoteAddress || 'local';
+  const now = Date.now();
+  const recent = (aiRequestsByAddress.get(address) || []).filter((timestamp) => now - timestamp < AI_RATE_LIMIT_WINDOW_MS);
+  if (recent.length >= AI_RATE_LIMIT_MAX) {
+    return Math.max(1, Math.ceil((AI_RATE_LIMIT_WINDOW_MS - (now - recent[0])) / 1_000));
+  }
+  recent.push(now);
+  aiRequestsByAddress.set(address, recent);
+  if (aiRequestsByAddress.size > 1_000) {
+    for (const [key, timestamps] of aiRequestsByAddress) {
+      if (!timestamps.some((timestamp) => now - timestamp < AI_RATE_LIMIT_WINDOW_MS)) aiRequestsByAddress.delete(key);
+    }
+  }
+  return 0;
+}
+
+async function readHealthReport() {
+  try {
+    return JSON.parse(await readFile(path.join(PUBLIC_DIR, 'health-report.json'), 'utf8'));
+  } catch (error) {
+    if (error.code === 'ENOENT') return {};
+    throw new Error('Health report tidak dapat dibaca.');
+  }
+}
+
+async function handleDiagnosis(request, response) {
+  const body = await readJsonBody(request, 8 * 1024);
+  const input = sanitizeSupportInput(body);
+  if (!input.channel && !input.tvgId) {
+    sendJson(response, 400, { error: 'Isi nama kanal atau tvg-id terlebih dahulu.' });
+    return;
+  }
+
+  const healthReport = await readHealthReport();
+  const diagnosis = diagnoseChannel(input, healthReport);
+  let aiSummary = '';
+  let aiStatus = input.consentToAI ? 'not-configured' : 'not-requested';
+  if (input.consentToAI && aiCapabilities().enabled) {
+    if (!diagnosis.aiEligible) {
+      aiStatus = 'insufficient-data';
+    } else {
+      const retryAfterSeconds = aiRateLimit(request);
+      if (retryAfterSeconds) {
+        sendJson(response, 429, { error: 'Batas permintaan AI tercapai.', retryAfterSeconds, diagnosis });
+        return;
+      }
+      try {
+        aiSummary = await summarizeDiagnosis({
+          profile: input,
+          diagnosis,
+          consentToAI: true,
+        });
+        aiStatus = 'generated';
+      } catch {
+        aiStatus = 'failed';
+      }
+    }
+  }
+
+  sendJson(response, 200, {
+    diagnosis,
+    supportReport: buildSupportReport(input, diagnosis),
+    aiSummary,
+    aiStatus,
+  });
+}
+
+async function handleMetadataSuggestion(request, response) {
+  const body = await readJsonBody(request, 4 * 1024);
+  if (body.consentToAI !== true) {
+    sendJson(response, 400, { error: 'Persetujuan pengiriman metadata ke AI diperlukan.' });
+    return;
+  }
+  if (!aiCapabilities().enabled) {
+    sendJson(response, 503, { error: 'Asisten AI belum dikonfigurasi pada server.' });
+    return;
+  }
+  const retryAfterSeconds = aiRateLimit(request);
+  if (retryAfterSeconds) {
+    sendJson(response, 429, { error: 'Batas permintaan AI tercapai.', retryAfterSeconds });
+    return;
+  }
+  try {
+    const suggestion = await suggestChannelMetadata({ metadata: body.metadata, consentToAI: true });
+    sendJson(response, 200, { suggestion, requiresHumanReview: true });
+  } catch (error) {
+    sendJson(response, 502, { error: error.message || 'Saran metadata gagal dibuat.' });
+  }
 }
 
 async function handleRefresh(request, response) {
@@ -140,6 +264,31 @@ async function handleRequest(request, response) {
     return;
   }
 
+  if (pathname === '/api/capabilities') {
+    if (method !== 'GET') {
+      response.writeHead(405, { Allow: 'GET' });
+      response.end('Method Not Allowed');
+      return;
+    }
+    sendJson(response, 200, { ai: aiCapabilities(), diagnosis: true, metadataSuggestions: aiCapabilities().enabled });
+    return;
+  }
+
+  if (pathname === '/api/diagnose' || pathname === '/api/metadata-suggestions') {
+    if (method !== 'POST') {
+      response.writeHead(405, { Allow: 'POST' });
+      response.end('Method Not Allowed');
+      return;
+    }
+    try {
+      if (pathname === '/api/diagnose') await handleDiagnosis(request, response);
+      else await handleMetadataSuggestion(request, response);
+    } catch (error) {
+      sendJson(response, error.statusCode || 500, { error: error.statusCode ? error.message : 'Permintaan diagnosis gagal.' });
+    }
+    return;
+  }
+
   if (method !== 'GET' && method !== 'HEAD') {
     response.writeHead(405, { Allow: 'GET, HEAD, POST' });
     response.end('Method Not Allowed');
@@ -148,6 +297,16 @@ async function handleRequest(request, response) {
 
   if (pathname === '/api/data' || pathname === '/channels.json') {
     await sendFile(response, path.join(PUBLIC_DIR, 'channels.json'), method);
+    return;
+  }
+
+  if (pathname === '/api/health-history') {
+    await sendFile(response, path.join(PUBLIC_DIR, 'health-history.json'), method);
+    return;
+  }
+
+  if (pathname === '/api/compatibility') {
+    await sendFile(response, path.join(PUBLIC_DIR, 'compatibility.json'), method);
     return;
   }
 
@@ -172,15 +331,20 @@ async function handleRequest(request, response) {
   sendJson(response, 404, { error: 'Halaman tidak ditemukan.' });
 }
 
-const server = createServer((request, response) => {
-  handleRequest(request, response).catch((error) => {
-    console.error(error);
-    if (!response.headersSent) sendJson(response, 500, { error: 'Terjadi kesalahan pada server.' });
-    else response.destroy(error);
+export function createSaktvServer() {
+  return createServer((request, response) => {
+    handleRequest(request, response).catch((error) => {
+      console.error(error);
+      if (!response.headersSent) sendJson(response, 500, { error: 'Terjadi kesalahan pada server.' });
+      else response.destroy(error);
+    });
   });
-});
+}
 
-server.listen(PORT, HOST, () => {
-  console.log(`SAKTV aktif di http://${HOST}:${PORT}`);
-  if (REFRESH_TOKEN) console.log('Endpoint sinkronisasi dilindungi token.');
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const server = createSaktvServer();
+  server.listen(PORT, HOST, () => {
+    console.log(`SAKTV aktif di http://${HOST}:${PORT}`);
+    if (REFRESH_TOKEN) console.log('Endpoint sinkronisasi dilindungi token.');
+  });
+}
