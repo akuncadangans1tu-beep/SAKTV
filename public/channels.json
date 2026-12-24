@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:29:53.843Z",
+  "generatedAt": "2026-12-24T15:04:26.011Z",
   "playlistUrl": "https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u",
   "sources": [
     {
@@ -9,11 +9,14 @@
       "playlist": "https://github.com/dhasap/dhanytv/blob/main/dhanytv-ott.m3u",
       "description": "Playlist OTT-friendly · channel Indonesia",
       "logoUrl": "",
+      "provenanceType": "community",
+      "rightsStatus": "unverified",
+      "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV.",
       "parsed": 2467,
       "matched": 194,
       "added": 193,
-      "available": 128,
-      "unavailable": 65
+      "available": 121,
+      "unavailable": 72
     },
     {
       "id": "iptv-org",
@@ -22,11 +25,14 @@
       "playlist": "https://github.com/iptv-org/iptv/blob/master/streams/id.m3u",
       "description": "Playlist negara Indonesia · streams/id.m3u",
       "logoUrl": "",
+      "provenanceType": "community",
+      "rightsStatus": "unverified",
+      "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya.",
       "parsed": 181,
       "matched": 179,
       "added": 96,
-      "available": 104,
-      "unavailable": 75
+      "available": 99,
+      "unavailable": 80
     },
     {
       "id": "dens-tv",
@@ -35,6 +41,9 @@
       "playlist": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
       "description": "Kandidat Local/International komunitas + endpoint alternatif dan tangkapan browser; bukan feed resmi Dens.TV",
       "logoUrl": "",
+      "provenanceType": "community",
+      "rightsStatus": "unverified",
+      "rightsNote": "Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi.",
       "parsed": 42,
       "matched": 42,
       "added": 37,
@@ -48,6 +57,9 @@
       "playlist": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
       "description": "HLS resmi · TVRI Sport HD",
       "logoUrl": "https://tvri.go.id/assets/images/tvrilogo.png",
+      "provenanceType": "official",
+      "rightsStatus": "unverified",
+      "rightsNote": "Endpoint dirujuk dari situs penyiar; tetap ikuti syarat akses dan distribusi TVRI.",
       "parsed": 1,
       "matched": 1,
       "added": 1,
@@ -61,6 +73,9 @@
       "playlist": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
       "description": "Siaran Angel TV Indonesia · 720p",
       "logoUrl": "https://www.angeltv.org/assets/css/img/logo.png",
+      "provenanceType": "official",
+      "rightsStatus": "unverified",
+      "rightsNote": "URL dirujuk dari halaman penyiar; ikuti syarat akses dan distribusi Angel TV.",
       "parsed": 1,
       "matched": 1,
       "added": 0,
@@ -69,16 +84,15 @@
     }
   ],
   "stats": {
-    "streams": 159,
-    "channels": 145,
-    "categories": 13
+    "streams": 149,
+    "channels": 137,
+    "categories": 12
   },
   "categories": [
     "Entertainment",
     "Indonesia",
     "Indonesia Channels",
     "Indonesian Entertainment & Movies",
-    "Kids",
     "Korea",
     "Local Channels",
     "Moslem Channel",
@@ -104,6 +118,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://stream.carubantv.id"
       ],
@@ -111,8 +143,8 @@
       "identity": "id:carubantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:53.901Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:26.071Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -131,6 +163,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://malang.staratv.id/"
       ],
@@ -138,8 +188,8 @@
       "identity": "id:musicinformationchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:53.901Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:26.071Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -158,6 +208,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://stream.staratv.id/"
       ],
@@ -165,35 +233,8 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:53.901Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://bandung.staratv.id/hls/0/stream.m3u8",
-      "name": "Stara TV Bandung (2)",
-      "tvgId": "StaraTV.id@Bandung",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
-      "group": "Entertainment",
-      "url": "https://bandung.staratv.id/hls/0/stream.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=https://bandung.staratv.id/"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"StaraTV.id@Bandung\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png\" group-title=\"Entertainment\",Stara TV Bandung (2)",
-      "identity": "id:staratv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:29:53.901Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:26.071Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -212,6 +253,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://cianjur.staratv.id/"
       ],
@@ -219,8 +278,8 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:53.902Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:26.071Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -237,13 +296,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"AlBahjahTV.id@SD\",Al-Bahjah TV (1080p)",
       "identity": "id:albahjahtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:55.141Z",
-        "method": "direct-stream-bytes",
+        "checkedAt": "2026-12-24T15:04:26.072Z",
+        "method": "direct-stream-stability",
         "httpStatus": 200
       }
     },
@@ -260,13 +329,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"BalikpapanTV.id@SD\",Balikpapan TV (720p)",
       "identity": "id:balikpapantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:55.956Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:26.551Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -283,13 +362,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"BatamTV.id@SD\",Batam TV (480p) [Not 24/7]",
       "identity": "id:batamtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:56.248Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:26.823Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -306,36 +395,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"BRTV.id@SD\",BRTV (720p)",
       "identity": "id:brtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:56.974Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
-      "name": "BTV (1080p)",
-      "tvgId": "BTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"BTV.id@SD\",BTV (1080p)",
-      "identity": "id:btv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:29:57.333Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:28.467Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -352,6 +428,16 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
       ],
@@ -359,8 +445,8 @@
       "identity": "id:cnnindonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:57.715Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:28.822Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -379,13 +465,31 @@
         "iptv-org",
         "Dens.TV + komunitas"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        },
+        {
+          "id": "dens-tv",
+          "name": "Dens.TV + komunitas",
+          "repository": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"DensFoodChannel.id@SD\",Dens Food Channel [Not 24/7]",
       "identity": "id:densfoodchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:57.757Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:29.134Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -402,13 +506,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"dTVi.id@SD\",dTVi",
       "identity": "id:dtvi",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:58.481Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:31.553Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -425,13 +539,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"JambiTV.id@SD\",Jambi TV",
       "identity": "id:jambitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:29:59.975Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:39.869Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -448,6 +572,16 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/"
       ],
@@ -455,8 +589,8 @@
       "identity": "id:jektv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:00.725Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:42.354Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -473,13 +607,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"JogjaTV.id@SD\",Jogja TV (720p) [Not 24/7]",
       "identity": "id:jogjatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:00.995Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:50.222Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -496,13 +640,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"JTV.id@Kediri\",JTV Kediri (1080p) [Not 24/7]",
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:01.902Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:54.839Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -519,13 +673,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"JTV.id@Malang\",JTV Malang (480p)",
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:02.654Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:55.528Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -542,13 +706,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"MagnaChannel.id@SD\",Magna Channel (1080p) [Not 24/7]",
       "identity": "id:magnachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:04.812Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:54.754Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -565,6 +739,16 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=dens.tv/tv-local",
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36"
@@ -573,33 +757,8 @@
       "identity": "id:mdtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:07.070Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://mgstv.siar.us/live/mgstv.m3u8",
-      "name": "MGSTV (360p) [Not 24/7]",
-      "tvgId": "MGSTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://mgstv.siar.us/live/mgstv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=https://mgstv.co.id/live-streaming/"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"MGSTV.id@SD\",MGSTV (360p) [Not 24/7]",
-      "identity": "id:mgstv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:07.883Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:55.081Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -616,13 +775,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"Moji.id@SD\",Moji (480p)",
       "identity": "id:moji",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:08.772Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:04:57.825Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -639,13 +808,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"NabawiTV.id@SD\",Nabawi TV (720p)",
       "identity": "id:nabawitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:09.410Z",
-        "method": "direct-stream-bytes",
+        "checkedAt": "2026-12-24T15:04:57.726Z",
+        "method": "direct-stream-stability",
         "httpStatus": 200
       }
     },
@@ -662,6 +841,16 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.rctiplus.com/",
         "#EXTVLCOPT:http-user-agent=android-R+"
@@ -670,8 +859,8 @@
       "identity": "id:rcti",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:15.294Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:06.393Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -688,6 +877,16 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.radarcirebon.tv/livestreaming/"
       ],
@@ -695,8 +894,8 @@
       "identity": "id:rctv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:15.779Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:06.748Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -713,13 +912,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"RiauTV.id@SD\",Riau TV (1080p) [Not 24/7]",
       "identity": "id:riautv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:16.656Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:23.420Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -736,38 +945,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"SaliraTV.id@SD\",Salira TV (720p)",
       "identity": "id:saliratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:18.297Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-      "name": "Selaparang TV (720p) [Not 24/7]",
-      "tvgId": "SelaparangTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=selaparangtv.net"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"SelaparangTV.id@SD\",Selaparang TV (720p) [Not 24/7]",
-      "identity": "id:selaparangtv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:18.564Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:09.205Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -784,38 +978,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"SMTV.id@SD\",SMTV (720p) [Not 24/7]",
       "identity": "id:smtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:18.953Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
-      "name": "Sriwijaya TV (720p) [Not 24/7]",
-      "tvgId": "SriwijayaTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=sriwijayatv.tv"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"SriwijayaTV.id@SD\",Sriwijaya TV (720p) [Not 24/7]",
-      "identity": "id:sriwijayatv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:19.006Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:23.713Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -832,6 +1011,16 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/"
       ],
@@ -839,8 +1028,8 @@
       "identity": "id:suarasurabayavisualradio",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:19.285Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:10.540Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -857,13 +1046,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TransTV.id@HD\",Trans TV HD (720p)",
       "identity": "id:transtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:19.653Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:11.846Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -880,13 +1079,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"Trans7.id@HD\",Trans7 HD (720p)",
       "identity": "id:trans7",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:19.865Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:15.195Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -903,13 +1112,23 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TVTabalong.id@SD\",TV Tabalong (720p) [Not 24/7]",
       "identity": "id:tvtabalong",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:20.034Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:16.694Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -926,13 +1145,56 @@
       "sourceNames": [
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TVRI.id@Yogyakarta\",TVRI Yogyakarta (720p)",
       "identity": "id:tvri",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:20.690Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:21.496Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+      "name": "UGTV (720p)",
+      "tvgId": "UGTV.id@SD",
+      "logo": "",
+      "group": "Indonesia",
+      "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"UGTV.id@SD\",UGTV (720p)",
+      "identity": "id:ugtv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-24T15:05:23.203Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -951,13 +1213,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"AhsanTV.id@SD\" tvg-logo=\"https://i.imgur.com/dZdUbYd.png\" group-title=\"Indonesia Channels\",Ahsan TV",
       "identity": "id:ahsantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:22.785Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:25.079Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -976,13 +1256,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10003\" tvg-name=\"Al Wafa Tarim\" tvg-logo=\"/logo/i10003.png\" group-title=\"Indonesia Channels\",Al Wafa Tarim",
       "identity": "id:i10003",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:23.112Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:25.817Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -999,37 +1297,24 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"77\" tvg-name=\"ALJAZEERA\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_f954a14df53b9be4e301c1faf1c6d39f3e6a0eb3.png\" group-title=\"Indonesia Channels\",ALJAZEERA",
       "identity": "id:77",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:23.518Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:26.119Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
-      }
-    },
-    {
-      "id": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
-      "name": "Animal Planet",
-      "tvgId": "2667",
-      "logo": "https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_6b17a7b4bf26862d5afcbaccaac7714f18bafc1d.png",
-      "group": "Indonesia Channels",
-      "url": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"2667\" tvg-name=\"Animal Planet\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_6b17a7b4bf26862d5afcbaccaac7714f18bafc1d.png\" group-title=\"Indonesia Channels\",Animal Planet",
-      "identity": "id:2667",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:23.734Z",
-        "method": "hls-first-segment",
-        "httpStatus": 200
       }
     },
     {
@@ -1047,6 +1332,24 @@
         "DhanyTV",
         "Angel TV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "angel-tv",
+          "name": "Angel TV",
+          "repository": "https://www.angeltv.org/livestream/indonesia",
+          "type": "official",
+          "rightsStatus": "unverified",
+          "rightsNote": "URL dirujuk dari halaman penyiar; ikuti syarat akses dan distribusi Angel TV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36",
         "#KODIPROP:inputstream.adaptive.stream_headers=userSessionToken=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjM3Mjc4NTksInR5IjoiVVNFUiIsInBjaSI6IjExOTY0MjEwIiwiaHdJZCI6ImVmYzI3YTA0LTc1NWMtNDAyMi1iZWM3LWQ1MjAwYzcyMDFiYyIsImV4cCI6MTc5Njc0Nzk2MSwicG4iOiJNTkMiLCJjaWQiOjM5MDQ4MzR9.iqifxyWoIBDIfpn--niOZiotBcbP-ic5mxeLYr3yCQw"
@@ -1055,8 +1358,8 @@
       "identity": "id:antv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:23.909Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:33.719Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1075,6 +1378,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://ashiil.tv/"
       ],
@@ -1082,9 +1403,52 @@
       "identity": "id:i10004",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:24.054Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:43.919Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
+      }
+    },
+    {
+      "id": "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8",
+      "name": "Bandung TV (360p)",
+      "tvgId": "BandungTV.id@SD",
+      "logo": "https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png",
+      "group": "Indonesia Channels",
+      "url": "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"BandungTV.id@SD\" tvg-logo=\"https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png\" group-title=\"Indonesia Channels\",Bandung TV (360p)",
+      "identity": "id:bandungtv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-24T15:05:35.176Z",
+        "method": "hls-stability-window",
+        "httpStatus": 200
       }
     },
     {
@@ -1102,13 +1466,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.banjar.tv\" group-title=\"Indonesia Channels\",Banjar TV",
       "identity": "id:auto banjar tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:24.341Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:35.536Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1127,13 +1509,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.banten.tv\" group-title=\"Indonesia Channels\",Banten TV",
       "identity": "id:auto banten tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:24.599Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:51.695Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1152,13 +1552,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10010\" tvg-name=\"BMS TV\" tvg-logo=\"/logo/i10010.png\" group-title=\"Indonesia Channels\",BMS TV",
       "identity": "id:i10010",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:24.669Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:10.388Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1175,13 +1593,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"bn.channel\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Indonesia Channels\",BN Channel (ChannelFeed)",
       "identity": "id:bn channel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:25.219Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:35.978Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1198,6 +1626,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1209,8 +1647,8 @@
       "identity": "id:bnchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:25.323Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:38.039Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1229,13 +1667,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.bungo.tv\" group-title=\"Indonesia Channels\",Bungo TV",
       "identity": "id:auto bungo tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:25.647Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:19.482Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1252,13 +1708,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.cnbc\" tvg-name=\"CNBC\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_a146d13ba4a5e1f06fe5003b44ca4a07d6669b68.png\" group-title=\"Indonesia Channels\",CNBC",
       "identity": "id:auto cnbc",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:26.421Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:38.840Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1277,6 +1743,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.detik.com/",
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
@@ -1285,8 +1769,8 @@
       "identity": "id:cnbcindonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:26.749Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:41.617Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1303,6 +1787,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
         "#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/"
@@ -1311,8 +1805,8 @@
       "identity": "id:cnn indonesia",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:26.923Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:47.171Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1329,13 +1823,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5477\" tvg-name=\"Cooking TV\" tvg-logo=\"\" group-title=\"Indonesia Channels\",Cooking TV",
       "identity": "id:5477",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:27.131Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:49.156Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1354,13 +1858,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"DAAITV.id\" tvg-logo=\"https://thumbor.prod.vidiocdn.com/0r_rhIVANc6dsGvQ76616ZSqF04=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6482/e83fcf.png\" group-title=\"Indonesia Channels\",DAAI TV HD",
       "identity": "id:daaitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:27.147Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:51.390Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1377,13 +1899,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5479\" tvg-name=\"DENS Play Channel\" tvg-logo=\"\" group-title=\"Indonesia Channels\",DENS Play Channel",
       "identity": "id:5479",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:27.377Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:51.920Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1400,6 +1932,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1411,8 +1953,8 @@
       "identity": "id:5481",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:27.413Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:51.965Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1429,13 +1971,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10103\" tvg-name=\"DIM TV\" tvg-logo=\"https://pic.dens.tv/tv_183x174/DIM_TV_1.jpg\" group-title=\"Indonesia Channels\",DIM TV",
       "identity": "id:i10103",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:28.238Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:05:53.933Z",
+        "method": "hls-stability-window",
         "httpStatus": 200
       }
     },
@@ -1454,13 +2006,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"DMITV.id@SD\" tvg-logo=\"https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png\" group-title=\"Indonesia Channels\",DMI TV (576i)",
       "identity": "id:dmitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:28.380Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:02.029Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1479,6 +2049,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://live.efarinatv.net/"
       ],
@@ -1486,8 +2074,8 @@
       "identity": "id:i10021",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:29.308Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:03.196Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1504,13 +2092,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5482\" tvg-name=\"France 24\" tvg-logo=\"\" group-title=\"Indonesia Channels\",France 24",
       "identity": "id:5482",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:30.376Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:04.385Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1527,13 +2125,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5478\" tvg-name=\"Gaming TV\" tvg-logo=\"\" group-title=\"Indonesia Channels\",Gaming TV",
       "identity": "id:5478",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:30.383Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:04.503Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1550,6 +2158,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1561,8 +2179,8 @@
       "identity": "id:garudatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:31.574Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:05.164Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1581,6 +2199,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://iamchannel.org/"
       ],
@@ -1588,8 +2224,8 @@
       "identity": "id:iamchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:32.075Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:13.354Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1608,6 +2244,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#KODIPROP:inputstreamaddon=inputstream.adaptive",
         "#KODIPROP:inputstream.adaptive.manifest_type=hls",
@@ -1618,8 +2272,8 @@
       "identity": "id:indonesiana tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:32.265Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:14.234Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1636,6 +2290,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1647,33 +2311,8 @@
       "identity": "id:indosiar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:32.327Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
-      "name": "iNews (Vision+)",
-      "tvgId": "iNews.id",
-      "logo": "https://thumbor.prod.vidiocdn.com/BmeGg2IWkB_FAVPDviCk8gP8qcw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/5409/c40666.png",
-      "group": "Indonesia Channels",
-      "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "options": [
-        "#KODIPROP:inputstream.adaptive.stream_headers=userSessionToken=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjM3Mjc4NTksInR5IjoiVVNFUiIsInBjaSI6IjExOTY0MjEwIiwiaHdJZCI6ImVmYzI3YTA0LTc1NWMtNDAyMi1iZWM3LWQ1MjAwYzcyMDFiYyIsImV4cCI6MTc5Njc0Nzk2MSwicG4iOiJNTkMiLCJjaWQiOjM5MDQ4MzR9.iqifxyWoIBDIfpn--niOZiotBcbP-ic5mxeLYr3yCQw"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"iNews.id\" tvg-logo=\"https://thumbor.prod.vidiocdn.com/BmeGg2IWkB_FAVPDviCk8gP8qcw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/5409/c40666.png\" group-title=\"Indonesia Channels\",iNews (Vision+)",
-      "identity": "id:inews",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:32.840Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:21.600Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1692,13 +2331,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"JawaPosTV.id@Jakarta\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png\" group-title=\"Indonesia Channels\",Jawa Pos TV Jakarta (720p)",
       "identity": "id:jawapostv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:33.361Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:15.352Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1717,13 +2374,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"JTV.id@Madiun\" tvg-logo=\"https://i.imgur.com/mIDWIQk.png\" group-title=\"Indonesia Channels\",JTV Madiun",
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:33.431Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:19.349Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1742,13 +2417,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"KawanuaTV.id@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png\" group-title=\"Indonesia Channels\",Kawanua TV (720p)",
       "identity": "id:kawanuatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:34.783Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:43.611Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1765,6 +2458,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1776,8 +2479,8 @@
       "identity": "id:5485",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:34.112Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:31.199Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1796,6 +2499,24 @@
         "DhanyTV",
         "Dens.TV + komunitas"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "dens-tv",
+          "name": "Dens.TV + komunitas",
+          "repository": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1807,8 +2528,8 @@
       "identity": "id:kompastv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:34.651Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:47.637Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1827,13 +2548,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.lingkartv\" group-title=\"Indonesia Channels\",LingkarTV",
       "identity": "id:auto lingkartv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:34.828Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:19.682Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1850,13 +2589,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"1082\" tvg-name=\"Love Nature V+\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_ca515242f6eba7de56e105f435d848475b318211.png\" group-title=\"Indonesia Channels\",Love Nature V+",
       "identity": "id:1082",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:34.844Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:21.205Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1875,13 +2624,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"MadaniTV.id@SD\" tvg-logo=\"https://i.imgur.com/8aonQ0v.png\" group-title=\"Indonesia Channels\",Madani TV (720p)",
       "identity": "id:madanitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:35.433Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:21.267Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1900,6 +2667,24 @@
         "DhanyTV",
         "Dens.TV + komunitas"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "dens-tv",
+          "name": "Dens.TV + komunitas",
+          "repository": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1911,8 +2696,8 @@
       "identity": "id:magnachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:35.517Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:58.361Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1929,6 +2714,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1940,8 +2735,8 @@
       "identity": "id:mdtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:35.815Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:14.273Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1958,6 +2753,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -1969,8 +2774,8 @@
       "identity": "id:moji",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:36.229Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:24.632Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -1989,13 +2794,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10035\" tvg-name=\"MQTV\" tvg-logo=\"/logo/i10035.png\" group-title=\"Indonesia Channels\",MQTV",
       "identity": "id:i10035",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:36.404Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:36.928Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2012,13 +2835,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"724\" tvg-name=\"Music TV\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_cd817cc30832f1c158ca996a060be23359a158f1.png\" group-title=\"Indonesia Channels\",Music TV",
       "identity": "id:724",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:36.405Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:30.284Z",
+        "method": "hls-stability-window",
         "httpStatus": 200
       }
     },
@@ -2035,13 +2868,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5486\" tvg-name=\"NET TV\" tvg-logo=\"\" group-title=\"Indonesia Channels\",NET TV",
       "identity": "id:5486",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:36.585Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:31.024Z",
+        "method": "hls-stability-window",
         "httpStatus": 200
       }
     },
@@ -2060,6 +2903,24 @@
         "DhanyTV",
         "Dens.TV + komunitas"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "dens-tv",
+          "name": "Dens.TV + komunitas",
+          "repository": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -2071,8 +2932,8 @@
       "identity": "id:auto nusantara tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:37.309Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:41.543Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2091,6 +2952,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile"
       ],
@@ -2098,8 +2977,8 @@
       "identity": "id:pktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:37.411Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:37.748Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2118,13 +2997,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"PONTV.id@SD\" tvg-logo=\"https://i.imgur.com/P5erWzm.png\" group-title=\"Indonesia Channels\",PONTV (720p)",
       "identity": "id:pontv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:37.476Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:47.364Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2141,13 +3038,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10040\" tvg-name=\"RCTV\" tvg-logo=\"/logo/i10040.png\" group-title=\"Indonesia Channels\",RCTV",
       "identity": "id:i10040",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:37.978Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:40.099Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2166,13 +3073,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"110\" tvg-name=\"Rodja.tv\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_e106d4b24e4fed33262db9a309eaca294dce0b79.png\" group-title=\"Indonesia Channels\",Rodja.tv",
       "identity": "id:110",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:38.244Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:41.432Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2191,13 +3116,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"RTV.id\" group-title=\"Indonesia Channels\",RTV (Indihome)",
       "identity": "id:rtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:38.649Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:42.196Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2216,13 +3159,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10043\" tvg-name=\"Salira TV\" tvg-logo=\"/logo/i10043.png\" group-title=\"Indonesia Channels\",Salira TV",
       "identity": "id:i10043",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:38.709Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:42.556Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2241,6 +3202,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://sangajitv.co.id/"
       ],
@@ -2248,8 +3227,8 @@
       "identity": "id:sangajitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:38.999Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:45.995Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2266,40 +3245,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"SCTV.id\" tvg-name=\"SCTV\" group-title=\"Indonesia Channels\",SCTV",
       "identity": "id:sctv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:39.435Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://e.siar.us/live/smtv.m3u8",
-      "name": "SMTV (720p)",
-      "tvgId": "SMTV.id@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",
-      "group": "Indonesia Channels",
-      "url": "https://e.siar.us/live/smtv.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=https://smtv.digital/"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"SMTV.id@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png\" group-title=\"Indonesia Channels\",SMTV (720p)",
-      "identity": "id:smtv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:39.762Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:46.647Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2318,6 +3280,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://bojonegoro.staratv.id/"
       ],
@@ -2325,8 +3305,8 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:40.074Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:52.930Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2345,6 +3325,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://jakarta.staratv.id/"
       ],
@@ -2352,8 +3350,8 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:40.290Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:56.884Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2372,6 +3370,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://parahyangan.staratv.id/"
       ],
@@ -2379,8 +3395,8 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:41.031Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:06:57.802Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2397,13 +3413,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5480\" tvg-name=\"Superyacht TV\" tvg-logo=\"\" group-title=\"Indonesia Channels\",Superyacht TV",
       "identity": "id:5480",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:41.206Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:00.747Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2422,6 +3448,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://surau.tv/"
       ],
@@ -2429,8 +3473,8 @@
       "identity": "id:i10051",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:41.261Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:03.404Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2449,13 +3493,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TheIndonesiaChannel.id@SD\" tvg-logo=\"https://i.imgur.com/jAAPgpV.png\" group-title=\"Indonesia Channels\",The Indonesia Channel (1080p)",
       "identity": "id:theindonesiachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:42.324Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:06.996Z",
+        "method": "hls-stability-window",
         "httpStatus": 200
       }
     },
@@ -2472,13 +3534,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"i10053\" tvg-name=\"The Indonesia Channel\" tvg-logo=\"/logo/i10053.png\" group-title=\"Indonesia Channels\",The Indonesia Channel (2)",
       "identity": "id:i10053",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:42.499Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:08.778Z",
+        "method": "hls-stability-window",
         "httpStatus": 200
       }
     },
@@ -2495,6 +3567,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
         "#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/"
@@ -2503,8 +3585,8 @@
       "identity": "id:trans7",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:42.713Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:09.658Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2521,6 +3603,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
         "#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/"
@@ -2529,8 +3621,8 @@
       "identity": "id:transtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:43.011Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:10.587Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2547,6 +3639,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -2558,8 +3660,8 @@
       "identity": "id:5476",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:43.153Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:52.911Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2578,13 +3680,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TV9Nusantara.id@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png\" group-title=\"Indonesia Channels\",TV9 Nusantara (720p)",
       "identity": "id:tv9nusantara",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:43.956Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:11.886Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2605,6 +3725,32 @@
         "iptv-org",
         "Dens.TV + komunitas"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        },
+        {
+          "id": "dens-tv",
+          "name": "Dens.TV + komunitas",
+          "repository": "https://github.com/m3ulink/m3u/blob/main/denstv.m3u",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Bukan feed resmi Dens.TV; status gratis dan hak redistribusi per URL belum diverifikasi."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
         "#KODIPROP:inputstream.adaptive.stream_headers=Origin=https://www.dens.tv",
@@ -2616,8 +3762,8 @@
       "identity": "id:tvone",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:43.956Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:12.750Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2636,6 +3782,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2643,35 +3807,8 @@
       "identity": "id:auto tvri aceh",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:44.052Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
-      "name": "TVRI Bali",
-      "tvgId": "auto.tvri.bali",
-      "logo": "",
-      "group": "Indonesia Channels",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "options": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"auto.tvri.bali\" group-title=\"Indonesia Channels\",TVRI Bali",
-      "identity": "id:auto tvri bali",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:44.404Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:13.389Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2690,6 +3827,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2697,8 +3852,8 @@
       "identity": "id:auto tvri bengkulu",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:45.921Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:30.207Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2717,6 +3872,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2724,8 +3897,8 @@
       "identity": "id:auto tvri gorontalo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:48.578Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:42.055Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2744,6 +3917,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2751,8 +3942,8 @@
       "identity": "id:auto tvri jambi",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:50.611Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:57.737Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2771,6 +3962,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2778,8 +3987,8 @@
       "identity": "id:tvri",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:55.968Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:16.709Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2798,6 +4007,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2805,8 +4032,8 @@
       "identity": "id:auto tvri papua",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:56.193Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:32.523Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2825,6 +4052,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2832,8 +4077,8 @@
       "identity": "id:auto tvri riau",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.095Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:52.564Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2852,6 +4097,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -2859,8 +4122,8 @@
       "identity": "id:tvri world",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.657Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:09:08.670Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2879,6 +4142,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.u-channel.tv"
       ],
@@ -2886,8 +4167,8 @@
       "identity": "id:uchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:44.407Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:17.513Z",
+        "method": "hls-stability-window",
         "httpStatus": 200
       }
     },
@@ -2904,13 +4185,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"84\" tvg-name=\"UG.tv\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_7dfd1220709f12bd9e1511fd2df1655b6ab94cd5.png\" group-title=\"Indonesia Channels\",UG.tv",
       "identity": "id:84",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:44.903Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:21.435Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2929,6 +4220,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://usmtv.id/live-tv/"
       ],
@@ -2936,8 +4245,8 @@
       "identity": "id:i10057",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:45.159Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:24.173Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2954,13 +4263,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5484\" tvg-name=\"Xtrem Sports\" tvg-logo=\"\" group-title=\"Indonesia Channels\",Xtrem Sports",
       "identity": "id:5484",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:45.426Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:25.592Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -2977,6 +4296,16 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
         "#EXTVLCOPT:http-origin=https://www.dens.tv",
@@ -2988,31 +4317,8 @@
       "identity": "id:channel jowo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:45.682Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-      "name": "Nickelodeon (Vision+)",
-      "tvgId": "Nickelodeon.id",
-      "logo": "https://www.citypng.com/public/uploads/preview/hd-nickelodeon-nick-splash-logo-icon-png-701751694710415awui6lgjdm.png?v=2025061816",
-      "group": "Kids",
-      "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"Nickelodeon.id\" tvg-logo=\"https://www.citypng.com/public/uploads/preview/hd-nickelodeon-nick-splash-logo-icon-png-701751694710415awui6lgjdm.png?v=2025061816\" group-title=\"Kids\",Nickelodeon (Vision+)",
-      "identity": "id:nickelodeon",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:30:49.811Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:26.736Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3029,13 +4335,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"KBS.World.id\" tvg-name=\"KBS World (HD)\" tvg-logo=\"https://mimipipi22.github.io/logo/international/kbsworld.jpg\" group-title=\"Korea\",KBS WORLD",
       "identity": "id:kbs world",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:51.013Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:36.940Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3054,6 +4370,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv"
       ],
@@ -3061,8 +4395,8 @@
       "identity": "id:jaktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:54.715Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:40.330Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3079,13 +4413,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"2669\" tvg-name=\"Jowo Channel\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_477e5f0c33173dbe86a2c800bb63627f4a7b00e3.png\" group-title=\"Local Channels\",Jowo Channel",
       "identity": "id:2669",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:55.487Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:40.355Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3104,13 +4448,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"KilisuciTV.id@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png\" group-title=\"Local Channels\",Kilisuci TV",
       "identity": "id:kilisucitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:56.251Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:40.429Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3127,13 +4489,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5470\" tvg-name=\"Stara TV Bandung\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_84236e3456df16f03dae95de6dc77d4083ab12a2.png\" group-title=\"Local Channels\",Stara TV Bandung",
       "identity": "id:5470",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:56.717Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:40.865Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3150,13 +4522,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"5471\" tvg-name=\"Stara TV Banyumas\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_19dc58f30e2b23c1c617b35f74688e9005bc2a43.png\" group-title=\"Local Channels\",Stara TV Banyumas",
       "identity": "id:5471",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:57.707Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:43.471Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3175,13 +4557,31 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.tvmu\" group-title=\"Moslem Channel\" tvg-logo=\"https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_TVMU_2025_03_17_15_03_28.png\",TVMu",
       "identity": "id:auto tvmu",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:58.837Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:46.983Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3198,13 +4598,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"auto.jowo\" tvg-logo=\"https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png\" group-title=\"Nasional\",JOWO",
       "identity": "id:auto jowo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:58.997Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:47.369Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3221,13 +4631,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 group-title=\"News\" tvg-id=\"Euronews.id\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/EuroNews.svg/2560px-EuroNews.svg.png\",Euronews (Vision+)",
       "identity": "id:euronews",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:59.281Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:48.605Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3244,13 +4664,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"3abn.canada\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",3ABN Canada (720p)",
       "identity": "id:3abn canada",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:30:59.875Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:52.319Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3267,13 +4697,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"3abn.international.network\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",3ABN International Network (720p)",
       "identity": "id:3abn international network",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.253Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:52.763Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3290,59 +4730,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"a.r.canal.adventista\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",A&R Canal Adventista (720p)",
       "identity": "id:a r canal adventista",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.303Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8",
-      "name": "Aastha Kannada (480p)",
-      "tvgId": "aastha.kannada",
-      "logo": "https://i.imgur.com/o0DSsY1.png",
-      "group": "Religious",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"aastha.kannada\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",Aastha Kannada (480p)",
-      "identity": "id:aastha kannada",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.325Z",
-        "method": "hls-first-segment",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8",
-      "name": "Aastha Prime 1 (720p)",
-      "tvgId": "aastha.prime.1",
-      "logo": "https://i.imgur.com/o0DSsY1.png",
-      "group": "Religious",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"aastha.prime.1\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",Aastha Prime 1 (720p)",
-      "identity": "id:aastha prime 1",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.448Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:07:54.342Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3359,13 +4763,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"abhp.tv\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ABHP TV (480p)",
       "identity": "id:abhp tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.507Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:07.073Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3382,13 +4796,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"abn.afghanistan\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ABN Afghanistan (540p)",
       "identity": "id:abn afghanistan",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.586Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:07.221Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3405,13 +4829,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"abn.africa\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ABN Africa (480p)",
       "identity": "id:abn africa",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:00.630Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:08.108Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3428,13 +4862,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"abn.china\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ABN China (720p)",
       "identity": "id:abn china",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:01.208Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:32.520Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3451,13 +4895,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"abn.tv.india\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ABN TV India (540p)",
       "identity": "id:abn tv india",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:01.326Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:33.197Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3474,13 +4928,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"abnsat\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ABNsat (720p)",
       "identity": "id:abnsat",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:01.842Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:57.630Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3497,13 +4961,23 @@
       "sourceNames": [
         "DhanyTV"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"ada.tv\" tvg-logo=\"https://i.imgur.com/o0DSsY1.png\" group-title=\"Religious\",ADA TV (720p)",
       "identity": "id:ada tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:01.131Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:08:08.504Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3520,13 +4994,23 @@
       "sourceNames": [
         "TVRI Official"
       ],
+      "sourceProvenance": [
+        {
+          "id": "tvri-official",
+          "name": "TVRI Official",
+          "repository": "https://tvri.go.id/saluran",
+          "type": "official",
+          "rightsStatus": "unverified",
+          "rightsNote": "Endpoint dirujuk dari situs penyiar; tetap ikuti syarat akses dan distribusi TVRI."
+        }
+      ],
       "options": [],
       "extinf": "#EXTINF:-1 tvg-id=\"TVRISport.id@SD\" tvg-name=\"TVRI Sport\" tvg-logo=\"https://tvri.go.id/assets/images/tvrilogo.png\" group-title=\"Sports\",TVRI Sport HD",
       "identity": "id:tvrisport",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:02.427Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:09:23.709Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3545,6 +5029,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3552,8 +5054,8 @@
       "identity": "id:tvri ambon",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:04.266Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:09:43.797Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3572,6 +5074,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3579,8 +5099,8 @@
       "identity": "id:tvri babel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:07.781Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:09:56.218Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3599,6 +5119,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3606,8 +5144,8 @@
       "identity": "id:589",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:09.276Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:10:14.175Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3626,6 +5164,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3633,8 +5189,8 @@
       "identity": "id:tvri jabar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:13.778Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:10:27.919Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3653,6 +5209,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3660,8 +5234,8 @@
       "identity": "id:tvri jateng",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:14.943Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:10:47.198Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3680,6 +5254,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3687,8 +5279,8 @@
       "identity": "id:tvri jatim",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:18.393Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:11:03.256Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3707,6 +5299,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3714,8 +5324,8 @@
       "identity": "id:tvri kalbar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:20.601Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:11:14.243Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3734,6 +5344,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3741,8 +5369,8 @@
       "identity": "id:tvri kalsel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:23.170Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:11:33.485Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3761,6 +5389,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3768,8 +5414,8 @@
       "identity": "id:tvri kalteng",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:25.314Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:11:45.544Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3788,6 +5434,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3795,8 +5459,8 @@
       "identity": "id:tvri kaltim",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:27.356Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:12:06.619Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3815,6 +5479,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0",
         "# TVRI"
@@ -3823,8 +5505,8 @@
       "identity": "id:auto tvri lampung 720p",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:30.216Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:12:18.716Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3843,6 +5525,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3850,8 +5550,8 @@
       "identity": "id:tvri ntb",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:31.928Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:12:33.571Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3870,6 +5570,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3877,8 +5595,8 @@
       "identity": "id:tvri ntt",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:34.726Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:12:49.915Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3897,6 +5615,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3904,8 +5640,8 @@
       "identity": "id:tvri pabar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:36.758Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:13:03.824Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3924,6 +5660,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3931,8 +5685,8 @@
       "identity": "id:tvri sulbar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:39.502Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:13:20.460Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3951,6 +5705,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3958,8 +5730,8 @@
       "identity": "id:tvri sulsel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:41.912Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:13:34.293Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -3978,6 +5750,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -3985,8 +5775,8 @@
       "identity": "id:tvri sulteng",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:44.666Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:13:51.754Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -4005,6 +5795,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -4012,8 +5820,8 @@
       "identity": "id:tvri sultra",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:46.344Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:14:04.983Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -4032,6 +5840,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -4039,8 +5865,8 @@
       "identity": "id:tvri sulut",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:49.021Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:14:22.064Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -4059,6 +5885,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -4066,8 +5910,8 @@
       "identity": "id:tvri sumbar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:51.092Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:14:35.138Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -4086,6 +5930,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -4093,8 +5955,8 @@
       "identity": "id:tvri sumsel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:53.514Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:14:52.104Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
@@ -4113,6 +5975,24 @@
         "DhanyTV",
         "iptv-org"
       ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
       "options": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
       ],
@@ -4120,18 +6000,18 @@
       "identity": "id:tvri sumut",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-24T11:31:53.768Z",
-        "method": "hls-first-segment",
+        "checkedAt": "2026-12-24T15:15:05.013Z",
+        "method": "hls-stability-window",
         "httpStatus": 206
       }
     }
   ],
   "healthCheck": {
-    "checkedAt": "2026-12-24T11:31:58.831Z",
-    "method": "HTTP GET; HLS playlist and first media segment, or first bytes for direct streams",
+    "checkedAt": "2026-12-24T15:15:35.460Z",
+    "method": "HTTP GET; repeated HLS playlist progress/segment around 25 seconds, or sustained direct-stream bytes",
     "candidates": 327,
     "checked": 327,
-    "available": 159,
-    "unavailable": 168
+    "available": 149,
+    "unavailable": 178
   }
 }
