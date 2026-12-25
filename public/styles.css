@@ -26,6 +26,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { min-width: 320px; scroll-behavior: smooth; scroll-padding-top: 28px; }
 body { margin: 0; min-height: 100vh; color: var(--text); background: var(--bg); font-size: 14px; }
 button, input, select { font: inherit; }
@@ -274,6 +275,17 @@ kbd { display: grid; width: 19px; height: 20px; flex: 0 0 auto; place-items: cen
 .metadata-form .button { justify-self: start; min-height: 35px; font-size: 9px; }
 .metadata-form .button:disabled { opacity: .5; cursor: not-allowed; }
 .metadata-result { min-height: 55px; padding: 12px; margin-top: 15px; background: rgba(7,14,24,.55); border: 1px solid var(--line); border-radius: 8px; }
+.audio-input-panel { display: grid; gap: 10px; padding: 12px; background: rgba(52,217,189,.045); border: 1px solid rgba(52,217,189,.14); border-radius: 9px; }
+.audio-input-panel > p { margin: 0; color: #8096a9; font-size: 9px; line-height: 1.55; }
+.audio-input-panel .check-field { margin: 0; }
+.audio-control-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.audio-control-row .button { min-height: 34px; font-size: 9px; }
+.audio-control-row .button:disabled, .audio-output .button:disabled { opacity: .55; cursor: not-allowed; }
+.audio-output { display: grid; justify-items: start; gap: 7px; padding: 11px 0; }
+.audio-output .button { min-height: 34px; font-size: 9px; }
+.audio-status { margin: 0; color: #8197aa; font-size: 9px; line-height: 1.5; }
+.audio-status.is-error { color: #ff9c9c; }
+.audio-output audio { width: min(100%, 420px); height: 38px; }
 .source-type-badge { display: inline-flex; padding: 3px 6px; margin-left: 5px; color: #aec0cf; background: rgba(127,153,177,.08); border: 1px solid rgba(127,153,177,.12); border-radius: 99px; font-size: 7px; text-transform: uppercase; letter-spacing: .08em; }
 .source-rights-note { margin-top: 7px; color: #6d8397; font-size: 8px; line-height: 1.5; }
 @media (max-width: 980px) { .diagnosis-grid { grid-template-columns: 1fr; }.result-card { position: static; }.trend-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

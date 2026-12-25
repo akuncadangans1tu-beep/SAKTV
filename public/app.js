@@ -8,7 +8,9 @@ const state = {
   healthHistory: null,
   compatibility: null,
   aiCapabilities: { enabled: false },
+  audioCapabilities: { transcription: false, speech: false },
   supportReport: null,
+  lastMetadataSuggestion: '',
   search: '',
   source: 'all',
   category: 'all',
@@ -16,6 +18,37 @@ const state = {
   pageSize: 12,
   toastTimer: null,
 };
+
+const audioUiState = {
+  recorder: null,
+  stream: null,
+  chunks: [],
+  timer: null,
+  discardMessage: '',
+};
+
+const API_BASE_URL = String(globalThis.SAKTV_API_BASE_URL || '').trim();
+const USE_CONFIGURED_API_BASE = location.hostname === 'akuncadangans1tu-beep.github.io';
+
+function apiUrl(path) {
+  const apiPath = String(path || '').replace(/^\.?\/+/, '');
+  if (API_BASE_URL && USE_CONFIGURED_API_BASE) {
+    let configuredBase;
+    try {
+      configuredBase = new URL(API_BASE_URL);
+    } catch {
+      throw new Error('SAKTV_API_BASE_URL harus berupa URL Worker yang valid.');
+    }
+    if (configuredBase.protocol !== 'https:' || configuredBase.username || configuredBase.password) {
+      throw new Error('URL API Worker harus memakai HTTPS tanpa kredensial.');
+    }
+    if (configuredBase.pathname !== '/' || configuredBase.search || configuredBase.hash) {
+      throw new Error('SAKTV_API_BASE_URL harus berisi origin Worker saja, tanpa path atau parameter.');
+    }
+    return new URL(apiPath, `${configuredBase.origin}/`);
+  }
+  return new URL(`./${apiPath}`, document.baseURI);
+}
 
 const elements = {
   channelList: document.querySelector('#channel-list'),
@@ -438,9 +471,22 @@ function fillMetadataChannelOptions() {
   document.querySelector('#metadata-suggest').disabled = !state.aiCapabilities.enabled;
   document.querySelector('#metadata-ai-consent-wrap').hidden = !state.aiCapabilities.enabled;
   document.querySelector('#diagnosis-ai-consent-wrap').hidden = !state.aiCapabilities.enabled;
+  const workerUrlMissing = location.hostname.endsWith('.github.io') && !API_BASE_URL;
+  const audioPanel = document.querySelector('#audio-input-panel');
+  audioPanel.hidden = !state.audioCapabilities.transcription && !workerUrlMissing;
+  document.querySelector('#audio-transcription-consent').disabled = workerUrlMissing;
+  document.querySelector('#audio-record-start').disabled = workerUrlMissing || !state.audioCapabilities.transcription;
+  if (workerUrlMissing) {
+    setAudioInputStatus('Hubungkan URL Worker di public/api-config.js untuk mengaktifkan transkripsi dari GitHub Pages.');
+  } else if (!state.audioCapabilities.transcription) {
+    setAudioInputStatus('Transkripsi audio belum dikonfigurasi pada Worker.');
+  }
+  document.querySelector('#metadata-speak-wrap').hidden = true;
   document.querySelector('#ai-capability-status').textContent = state.aiCapabilities.enabled
     ? 'AI aktif di server · persetujuan tetap diperlukan'
-    : 'AI belum dikonfigurasi · diagnosis lokal tetap tersedia';
+    : workerUrlMissing
+      ? 'Worker AI belum dihubungkan ke GitHub Pages · diagnosis lokal tetap tersedia'
+      : 'AI belum dikonfigurasi · diagnosis lokal tetap tersedia';
 }
 
 async function loadCatalog() {
@@ -455,12 +501,13 @@ async function loadCatalog() {
     fetchOptionalJson('./health-report.json'),
     fetchOptionalJson('./health-history.json'),
     fetchOptionalJson('./compatibility.json'),
-    fetchOptionalJson('./api/capabilities'),
+    fetchOptionalJson(apiUrl('api/capabilities')),
   ]);
   state.healthReport = healthReport || { available: [], unavailable: [] };
   state.healthHistory = history && Array.isArray(history.snapshots) ? history : { snapshots: [] };
   state.compatibility = compatibility || auditChannels(catalog.channels);
   state.aiCapabilities = capabilities?.ai || { enabled: false };
+  state.audioCapabilities = capabilities?.audio || { transcription: false, speech: false };
   fillSummary(catalog);
   fillCategoryFilter(catalog);
   renderSources(catalog);
@@ -549,6 +596,17 @@ function renderCompatibility() {
     || '<li>Catatan player belum tersedia.</li>';
 }
 
+function resetSpeechPlayer(audioElement) {
+  if (!audioElement) return;
+  audioElement.pause();
+  const previousUrl = audioElement.dataset.objectUrl;
+  if (previousUrl) URL.revokeObjectURL(previousUrl);
+  audioElement.removeAttribute('src');
+  audioElement.load();
+  audioElement.hidden = true;
+  delete audioElement.dataset.objectUrl;
+}
+
 function renderDiagnosisResult(diagnosis, aiSummary = '', aiNotice = '') {
   const result = document.querySelector('#diagnosis-result');
   const categoryNames = {
@@ -582,6 +640,9 @@ function renderDiagnosisResult(diagnosis, aiSummary = '', aiNotice = '') {
   const aiBox = document.querySelector('#diagnosis-ai-result');
   aiBox.hidden = !aiSummary;
   document.querySelector('#diagnosis-ai-text').textContent = aiSummary;
+  const diagnosisSpeakWrap = document.querySelector('#diagnosis-speak-wrap');
+  diagnosisSpeakWrap.hidden = !aiSummary || !state.audioCapabilities.speech;
+  if (!aiSummary) resetSpeechPlayer(document.querySelector('#diagnosis-audio'));
   const aiStatus = document.querySelector('#diagnosis-ai-status');
   aiStatus.hidden = !aiNotice;
   aiStatus.textContent = aiNotice;
@@ -635,7 +696,7 @@ async function submitDiagnosis(event) {
   button.disabled = true;
   button.textContent = 'Meminta ringkasan AI…';
   try {
-    const response = await fetch(new URL('./api/diagnose', document.baseURI), {
+    const response = await fetch(apiUrl('api/diagnose'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(profile),
@@ -686,9 +747,12 @@ async function requestMetadataSuggestion(event) {
 
   const button = document.querySelector('#metadata-suggest');
   button.disabled = true;
+  state.lastMetadataSuggestion = '';
+  document.querySelector('#metadata-speak-wrap').hidden = true;
+  resetSpeechPlayer(document.querySelector('#metadata-audio'));
   result.textContent = 'Meminta saran…';
   try {
-    const response = await fetch(new URL('./api/metadata-suggestions', document.baseURI), {
+    const response = await fetch(apiUrl('api/metadata-suggestions'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -703,13 +767,202 @@ async function requestMetadataSuggestion(event) {
     });
     const payload = await response.json().catch(() => ({}));
     if (!response.ok) throw new Error(payload.error || 'Saran metadata gagal.');
-    result.textContent = `${payload.suggestion || 'Tidak ada saran.'}\n\nTinjau manusia wajib dilakukan; tidak ada perubahan yang diterapkan otomatis.`;
+    state.lastMetadataSuggestion = String(payload.suggestion || '').trim();
+    result.textContent = `${state.lastMetadataSuggestion || 'Tidak ada saran.'}\n\nTinjau manusia wajib dilakukan; tidak ada perubahan yang diterapkan otomatis.`;
+    document.querySelector('#metadata-speak-wrap').hidden = !state.lastMetadataSuggestion || !state.audioCapabilities.speech;
   } catch (error) {
+    state.lastMetadataSuggestion = '';
     result.textContent = `${error.message}\nSaran tidak dibuat.`;
     showToast(error.message || 'Saran metadata gagal.', { error: true });
   } finally {
     button.disabled = false;
   }
+}
+
+function setAudioInputStatus(message, isError = false) {
+  const status = document.querySelector('#audio-input-status');
+  status.textContent = message;
+  status.classList.toggle('is-error', isError);
+}
+
+async function uploadRecordedAudio(blob) {
+  const consent = document.querySelector('#audio-transcription-consent');
+  const startButton = document.querySelector('#audio-record-start');
+  const stopButton = document.querySelector('#audio-record-stop');
+  try {
+    if (!consent.checked) throw new Error('Persetujuan transkripsi dibatalkan; rekaman tidak dikirim.');
+    if (!blob || !blob.size) throw new Error('Rekaman kosong; coba rekam lagi.');
+    if (blob.size > 5 * 1024 * 1024) throw new Error('Rekaman melewati batas 5 MB.');
+    const extension = blob.type.includes('mp4') ? 'm4a' : blob.type.includes('ogg') ? 'ogg' : blob.type.includes('wav') ? 'wav' : 'webm';
+    const form = new FormData();
+    form.append('file', blob, `saktv-recording.${extension}`);
+    form.append('consentToAI', 'true');
+    setAudioInputStatus('Mengirim audio untuk transkripsi…');
+    const response = await fetch(apiUrl('api/audio/transcriptions'), { method: 'POST', body: form });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(payload.error || `Transkripsi gagal (HTTP ${response.status}).`);
+    const transcript = String(payload.text || '').trim();
+    if (!transcript) throw new Error('Transkripsi tidak menghasilkan teks.');
+    const symptoms = document.querySelector('#diagnosis-symptoms');
+    const maxLength = Number(symptoms.maxLength) || 400;
+    symptoms.value = transcript.slice(0, maxLength);
+    setAudioInputStatus(transcript.length > maxLength
+      ? `Transkrip lebih panjang dari batas ${maxLength} karakter dan dipotong. Periksa/edit teksnya sebelum analisis.`
+      : 'Transkripsi siap. Periksa/edit teksnya, lalu tekan Analisis gejala.');
+  } catch (error) {
+    setAudioInputStatus(error.message || 'Transkripsi gagal.', true);
+    showToast(error.message || 'Transkripsi gagal.', { error: true });
+  } finally {
+    consent.checked = false;
+    startButton.disabled = false;
+    stopButton.disabled = true;
+  }
+}
+
+function stopAudioRecording(autoStopped = false) {
+  if (audioUiState.timer) window.clearTimeout(audioUiState.timer);
+  audioUiState.timer = null;
+  const recorder = audioUiState.recorder;
+  if (!recorder || recorder.state === 'inactive') return;
+  setAudioInputStatus(autoStopped ? 'Batas 30 detik tercapai; memproses rekaman…' : 'Memproses rekaman…');
+  recorder.stop();
+}
+
+async function startAudioRecording() {
+  const consent = document.querySelector('#audio-transcription-consent');
+  const startButton = document.querySelector('#audio-record-start');
+  const stopButton = document.querySelector('#audio-record-stop');
+  if (!state.audioCapabilities.transcription) {
+    setAudioInputStatus('Transkripsi audio belum dikonfigurasi di server.', true);
+    return;
+  }
+  if (!consent.checked) {
+    setAudioInputStatus('Centang persetujuan sebelum audio dikirim untuk transkripsi.', true);
+    consent.focus();
+    return;
+  }
+  if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
+    setAudioInputStatus('Browser ini tidak mendukung perekaman audio. Coba browser modern melalui HTTPS.', true);
+    return;
+  }
+
+  startButton.disabled = true;
+  setAudioInputStatus('Meminta izin mikrofon…');
+  try {
+    audioUiState.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const mimeCandidates = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/mp4'];
+    const mimeType = mimeCandidates.find((candidate) => MediaRecorder.isTypeSupported?.(candidate));
+    audioUiState.recorder = mimeType
+      ? new MediaRecorder(audioUiState.stream, { mimeType })
+      : new MediaRecorder(audioUiState.stream);
+    audioUiState.chunks = [];
+    audioUiState.discardMessage = '';
+    const recorder = audioUiState.recorder;
+    recorder.addEventListener('dataavailable', (event) => {
+      if (event.data?.size) audioUiState.chunks.push(event.data);
+    });
+    recorder.addEventListener('error', () => {
+      audioUiState.discardMessage = 'Perekaman gagal di browser; rekaman tidak dikirim.';
+      stopAudioRecording();
+    }, { once: true });
+    recorder.addEventListener('stop', async () => {
+      const blob = new Blob(audioUiState.chunks, { type: recorder.mimeType || 'audio/webm' });
+      audioUiState.chunks = [];
+      audioUiState.recorder = null;
+      for (const track of audioUiState.stream?.getTracks() || []) track.stop();
+      audioUiState.stream = null;
+      if (audioUiState.discardMessage) {
+        const message = audioUiState.discardMessage;
+        audioUiState.discardMessage = '';
+        consent.checked = false;
+        startButton.disabled = false;
+        stopButton.disabled = true;
+        setAudioInputStatus(message, true);
+        return;
+      }
+      await uploadRecordedAudio(blob);
+    }, { once: true });
+    recorder.start();
+    stopButton.disabled = false;
+    setAudioInputStatus('Merekam… maksimal 30 detik. Tekan Selesai & transkrip setelah berbicara.');
+    audioUiState.timer = window.setTimeout(() => stopAudioRecording(true), 30_000);
+  } catch (error) {
+    for (const track of audioUiState.stream?.getTracks() || []) track.stop();
+    audioUiState.stream = null;
+    audioUiState.recorder = null;
+    consent.checked = false;
+    startButton.disabled = false;
+    stopButton.disabled = true;
+    setAudioInputStatus(error.name === 'NotAllowedError'
+      ? 'Izin mikrofon ditolak. Izinkan mikrofon di browser lalu coba lagi.'
+      : 'Mikrofon tidak dapat diakses. Pastikan perangkat memiliki mikrofon dan halaman dibuka lewat HTTPS.', true);
+  }
+}
+
+async function requestSpeech(text, button, audioElement, statusElement) {
+  const input = String(text || '').trim();
+  if (!input || !state.audioCapabilities.speech) return;
+  button.disabled = true;
+  const originalLabel = button.textContent;
+  button.textContent = 'Membuat audio…';
+  statusElement.textContent = 'Teks jawaban dikirim ke Fish Audio untuk dibuat menjadi suara.';
+  statusElement.classList.remove('is-error');
+  resetSpeechPlayer(audioElement);
+  try {
+    const response = await fetch(apiUrl('api/audio/speech'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: input.slice(0, 2_000), consentToAI: true }),
+    });
+    if (!response.ok) {
+      const payload = await response.json().catch(() => ({}));
+      throw new Error(payload.error || `Pembuatan audio gagal (HTTP ${response.status}).`);
+    }
+    const blob = await response.blob();
+    if (!blob.type.startsWith('audio/')) throw new Error('Layanan suara tidak mengembalikan format audio.');
+    const objectUrl = URL.createObjectURL(blob);
+    audioElement.src = objectUrl;
+    audioElement.dataset.objectUrl = objectUrl;
+    audioElement.hidden = false;
+    audioElement.load();
+    statusElement.textContent = 'Audio siap. Tekan Putar pada kontrol audio.';
+    try {
+      await audioElement.play();
+    } catch {
+      // Some browsers require a fresh user gesture after an asynchronous fetch.
+    }
+  } catch (error) {
+    statusElement.textContent = error.message || 'Pembuatan audio gagal.';
+    statusElement.classList.add('is-error');
+    showToast(error.message || 'Pembuatan audio gagal.', { error: true });
+  } finally {
+    button.disabled = false;
+    button.textContent = originalLabel;
+  }
+}
+
+function bindAudioTools() {
+  const consent = document.querySelector('#audio-transcription-consent');
+  consent.addEventListener('change', () => {
+    if (!consent.checked && audioUiState.recorder?.state === 'recording') {
+      audioUiState.discardMessage = 'Persetujuan dibatalkan; rekaman dibuang dan tidak dikirim.';
+      stopAudioRecording(false);
+    }
+  });
+  document.querySelector('#audio-record-start').addEventListener('click', startAudioRecording);
+  document.querySelector('#audio-record-stop').addEventListener('click', () => stopAudioRecording(false));
+  document.querySelector('#diagnosis-speak').addEventListener('click', () => requestSpeech(
+    document.querySelector('#diagnosis-ai-text').textContent,
+    document.querySelector('#diagnosis-speak'),
+    document.querySelector('#diagnosis-audio'),
+    document.querySelector('#diagnosis-speech-status'),
+  ));
+  document.querySelector('#metadata-speak').addEventListener('click', () => requestSpeech(
+    state.lastMetadataSuggestion,
+    document.querySelector('#metadata-speak'),
+    document.querySelector('#metadata-audio'),
+    document.querySelector('#metadata-speech-status'),
+  ));
 }
 
 function bindDiagnosticTools() {
@@ -723,6 +976,7 @@ function bindDiagnosticTools() {
     if (!state.supportReport) return showToast('Buat diagnosis terlebih dahulu.', { error: true });
     downloadJson('saktv-diagnosis-report.json', state.supportReport);
   });
+  bindAudioTools();
 }
 
 async function refreshCatalog() {
@@ -733,7 +987,7 @@ async function refreshCatalog() {
   const originalLabel = label?.textContent || 'Perbarui sumber';
   if (label) label.textContent = 'Menyinkronkan';
 
-  const refreshUrl = new URL('./api/refresh', document.baseURI);
+  const refreshUrl = apiUrl('api/refresh');
   const token = sessionStorage.getItem('saktv-refresh-token') || '';
   const headers = token ? { Authorization: `Bearer ${token}` } : {};
 

@@ -8,6 +8,7 @@
     <title>SAKTV — IPTV Indonesia</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b1220'/%3E%3Cpath d='M17 20h30v24H17z' fill='none' stroke='%232dd4bf' stroke-width='4'/%3E%3Cpath d='M24 51h16M32 44v7M25 14l7 6 7-6' fill='none' stroke='%232dd4bf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./styles.css" />
+    <script src="./api-config.js"></script>
     <script type="module" src="./app.js"></script>
   </head>
   <body>
@@ -269,6 +270,12 @@
                   <label class="form-field form-field-short"><span>Hang setelah (detik, perkiraan)</span><input id="diagnosis-seconds" name="hangAfterSeconds" type="number" min="0" max="3600" placeholder="20" /></label>
                   <label class="check-field"><input id="diagnosis-multi-player" name="multiPlayer" type="checkbox" /><span>Terjadi pada lebih dari satu player/perangkat</span></label>
                   <label class="form-field"><span>Gejala/pesan error (jangan tempel URL atau token)</span><textarea id="diagnosis-symptoms" name="symptoms" maxlength="400" rows="3" placeholder="Contoh: gambar berhenti, audio masih ada, lalu player reconnect…"></textarea></label>
+                  <div class="audio-input-panel" id="audio-input-panel" hidden>
+                    <p>Rekam gejala dengan suara. Audio hanya dikirim untuk transkripsi setelah kamu menyetujuinya, lalu teksnya bisa kamu periksa sebelum analisis.</p>
+                    <label class="check-field ai-consent"><input id="audio-transcription-consent" type="checkbox" /><span>Untuk rekaman ini, saya setuju mengirim audio ke Fish Audio melalui OpenRouter untuk transkripsi. SAKTV tidak menyimpan rekaman.</span></label>
+                    <div class="audio-control-row"><button class="button button-outline" id="audio-record-start" type="button">Mulai rekam</button><button class="button button-quiet" id="audio-record-stop" type="button" disabled>Selesai &amp; transkrip</button></div>
+                    <p class="audio-status" id="audio-input-status" aria-live="polite">Maksimal 30 detik per rekaman.</p>
+                  </div>
                   <label class="check-field ai-consent" id="diagnosis-ai-consent-wrap" hidden><input id="diagnosis-ai-consent" name="consentToAI" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama kanal, detail perangkat/gejala yang disamarkan, dan ringkasan health probe ke AI yang dikonfigurasi server. Ringkasan hanya diminta jika hasil probe masih baru dan cukup dalam; cek awal saja belum cukup.</span></label>
                   <p class="privacy-note">Diagnosis lokal tidak mengirim data. URL stream, header, cookie, dan token tidak dimasukkan ke laporan dukungan.</p>
                   <button class="button button-primary" id="diagnosis-submit" type="submit">Analisis gejala</button>
@@ -281,6 +288,7 @@
                   <p class="limitation-note" id="diagnosis-limitation"></p>
                   <p class="ai-state-note" id="diagnosis-ai-status" hidden></p>
                   <div class="ai-summary" id="diagnosis-ai-result" hidden><h4>Interpretasi AI (dugaan &amp; saran)</h4><p>Status/metode probe dan laporan pengguna di bagian atas adalah data tercatat; teks AI bukan hasil ukur atau playback baru.</p><pre id="diagnosis-ai-text"></pre></div>
+                  <div class="audio-output" id="diagnosis-speak-wrap" hidden><button class="button button-outline" id="diagnosis-speak" type="button">Bacakan jawaban</button><p class="audio-status" id="diagnosis-speech-status" aria-live="polite">Klik untuk membuat audio; teks jawaban akan dikirim ke Fish Audio.</p><audio id="diagnosis-audio" controls preload="none" hidden></audio></div>
                   <div class="tool-actions"><button class="button button-outline" id="copy-support-report" type="button">Salin laporan dukungan</button><button class="button button-quiet" id="download-support-report" type="button">Unduh JSON</button></div>
                   <p class="privacy-note" id="diagnosis-report-privacy">Laporan yang dibagikan tidak berisi URL stream atau kredensial.</p>
                 </section>
@@ -333,6 +341,7 @@
                   <button class="button button-outline" id="metadata-suggest" type="submit" disabled>Minta saran metadata</button>
                 </form>
                 <pre class="metadata-result" id="metadata-result" aria-live="polite">Saran AI bersifat dugaan dan wajib ditinjau manusia.</pre>
+                <div class="audio-output" id="metadata-speak-wrap" hidden><button class="button button-outline" id="metadata-speak" type="button">Bacakan saran</button><p class="audio-status" id="metadata-speech-status" aria-live="polite">Klik untuk membuat audio; teks saran akan dikirim ke Fish Audio.</p><audio id="metadata-audio" controls preload="none" hidden></audio></div>
               </div>
             </section>
           </div>
