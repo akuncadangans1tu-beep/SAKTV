@@ -12,6 +12,12 @@
     "dev": "node --watch src/server.js",
     "update": "node scripts/update-playlist.js",
     "capture:dens": "node scripts/capture-dens-urls.js",
-    "test": "node --test"
+    "test": "node --test",
+    "cloudflare:dev": "wrangler dev",
+    "cloudflare:deploy": "wrangler deploy --env=",
+    "cloudflare:preview": "wrangler preview"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
   }
 }
