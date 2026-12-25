@@ -68,6 +68,73 @@
           "count": 3
         }
       ]
+    },
+    {
+      "checkedAt": "2026-12-25T01:19:20.957Z",
+      "method": "HTTP GET; repeated HLS playlist progress/segment around 25 seconds, or sustained direct-stream bytes",
+      "candidates": 328,
+      "checked": 328,
+      "available": 142,
+      "unavailable": 186,
+      "availabilityPercent": 43,
+      "bySource": [
+        {
+          "id": "angel-tv",
+          "candidates": 1,
+          "available": 1,
+          "unavailable": 0
+        },
+        {
+          "id": "dens-tv",
+          "candidates": 42,
+          "available": 5,
+          "unavailable": 37
+        },
+        {
+          "id": "dhanytv",
+          "candidates": 192,
+          "available": 115,
+          "unavailable": 77
+        },
+        {
+          "id": "iptv-org",
+          "candidates": 179,
+          "available": 91,
+          "unavailable": 88
+        },
+        {
+          "id": "tvri-official",
+          "candidates": 1,
+          "available": 1,
+          "unavailable": 0
+        }
+      ],
+      "failureKinds": [
+        {
+          "kind": "network_or_dns",
+          "count": 79
+        },
+        {
+          "kind": "access_denied",
+          "count": 55
+        },
+        {
+          "kind": "not_found",
+          "count": 33
+        },
+        {
+          "kind": "upstream_server_error",
+          "count": 10
+        },
+        {
+          "kind": "hls_stalled",
+          "count": 7
+        },
+        {
+          "kind": "other",
+          "count": 2
+        }
+      ]
     }
   ]
 }
