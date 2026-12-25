@@ -30,9 +30,21 @@ HAR dapat memuat cookie/token sesi meskipun tool tidak menyalinnya: simpan file 
 
 Builder mengambil playlist upstream lewat GitHub Contents API dan membaca M3U pilihan dari `sources/`, menggabungkan URL yang sama, mengabaikan URL TVRI Sport lama yang digantikan, lalu melewati stream berformat `.mpd` atau entri yang diberi penanda lisensi/DRM. Pemeriksa memulai dengan playlist HLS dan segmen awal; untuk HLS live, ia memeriksa playlist berulang selama jendela stabilitas 25 detik secara default (interval 1–5 detik menurut target duration), mensyaratkan media sequence/segmen terbaru maju selama jendela itu, dan mengakses segmen terbaru. Untuk HLS VOD, ia memeriksa segmen pada posisi playback sekitar 25 detik bila tersedia. Untuk stream langsung, byte media harus terus diterima selama jendela itu tanpa jeda lebih dari 5 detik. Header user-agent/referer dari opsi sumber ikut dipakai. Hanya hasil berstatus `available` masuk ke `channels.json` dan `indonesia.m3u`; kegagalan, timeout, serta kandidat tanpa hasil dipisahkan di `health-report.json` dengan alasan. Probe ini lebih kuat daripada tes segmen pertama, tetapi tetap bukan playback lewat decoder/player dan tidak menjamin kualitas siaran, izin redistribusi, atau akses di semua wilayah.
 
+## Hak sumber dan lisensi
+
+Status asal dan hak redistribusi setiap sumber dicatat di [`SOURCES.md`](./SOURCES.md). Pemeriksaan availability bukan bukti izin. Repo ini belum memiliki `LICENSE`; jangan menganggap kode atau tautan playlist boleh digunakan ulang. Pemilihan lisensi kode dan verifikasi izin siaran memerlukan keputusan pemilik yang terpisah.
+
+## Keamanan dan pemeriksaan rilis
+
+- Setelah konfigurasi ini dideploy ke Worker, Cloudflare global Rate Limiting binding membatasi maksimal 5 permintaan AI/audio per alamat IP per 60 detik; Preview memakai namespace terpisah. Batas ini mitigasi abuse, bukan autentikasi atau hard cap biaya. CORS juga hanya kebijakan browser, bukan penghalang `curl`.
+- Untuk endpoint OpenRouter, chat hanya menerima `openrouter/free` atau model `:free`; model STT/TTS juga harus berakhiran `:free`. Tetapkan batas pemakaian/alert di akun OpenRouter dan jangan anggap free-tier selalu tersedia.
+- Pull request menjalankan `npm ci`, seluruh tes, dan Wrangler dry-run tanpa deploy. Actions dipin ke commit SHA; Dependabot memeriksa npm dan GitHub Actions setiap minggu.
+- Setelah Pages dan Worker selesai diperbarui, jalankan `npm run smoke:deployment`. Smoke test mengecek halaman Pages, konfigurasi Worker publik, capabilities, CORS, dan penolakan request tanpa persetujuan—tanpa mengirim audio/teks ke provider.
+- Kebijakan pengguna: [Privasi AI & audio](./public/privacy.html). Pelaporan keamanan: [`SECURITY.md`](./SECURITY.md).
+
 ## Mulai lokal
 
-Persyaratan: Node.js 20 atau lebih baru. Tidak ada dependency npm eksternal.
+Persyaratan: Node.js 20 atau lebih baru. Aplikasi runtime memakai modul bawaan Node.js; dependency dev `wrangler` dipakai untuk uji/deploy Cloudflare.
 
 ```bash
 npm test       # tes parser, capture HAR, filter, probe HLS berkelanjutan (respons simulasi), dan M3U
@@ -44,7 +56,7 @@ Pemeriksaan berjalan paralel dengan batas (default: 16 koneksi total dan maksima
 
 Dashboard menyediakan pencarian lokal dengan sinonim Bahasa Indonesia, filter kategori/sumber, salin URL per channel, unduh playlist, serta tombol sinkronisasi manual. Halaman **Tren kesehatan** menyimpan sampai 90 snapshot agregat tanpa URL stream; riwayat mulai terisi setelah refresh baru dan tidak menganggap laporan probe lama sebagai data terkini. **Diagnosis** membandingkan gejala dengan hasil probe, lalu dapat menyalin/mengunduh laporan dukungan yang menyamarkan URL dan kredensial. **Tools & audit** memeriksa struktur/marker M3U, bukan playback pada player. Kartu sumber menunjukkan repositori asal, jenis metadata, catatan hak yang belum diverifikasi, dan waktu pemeriksaan terakhir.
 
-Fitur AI opsional nonaktif jika belum dikonfigurasi. Untuk mengaktifkan AI teks, set `SAKTV_AI_MODEL` dan `SAKTV_AI_API_KEY` untuk endpoint chat-completions kompatibel (`SAKTV_AI_ENDPOINT` opsional; default endpoint OpenAI), atau gunakan endpoint lokal HTTP pada loopback tanpa API key. AI teks tidak dipanggil tanpa persetujuan eksplisit; ringkasan diagnosis hanya diminta jika ada hasil probe yang cocok, masih baru, dan cukup dalam (cek awal saja tidak cukup). Hanya metadata/gejala yang disanitasi dan ringkasan probe yang dikirim—URL stream, query bertoken, cookie, token, serta header autentikasi tidak dikirim. Transkripsi suara adalah izin terpisah: jika pengguna setuju dan merekam, audio mentah dikirim ke OpenRouter/Fish Audio untuk transkripsi, tidak disimpan oleh SAKTV, lalu teksnya bisa diperiksa sebelum dikirim untuk diagnosis. Tombol **Bacakan** juga merupakan tindakan terpisah yang mengirim teks jawaban ke Fish Audio untuk dibuatkan audio MP3; hasil hanya berada di browser. Transkripsi memakai `fish-audio/transcribe-2-pro:free`, sintesis suara memakai `fish-audio/s3-pro:free`, dan keduanya memakai secret OpenRouter yang sama. Model gratis tetap dapat terkena batas atau gangguan penyedia. Saran metadata tidak pernah diterapkan otomatis dan tetap memerlukan tinjauan manusia. Jangan simpan API key di frontend atau repositori.
+Fitur AI opsional nonaktif jika belum dikonfigurasi. Untuk OpenRouter, SAKTV hanya mengizinkan `openrouter/free` atau slug yang berakhiran `:free`; endpoint kompatibel lain dan endpoint lokal mengikuti konfigurasi operator. Set `SAKTV_AI_MODEL` dan `SAKTV_AI_API_KEY` (serta `SAKTV_AI_ENDPOINT` bila diperlukan). AI teks tidak dipanggil tanpa persetujuan eksplisit; ringkasan diagnosis hanya diminta jika ada hasil probe yang cocok, masih baru, dan cukup dalam (cek awal saja tidak cukup). Hanya metadata/gejala yang disanitasi dan ringkasan probe yang dikirim—URL stream, query bertoken, cookie, token, serta header autentikasi tidak dikirim. Transkripsi suara adalah izin terpisah: jika pengguna setuju dan merekam, audio mentah dikirim ke OpenRouter/Fish Audio untuk transkripsi, tidak disimpan oleh SAKTV, lalu teksnya bisa diperiksa sebelum dikirim untuk diagnosis. Tombol **Bacakan** juga merupakan tindakan terpisah yang mengirim teks jawaban ke Fish Audio untuk dibuatkan audio MP3; hasil hanya berada di browser. Transkripsi memakai `fish-audio/transcribe-2-pro:free`, sintesis suara memakai `fish-audio/s3-pro:free`, dan kedua endpoint audio menolak slug model berbayar. Model gratis tetap dapat terkena batas atau gangguan penyedia. Saran metadata tidak pernah diterapkan otomatis dan tetap memerlukan tinjauan manusia. Jangan simpan API key di frontend atau repositori.
 
 Tombol sinkronisasi manual memanggil GitHub API dari server Node; **jangan mengekspos endpoint sinkronisasi ke internet tanpa proteksi**. Jika menjalankan server secara publik, atur token rahasia dan isi token saat diminta UI:
 
@@ -81,7 +93,7 @@ Repo ini disiapkan untuk layar **Workers Builds**: Worker `src/cloudflare-worker
 
 Pada Cloudflare **Workers Builds**, hubungkan repo ini dan branch `main`, dengan root repo sebagai build root. Gunakan:
 
-- Build command: `npm test` (opsional, tetapi disarankan agar deploy hanya lanjut jika tes lulus; aset tidak perlu dibangun ulang).
+- Build command: `npm ci && npm test` (agar dependency terkunci terpasang dan deploy hanya lanjut jika tes lulus; aset tidak perlu dibangun ulang).
 - Deploy command: `npm run cloudflare:deploy`
 - Preview command: `npx wrangler preview` (Worker Previews terisolasi per branch).
 - Aktifkan Preview builds bila ingin deployment preview untuk branch/PR.
@@ -96,7 +108,7 @@ Di **Workers & Pages → saktv-dashboard → Settings → Variables and Secrets*
 
 Setelah deploy, gunakan domain Worker (`*.workers.dev`) dan cek `/api/capabilities`; `ai.enabled` akan `true` jika ketiga nilai AI valid. API key tetap di server, bukan browser. Diagnosis AI masih memerlukan persetujuan eksplisit dan probe yang cocok, baru, serta cukup. Pembaruan katalog tetap lewat workflow GitHub Actions. Free-tier dan kuota provider dapat berubah.
 
-API audio Worker memakai secret `SAKTV_AI_API_KEY` yang sama: `POST /api/audio/transcriptions` menerima rekaman (maksimal 30 detik di UI dan 5 MB di server) setelah persetujuan, lalu mengembalikan transkrip untuk ditinjau; `POST /api/audio/speech` mengubah teks menjadi MP3 setelah pengguna menekan tombol **Bacakan**. Model default-nya `fish-audio/transcribe-2-pro:free` dan `fish-audio/s3-pro:free`. Batasnya 5 permintaan AI per menit per alamat klien (bersama endpoint AI lain), teks TTS maksimal 2.000 karakter, hasil audio maksimal 10 MB, dan permintaan audio dibatasi waktu 55 detik. Audio mentah tidak disimpan oleh SAKTV. Untuk GitHub Pages, isi `window.SAKTV_API_BASE_URL` pada `public/api-config.js` dengan origin Worker; API key tidak boleh dimasukkan ke file itu.
+API audio Worker memakai secret `SAKTV_AI_API_KEY` yang sama: `POST /api/audio/transcriptions` menerima rekaman (maksimal 30 detik di UI dan 5 MB di server) setelah persetujuan, lalu mengembalikan transkrip untuk ditinjau; `POST /api/audio/speech` mengubah teks menjadi MP3 setelah pengguna menekan tombol **Bacakan**. Model default-nya `fish-audio/transcribe-2-pro:free` dan `fish-audio/s3-pro:free`. Batasnya 5 permintaan AI per 60 detik per alamat IP melalui Cloudflare global rate limit (bersama endpoint AI lain; implementasi lokal memakai fallback per-isolate), teks TTS maksimal 2.000 karakter, hasil audio maksimal 10 MB, dan permintaan audio dibatasi waktu 55 detik. Audio mentah tidak disimpan oleh SAKTV. Untuk GitHub Pages, isi `window.SAKTV_API_BASE_URL` pada `public/api-config.js` dengan origin Worker; API key tidak boleh dimasukkan ke file itu.
 
 Untuk uji lokal, salin `.dev.vars.example` menjadi `.dev.vars`, isi nilai lokal tanpa meng-commit file itu, lalu jalankan `npm run cloudflare:dev`. `.dev.vars` sudah diabaikan Git. Perintah ini menjalankan Worker lokal; untuk menerbitkan ke Cloudflare gunakan perintah deploy di atas.
 

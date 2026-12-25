@@ -252,6 +252,16 @@ test('adapter AI mewajibkan consent dan mengirim payload terbatas yang sudah dis
   assert.equal(aiCapabilities(environment).consentRequired, true);
   assert.equal(aiCapabilities({
     ...environment,
+    SAKTV_AI_ENDPOINT: 'https://openrouter.ai/api/v1/chat/completions',
+    SAKTV_AI_MODEL: 'openrouter/free',
+  }).enabled, true);
+  assert.equal(aiCapabilities({
+    ...environment,
+    SAKTV_AI_ENDPOINT: 'https://openrouter.ai/api/v1/chat/completions',
+    SAKTV_AI_MODEL: 'provider/paid-model',
+  }).enabled, false);
+  assert.equal(aiCapabilities({
+    ...environment,
     SAKTV_AI_ENDPOINT: 'https://assistant.example.test/v1/chat/completions?token=url-secret',
   }).enabled, false);
   assert.equal(aiCapabilities({

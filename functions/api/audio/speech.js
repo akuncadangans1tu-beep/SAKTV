@@ -15,7 +15,7 @@ export async function onRequestPost(context) {
     if (typeof body.text !== 'string') {
       return jsonResponse({ error: 'Teks untuk dibacakan tidak valid.' }, 400);
     }
-    const retryAfterSeconds = aiRateLimit(context.request);
+    const retryAfterSeconds = await aiRateLimit(context.request, context.env);
     if (retryAfterSeconds) {
       return jsonResponse({ error: 'Batas permintaan AI tercapai.', retryAfterSeconds }, 429, {
         'Retry-After': String(retryAfterSeconds),

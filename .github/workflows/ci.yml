@@ -1,0 +1,56 @@
+name: Test SAKTV changes
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'src/**'
+      - 'functions/**'
+      - 'scripts/**'
+      - 'sources/**'
+      - 'test/**'
+      - 'public/**'
+      - 'wrangler.toml'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/**'
+      - '.github/dependabot.yml'
+      - '.dev.vars.example'
+      - 'README.md'
+      - 'SECURITY.md'
+      - 'SOURCES.md'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: saktv-ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Test and validate Worker bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
+
+      - name: Check JavaScript syntax
+        run: git ls-files -z -- '*.js' | xargs -0 -n1 node --check
+
+      - name: Validate Cloudflare Worker bundle without deploying
+        run: npm run cloudflare:deploy -- --dry-run

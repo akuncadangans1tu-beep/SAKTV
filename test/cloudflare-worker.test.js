@@ -12,7 +12,7 @@ function request(path, method = 'GET', origin = '') {
 test('Cloudflare Worker routes API requests without exposing configured secrets', async () => {
   const response = await worker.fetch(request('/api/capabilities'), {
     SAKTV_AI_ENDPOINT: 'https://openrouter.ai/api/v1/chat/completions',
-    SAKTV_AI_MODEL: 'provider/model-slug',
+    SAKTV_AI_MODEL: 'openrouter/free',
     SAKTV_AI_API_KEY: 'worker-secret-key',
     ASSETS: { fetch: async () => new Response('unexpected asset request', { status: 500 }) },
   });
@@ -98,6 +98,42 @@ test('Cloudflare Worker exposes the API to GitHub Pages and routes consented aud
   assert.equal(providerRequests[0].url, 'https://openrouter.ai/api/v1/audio/transcriptions');
   assert.equal(providerRequests[1].url, 'https://openrouter.ai/api/v1/audio/speech');
   assert.equal(providerRequests.every(({ headers }) => headers.Authorization === 'Bearer audio-worker-secret'), true);
+});
+
+test('Cloudflare Worker enforces its configured global rate limit before contacting audio providers', async () => {
+  let providerCalls = 0;
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => {
+    providerCalls += 1;
+    return new Response('unexpected provider call', { status: 500 });
+  };
+  try {
+    const request = new Request('https://saktv.example/api/audio/speech', {
+      method: 'POST',
+      headers: {
+        Origin: 'https://akuncadangans1tu-beep.github.io',
+        'CF-Connecting-IP': '198.51.100.88',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ text: 'Halo', consentToAI: true }),
+    });
+    const response = await worker.fetch(request, {
+      SAKTV_AI_API_KEY: 'not-used-test-secret',
+      SAKTV_AI_RATE_LIMITER: {
+        limit: async ({ key }) => {
+          assert.equal(key, '198.51.100.88');
+          return { success: false };
+        },
+      },
+      ASSETS: { fetch: async () => new Response('unexpected asset request', { status: 500 }) },
+    });
+    assert.equal(response.status, 429);
+    assert.equal(response.headers.get('retry-after'), '60');
+    assert.equal(response.headers.get('access-control-allow-origin'), 'https://akuncadangans1tu-beep.github.io');
+    assert.equal(providerCalls, 0);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
 });
 
 test('Cloudflare Worker serves health directly and delegates static paths to the assets binding', async () => {
