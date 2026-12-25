@@ -44,7 +44,7 @@ Status asal dan hak redistribusi setiap sumber dicatat di [`SOURCES.md`](./SOURC
 
 ## Mulai lokal
 
-Persyaratan: Node.js 20 atau lebih baru. Aplikasi runtime memakai modul bawaan Node.js; dependency dev `wrangler` dipakai untuk uji/deploy Cloudflare.
+Persyaratan: Node.js 22.19.0 atau lebih baru (dibutuhkan Wrangler 4.177.0). Aplikasi runtime memakai modul bawaan Node.js; dependency dev `wrangler` dipakai untuk uji/deploy Cloudflare.
 
 ```bash
 npm test       # tes parser, capture HAR, filter, probe HLS berkelanjutan (respons simulasi), dan M3U
