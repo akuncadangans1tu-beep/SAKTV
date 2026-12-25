@@ -10,4 +10,4 @@ run_worker_first = ["/api/*", "/health"]
 
 [previews.vars]
 SAKTV_AI_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions"
-SAKTV_AI_MODEL = "google/gemma-4-31b-it:free"
+SAKTV_AI_MODEL = "openrouter/free"
