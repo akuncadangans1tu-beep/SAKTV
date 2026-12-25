@@ -28,10 +28,11 @@ const audioUiState = {
 };
 
 const API_BASE_URL = String(globalThis.SAKTV_API_BASE_URL || '').trim();
+const USE_CONFIGURED_API_BASE = location.hostname === 'akuncadangans1tu-beep.github.io';
 
 function apiUrl(path) {
   const apiPath = String(path || '').replace(/^\.?\/+/, '');
-  if (API_BASE_URL) {
+  if (API_BASE_URL && USE_CONFIGURED_API_BASE) {
     let configuredBase;
     try {
       configuredBase = new URL(API_BASE_URL);
