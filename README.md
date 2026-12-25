@@ -81,10 +81,10 @@ Pada Cloudflare **Workers Builds**, hubungkan repo ini dan branch `main`, dengan
 
 - Build command: `npm test` (opsional, tetapi disarankan agar deploy hanya lanjut jika tes lulus; aset tidak perlu dibangun ulang).
 - Deploy command: `npm run cloudflare:deploy`
-- Preview command: `npm run cloudflare:preview`
+- Preview command: `npx wrangler preview` (Worker Previews terisolasi per branch).
 - Aktifkan Preview builds bila ingin deployment preview untuk branch/PR.
 
-Nama Worker production adalah `saktv-dashboard`; environment `preview` menerbitkan Worker terpisah bernama `saktv-dashboard-preview` sesuai `wrangler.toml`.
+Nama Worker production adalah `saktv-dashboard`; perintah preview menerbitkan Preview terpisah untuk branch yang sedang dibangun.
 
 Di **Workers & Pages → saktv-dashboard → Settings → Variables and Secrets**, isi untuk Production (dan Preview bila ingin AI tersedia di preview):
 
