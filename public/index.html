@@ -272,12 +272,13 @@
                   <label class="form-field"><span>Gejala/pesan error (jangan tempel URL atau token)</span><textarea id="diagnosis-symptoms" name="symptoms" maxlength="400" rows="3" placeholder="Contoh: gambar berhenti, audio masih ada, lalu player reconnect…"></textarea></label>
                   <div class="audio-input-panel" id="audio-input-panel" hidden>
                     <p>Rekam gejala dengan suara. Audio hanya dikirim untuk transkripsi setelah kamu menyetujuinya, lalu teksnya bisa kamu periksa sebelum analisis.</p>
-                    <label class="check-field ai-consent"><input id="audio-transcription-consent" type="checkbox" /><span>Untuk rekaman ini, saya setuju mengirim audio ke Fish Audio melalui OpenRouter untuk transkripsi. SAKTV tidak menyimpan rekaman.</span></label>
+                    <label class="check-field ai-consent"><input id="audio-transcription-consent" type="checkbox" /><span>Untuk rekaman ini, saya setuju mengirim audio ke Fish Audio melalui OpenRouter untuk transkripsi. SAKTV tidak menyimpan rekaman; pengolahan/retensi penyedia mengikuti kebijakan mereka. Jangan sertakan data sensitif.</span></label>
+                    <p class="privacy-note"><a href="./privacy.html" target="_blank" rel="noreferrer">Baca kebijakan privasi AI &amp; audio</a></p>
                     <div class="audio-control-row"><button class="button button-outline" id="audio-record-start" type="button">Mulai rekam</button><button class="button button-quiet" id="audio-record-stop" type="button" disabled>Selesai &amp; transkrip</button></div>
                     <p class="audio-status" id="audio-input-status" aria-live="polite">Maksimal 30 detik per rekaman.</p>
                   </div>
-                  <label class="check-field ai-consent" id="diagnosis-ai-consent-wrap" hidden><input id="diagnosis-ai-consent" name="consentToAI" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama kanal, detail perangkat/gejala yang disamarkan, dan ringkasan health probe ke AI yang dikonfigurasi server. Ringkasan hanya diminta jika hasil probe masih baru dan cukup dalam; cek awal saja belum cukup.</span></label>
-                  <p class="privacy-note">Diagnosis lokal tidak mengirim data. URL stream, header, cookie, dan token tidak dimasukkan ke laporan dukungan.</p>
+                  <label class="check-field ai-consent" id="diagnosis-ai-consent-wrap" hidden><input id="diagnosis-ai-consent" name="consentToAI" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama kanal, detail perangkat/gejala yang disamarkan, dan ringkasan health probe ke AI yang dikonfigurasi server. Ringkasan hanya diminta jika hasil probe masih baru dan cukup dalam; cek awal saja belum cukup. Kebijakan pemrosesan penyedia berlaku.</span></label>
+                  <p class="privacy-note">Diagnosis lokal tidak mengirim data. URL stream, header, cookie, dan token tidak dimasukkan ke laporan dukungan. <a href="./privacy.html" target="_blank" rel="noreferrer">Privasi AI &amp; audio</a></p>
                   <button class="button button-primary" id="diagnosis-submit" type="submit">Analisis gejala</button>
                 </form>
                 <section class="tool-card result-card" id="diagnosis-result" aria-live="polite" hidden>
@@ -337,7 +338,7 @@
                 <div class="tool-card-heading"><div><h3>Saran metadata AI</h3><p>AI hanya menyarankan nama, kategori, atau TVG ID. Tidak ada perubahan yang diterapkan otomatis.</p></div><span class="ai-state" id="ai-capability-status">AI opsional: memeriksa konfigurasi…</span></div>
                 <form id="metadata-form" class="metadata-form">
                   <label class="form-field"><span>Kanal untuk ditinjau</span><select id="metadata-channel" required><option value="">Pilih kanal…</option></select></label>
-                  <label class="check-field" id="metadata-ai-consent-wrap" hidden><input id="metadata-ai-consent" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama, TVG ID, kategori, dan atribusi sumber kanal ini ke AI yang dikonfigurasi server (tanpa URL stream).</span></label>
+                  <label class="check-field" id="metadata-ai-consent-wrap" hidden><input id="metadata-ai-consent" type="checkbox" /><span>Untuk permintaan ini, saya setuju mengirim nama, TVG ID, kategori, dan atribusi sumber kanal ini ke AI yang dikonfigurasi server (tanpa URL stream). Kebijakan pemrosesan penyedia berlaku.</span></label>
                   <button class="button button-outline" id="metadata-suggest" type="submit" disabled>Minta saran metadata</button>
                 </form>
                 <pre class="metadata-result" id="metadata-result" aria-live="polite">Saran AI bersifat dugaan dan wajib ditinjau manusia.</pre>
@@ -349,7 +350,7 @@
           <footer class="page-footer">
             <div class="footer-brand"><span class="footer-brand-mark">S</span><span>SAKTV <small>Indonesia</small></span></div>
             <p>SAKTV hanya mengindeks tautan playlist. Kami tidak meng-host atau mem-proxy siaran video. Hak cipta dan ketersediaan stream berada pada pemilik sumber masing-masing.</p>
-            <a href="https://github.com/akuncadangans1tu-beep/SAKTV" target="_blank" rel="noreferrer">Tentang proyek <span aria-hidden="true">↗</span></a>
+            <div class="footer-links"><a href="./privacy.html">Privasi AI &amp; audio</a><a href="https://github.com/akuncadangans1tu-beep/SAKTV" target="_blank" rel="noreferrer">Tentang proyek <span aria-hidden="true">↗</span></a></div>
           </footer>
         </div>
       </main>

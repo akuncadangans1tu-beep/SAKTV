@@ -68,7 +68,7 @@ export async function readJsonBody(request, maxBytes = 8 * 1024) {
   return body;
 }
 
-export function aiRateLimit(request) {
+function localAiRateLimit(request) {
   const address = request.headers.get('CF-Connecting-IP') || 'unknown';
   const now = Date.now();
   const recent = (aiRequestsByAddress.get(address) || [])
@@ -85,6 +85,23 @@ export function aiRateLimit(request) {
     }
   }
   return 0;
+}
+
+export async function aiRateLimit(request, environment = {}) {
+  const limiter = environment?.SAKTV_AI_RATE_LIMITER;
+  if (typeof limiter?.limit !== 'function') return localAiRateLimit(request);
+
+  const address = request.headers.get('CF-Connecting-IP') || 'unknown';
+  let result;
+  try {
+    result = await limiter.limit({ key: address });
+  } catch {
+    throw httpError('Pembatasan permintaan AI sedang tidak tersedia.', 503);
+  }
+  if (typeof result?.success !== 'boolean') {
+    throw httpError('Pembatasan permintaan AI sedang tidak tersedia.', 503);
+  }
+  return result.success ? 0 : Math.ceil(AI_RATE_LIMIT_WINDOW_MS / 1_000);
 }
 
 export async function readHealthReport(context) {

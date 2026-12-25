@@ -86,11 +86,18 @@ function configuredEndpoint(environment) {
   }
 }
 
+function modelAllowedForEndpoint(endpoint, model) {
+  if (!endpoint || !model) return false;
+  const hostname = new URL(endpoint.url).hostname.toLowerCase();
+  const isOpenRouter = hostname === 'openrouter.ai' || hostname.endsWith('.openrouter.ai');
+  return !isOpenRouter || model === 'openrouter/free' || model.endsWith(':free');
+}
+
 function assistantConfig(environment = process.env) {
   const endpoint = configuredEndpoint(environment);
   const model = String(environment.SAKTV_AI_MODEL || '').trim().slice(0, 120);
   const apiKey = String(environment.SAKTV_AI_API_KEY || '').trim();
-  const enabled = Boolean(endpoint && model && (apiKey || endpoint.loopback));
+  const enabled = Boolean(endpoint && model && modelAllowedForEndpoint(endpoint, model) && (apiKey || endpoint.loopback));
   return { endpoint, model, apiKey, enabled };
 }
 

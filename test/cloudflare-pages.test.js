@@ -7,7 +7,7 @@ import { onRequestPost as postRefresh } from '../functions/api/refresh.js';
 
 const AI_ENVIRONMENT = {
   SAKTV_AI_ENDPOINT: 'https://openrouter.ai/api/v1/chat/completions',
-  SAKTV_AI_MODEL: 'provider/model-slug',
+  SAKTV_AI_MODEL: 'openrouter/free',
   SAKTV_AI_API_KEY: 'cloudflare-secret-key',
 };
 

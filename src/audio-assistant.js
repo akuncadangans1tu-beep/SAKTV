@@ -32,12 +32,15 @@ function configuredAudio(environment = {}) {
   };
 }
 
+function isFreeAudioModel(model) {
+  return model.endsWith(':free');
+}
+
 export function audioCapabilities(environment = {}) {
   const configured = configuredAudio(environment);
-  const enabled = Boolean(configured.apiKey);
   return {
-    transcription: enabled,
-    speech: enabled,
+    transcription: Boolean(configured.apiKey && isFreeAudioModel(configured.transcriptionModel)),
+    speech: Boolean(configured.apiKey && isFreeAudioModel(configured.speechModel)),
     consentRequired: true,
   };
 }
@@ -45,6 +48,12 @@ export function audioCapabilities(environment = {}) {
 function assertConsentAndKey(consentToAI, apiKey) {
   if (consentToAI !== true) throw serviceError('Persetujuan untuk menggunakan layanan audio diperlukan.', 400);
   if (!apiKey) throw serviceError('Layanan audio belum dikonfigurasi pada server.', 503);
+}
+
+function assertFreeAudioModel(model, label) {
+  if (!isFreeAudioModel(model)) {
+    throw serviceError(`${label} dinonaktifkan: hanya slug model OpenRouter berakhiran :free yang diizinkan.`, 503);
+  }
 }
 
 async function upstreamError(response, label) {
@@ -94,6 +103,7 @@ async function readAudioResponse(response) {
 export async function transcribeAudio({ file, consentToAI = false, environment = {}, fetchImpl = globalThis.fetch } = {}) {
   const configured = configuredAudio(environment);
   assertConsentAndKey(consentToAI, configured.apiKey);
+  assertFreeAudioModel(configured.transcriptionModel, 'Transkripsi');
   if (!file || typeof file.arrayBuffer !== 'function' || !Number.isFinite(file.size) || file.size <= 0) {
     throw serviceError('Rekaman audio kosong atau tidak valid.', 400);
   }
@@ -148,6 +158,7 @@ export async function transcribeAudio({ file, consentToAI = false, environment =
 export async function synthesizeSpeech({ text, consentToAI = false, environment = {}, fetchImpl = globalThis.fetch } = {}) {
   const configured = configuredAudio(environment);
   assertConsentAndKey(consentToAI, configured.apiKey);
+  assertFreeAudioModel(configured.speechModel, 'Sintesis suara');
   const input = String(text ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, ' ').trim();
   if (!input) throw serviceError('Tidak ada teks untuk dibacakan.', 400);
   if (input.length > MAX_SPEECH_TEXT_CHARS) throw serviceError('Teks terlalu panjang untuk dibacakan (maksimal 2.000 karakter).', 413);

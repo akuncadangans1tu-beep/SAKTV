@@ -16,7 +16,7 @@ export async function onRequestPost(context) {
       return jsonResponse({ error: 'Asisten AI belum dikonfigurasi pada server.' }, 503);
     }
 
-    const retryAfterSeconds = aiRateLimit(context.request);
+    const retryAfterSeconds = await aiRateLimit(context.request, context.env);
     if (retryAfterSeconds) {
       return jsonResponse({ error: 'Batas permintaan AI tercapai.', retryAfterSeconds }, 429, {
         'Retry-After': String(retryAfterSeconds),

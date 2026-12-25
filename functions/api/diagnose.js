@@ -26,7 +26,7 @@ export async function onRequestPost(context) {
       if (!diagnosis.aiEligible) {
         aiStatus = 'insufficient-data';
       } else {
-        const retryAfterSeconds = aiRateLimit(context.request);
+        const retryAfterSeconds = await aiRateLimit(context.request, context.env);
         if (retryAfterSeconds) {
           return jsonResponse({
             error: 'Batas permintaan AI tercapai.',

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,follow" />
+  <title>Privasi AI &amp; Audio · SAKTV</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0a111d; color: #edf4f9; }
+    body { max-width: 820px; margin: 0 auto; padding: 32px 20px 60px; line-height: 1.65; }
+    a { color: #71d9c4; }
+    h1, h2 { line-height: 1.25; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+    h2 { margin-top: 2rem; font-size: 1.2rem; }
+    p, li { color: #c0ced8; }
+    .notice { padding: 14px 16px; border: 1px solid #31555c; border-radius: 10px; background: #10202b; }
+  </style>
+</head>
+<body>
+  <p><a href="./#/diagnosis">← Kembali ke SAKTV</a></p>
+  <h1>Privasi AI &amp; Audio</h1>
+  <p class="notice">Diagnosis lokal tidak mengirim data ke AI. Setiap pengiriman ke layanan AI atau audio memerlukan tindakan/persetujuan tersendiri.</p>
+
+  <h2>Data yang dikirim</h2>
+  <ul>
+    <li><strong>Diagnosis AI:</strong> setelah persetujuan, SAKTV mengirim gejala dan metadata yang telah disanitasi beserta ringkasan probe yang memenuhi syarat ke Worker, lalu ke layanan AI yang dikonfigurasi.</li>
+    <li><strong>Transkripsi:</strong> setelah persetujuan dan izin mikrofon, rekaman dikirim melalui Worker ke OpenRouter/Fish Audio. Transkrip ditampilkan di kolom gejala untuk ditinjau; transkrip tidak otomatis dikirim untuk diagnosis.</li>
+    <li><strong>Bacakan:</strong> saat tombol ini ditekan, teks jawaban/saran dikirim melalui Worker ke OpenRouter/Fish Audio untuk dibuat menjadi audio.</li>
+    <li>Worker memakai alamat IP permintaan untuk menerapkan batas frekuensi. Browser tidak menerima API key.</li>
+  </ul>
+
+  <h2>Penyimpanan dan penyedia eksternal</h2>
+  <p>Kode SAKTV tidak menyimpan rekaman atau audio hasil ke penyimpanan aplikasi; rekaman sementara berada di memori browser selama proses. Namun, permintaan melewati Cloudflare dan penyedia AI/audio eksternal. Cara penyedia menangani, mencatat, atau menyimpan data mengikuti kebijakan mereka masing-masing; SAKTV tidak dapat menjamin kebijakan retensi penyedia.</p>
+  <p>Jangan masukkan kata sandi, token, cookie, alamat stream privat, data kesehatan sensitif, atau informasi pribadi yang tidak diperlukan. Hindari mengirim gejala yang dapat mengidentifikasi orang lain.</p>
+
+  <h2>Pilihan pengguna</h2>
+  <ul>
+    <li>Kamu dapat memakai diagnosis lokal tanpa menyetujui AI.</li>
+    <li>Persetujuan transkripsi hanya untuk rekaman tersebut; kamu dapat membatalkannya saat merekam dan rekaman akan dibuang sebelum dikirim.</li>
+    <li>Teks transkripsi dapat diperiksa dan diedit sebelum analisis.</li>
+    <li>Tombol Bacakan adalah tindakan terpisah. Setelah permintaan dikirim ke penyedia, SAKTV tidak dapat menariknya kembali.</li>
+  </ul>
+
+  <h2>Keterbatasan</h2>
+  <p>Model bertanda gratis dapat terkena batas kapasitas, kuota, atau berubah sewaktu-waktu. Fitur AI/audio opsional dapat gagal tanpa menghilangkan diagnosis lokal. Lihat kebijakan terbaru OpenRouter dan Fish Audio sebelum mengirim data.</p>
+
+  <p><a href="https://github.com/akuncadangans1tu-beep/SAKTV">Repositori SAKTV</a></p>
+</body>
+</html>

@@ -21,6 +21,15 @@ test('audio capabilities expose availability only and never the API key', () => 
     consentRequired: true,
   });
   assert.equal(JSON.stringify(capabilities).includes(environment.SAKTV_AI_API_KEY), false);
+  assert.deepEqual(audioCapabilities({
+    ...environment,
+    SAKTV_STT_MODEL: 'fish-audio/transcribe-2-pro',
+    SAKTV_TTS_MODEL: 'fish-audio/s3-pro:free',
+  }), {
+    transcription: false,
+    speech: true,
+    consentRequired: true,
+  });
 });
 
 test('transcription requires explicit consent and a configured server-side key', async () => {
@@ -58,6 +67,30 @@ test('transcription forwards a bounded audio file to Fish Audio via OpenRouter a
   assert.equal(atob(requestBody.input_audio.data), 'sample audio');
   assert.deepEqual(result, { text: 'Suara berhenti setelah dua puluh detik.' });
   assert.equal(JSON.stringify(result).includes(environment.SAKTV_AI_API_KEY), false);
+});
+
+test('audio endpoints refuse paid model overrides before contacting OpenRouter', async () => {
+  let calls = 0;
+  const fetchImpl = async () => { calls += 1; return Response.json({ text: 'unused' }); };
+  await assert.rejects(
+    transcribeAudio({
+      file: audioBlob(),
+      consentToAI: true,
+      environment: { ...environment, SAKTV_STT_MODEL: 'fish-audio/transcribe-2-pro' },
+      fetchImpl,
+    }),
+    (error) => error.statusCode === 503 && /:free/.test(error.message),
+  );
+  await assert.rejects(
+    synthesizeSpeech({
+      text: 'Halo',
+      consentToAI: true,
+      environment: { ...environment, SAKTV_TTS_MODEL: 'fish-audio/s3-pro' },
+      fetchImpl,
+    }),
+    (error) => error.statusCode === 503 && /:free/.test(error.message),
+  );
+  assert.equal(calls, 0);
 });
 
 test('transcription rejects non-audio and oversized uploads before contacting the provider', async () => {

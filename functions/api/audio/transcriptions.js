@@ -62,7 +62,7 @@ export async function onRequestPost(context) {
       return jsonResponse({ error: 'Ukuran rekaman terlalu besar (maksimal 5 MB).' }, 413);
     }
 
-    const retryAfterSeconds = aiRateLimit(context.request);
+    const retryAfterSeconds = await aiRateLimit(context.request, context.env);
     if (retryAfterSeconds) {
       return jsonResponse({ error: 'Batas permintaan AI tercapai.', retryAfterSeconds }, 429, {
         'Retry-After': String(retryAfterSeconds),
