@@ -84,7 +84,7 @@ Pada Cloudflare **Workers Builds**, hubungkan repo ini dan branch `main`, dengan
 - Preview command: `npx wrangler preview` (Worker Previews terisolasi per branch).
 - Aktifkan Preview builds bila ingin deployment preview untuk branch/PR.
 
-Nama Worker production adalah `saktv-dashboard`; perintah preview menerbitkan Preview terpisah untuk branch yang sedang dibangun.
+Nama Worker production adalah `saktv-dashboard`; perintah preview menerbitkan Preview terpisah untuk branch yang sedang dibangun. `preview_urls = true` di `wrangler.toml` menyalakan URL Preview `workers.dev`; konfigurasi ini harus diterbitkan dari branch production (`main`) sebelum URL Preview muncul. Deploy tersebut juga memperbarui Worker Production, jadi lakukan setelah siap.
 
 Di **Workers & Pages → saktv-dashboard → Settings → Variables and Secrets**, isi untuk Production (dan Preview bila ingin AI tersedia di preview):
 
