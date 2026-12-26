@@ -65,9 +65,9 @@ export async function smokeDeployment({
   assert.equal(typeof capabilities.audio?.speech, 'boolean');
   assert.doesNotMatch(JSON.stringify(capabilities), /(?:sk-or-v1-|SAKTV_AI_API_KEY\s*=)/i, 'Capabilities tidak boleh membocorkan secret.');
   if (requireAi) {
-    assert.equal(capabilities.ai.enabled, true, 'AI Production harus terkonfigurasi.');
-    assert.equal(capabilities.audio.transcription, true, 'STT Production harus terkonfigurasi.');
-    assert.equal(capabilities.audio.speech, true, 'TTS Production harus terkonfigurasi.');
+    assert.equal(capabilities.ai.enabled, true, 'AI Worker Production belum aktif; periksa endpoint/model dan secret SAKTV_AI_API_KEY di environment Production.');
+    assert.equal(capabilities.audio.transcription, true, 'STT Worker Production belum aktif; periksa secret SAKTV_AI_API_KEY dan model berakhiran :free.');
+    assert.equal(capabilities.audio.speech, true, 'TTS Worker Production belum aktif; periksa secret SAKTV_AI_API_KEY dan model berakhiran :free.');
   }
 
   const preflight = await fetchImpl(new URL('/api/audio/speech', workerBase), {
@@ -107,6 +107,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     requireAi: process.env.SAKTV_SMOKE_REQUIRE_AI === 'true',
   }).then((result) => {
     console.log('Smoke test deployment lulus (tanpa memanggil provider AI/audio).');
+    const disabled = [
+      !result.aiEnabled && 'AI teks',
+      !result.transcriptionEnabled && 'transkripsi',
+      !result.speechEnabled && 'sintesis suara',
+    ].filter(Boolean);
+    if (disabled.length) {
+      console.warn(`Peringatan: Worker melaporkan fitur nonaktif: ${disabled.join(', ')}. Pemeriksaan integrasi lulus, tetapi fitur tersebut belum tersedia.`);
+    }
     console.log(JSON.stringify(result, null, 2));
   }).catch((error) => {
     console.error(`Smoke test deployment gagal: ${error.message}`);

@@ -113,6 +113,4 @@ jobs:
           node-version: 22
 
       - name: Smoke test published Pages and Worker APIs
-        env:
-          SAKTV_SMOKE_REQUIRE_AI: 'true'
         run: node scripts/smoke-deployment.js

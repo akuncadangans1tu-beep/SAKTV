@@ -10,7 +10,7 @@ function response(body, status = 200, headers = {}) {
   return new Response(body, { status, headers });
 }
 
-test('deployment smoke test verifies Pages config, Worker CORS, capabilities, and no-consent guard only', async () => {
+function mockDeployment({ aiEnabled = true, transcriptionEnabled = true, speechEnabled = true } = {}) {
   const calls = [];
   const fetchImpl = async (input, options = {}) => {
     const url = new URL(input);
@@ -22,8 +22,8 @@ test('deployment smoke test verifies Pages config, Worker CORS, capabilities, an
     }
     if (url.href === `${workerUrl}/api/capabilities`) {
       return Response.json({
-        ai: { enabled: true },
-        audio: { transcription: true, speech: true },
+        ai: { enabled: aiEnabled },
+        audio: { transcription: transcriptionEnabled, speech: speechEnabled },
       }, { headers: { 'Access-Control-Allow-Origin': pagesOrigin } });
     }
     if (url.href === `${workerUrl}/api/audio/speech` && method === 'OPTIONS') {
@@ -41,7 +41,11 @@ test('deployment smoke test verifies Pages config, Worker CORS, capabilities, an
     }
     throw new Error(`Unexpected smoke-test request: ${method} ${url.href}`);
   };
+  return { calls, fetchImpl };
+}
 
+test('deployment smoke test verifies Pages config, Worker CORS, capabilities, and no-consent guard only', async () => {
+  const { calls, fetchImpl } = mockDeployment();
   const result = await smokeDeployment({ workerUrl, pagesUrl, fetchImpl, requireAi: true });
   assert.deepEqual(result, {
     pages: pagesUrl,
@@ -53,6 +57,25 @@ test('deployment smoke test verifies Pages config, Worker CORS, capabilities, an
   assert.equal(calls.length, 5);
   const speechCall = calls.find(({ url, method }) => url.pathname === '/api/audio/speech' && method === 'POST');
   assert.deepEqual(JSON.parse(speechCall.options.body), { text: 'smoke test', consentToAI: false });
+});
+
+test('deployment smoke test passes core checks when optional AI is disabled, but strict mode still fails', async () => {
+  const mock = mockDeployment({ aiEnabled: false, transcriptionEnabled: false, speechEnabled: false });
+  const result = await smokeDeployment({ workerUrl, pagesUrl, fetchImpl: mock.fetchImpl });
+  assert.equal(result.aiEnabled, false);
+  assert.equal(result.transcriptionEnabled, false);
+  assert.equal(result.speechEnabled, false);
+  assert.equal(mock.calls.length, 5);
+
+  await assert.rejects(
+    smokeDeployment({
+      workerUrl,
+      pagesUrl,
+      fetchImpl: mockDeployment({ aiEnabled: false }).fetchImpl,
+      requireAi: true,
+    }),
+    /AI Worker Production belum aktif/i,
+  );
 });
 
 test('deployment smoke test rejects a mismatched Pages origin before making requests', async () => {
