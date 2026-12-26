@@ -39,7 +39,7 @@ Status asal dan hak redistribusi setiap sumber dicatat di [`SOURCES.md`](./SOURC
 - Setelah konfigurasi ini dideploy ke Worker, Cloudflare global Rate Limiting binding membatasi maksimal 5 permintaan AI/audio per alamat IP per 60 detik; Preview memakai namespace terpisah. Batas ini mitigasi abuse, bukan autentikasi atau hard cap biaya. CORS juga hanya kebijakan browser, bukan penghalang `curl`.
 - Untuk endpoint OpenRouter, chat hanya menerima `openrouter/free` atau model `:free`; model STT/TTS juga harus berakhiran `:free`. Tetapkan batas pemakaian/alert di akun OpenRouter dan jangan anggap free-tier selalu tersedia.
 - Pull request menjalankan `npm ci`, seluruh tes, dan Wrangler dry-run tanpa deploy. Actions dipin ke commit SHA; Dependabot memeriksa npm dan GitHub Actions setiap minggu.
-- Setelah Pages dan Worker selesai diperbarui, jalankan `npm run smoke:deployment`. Smoke test mengecek halaman Pages, konfigurasi Worker publik, capabilities, CORS, dan penolakan request tanpa persetujuan—tanpa mengirim audio/teks ke provider.
+- Smoke test deployment mengecek halaman Pages, konfigurasi Worker publik, capabilities, CORS, dan penolakan request tanpa persetujuan—tanpa mengirim audio/teks ke provider. Workflow Pages melaporkan AI/STT/TTS yang nonaktif sebagai peringatan agar fitur AI opsional tidak menggagalkan publikasi Pages; set `SAKTV_SMOKE_REQUIRE_AI=true` saat menjalankan smoke manual jika ingin ketiganya menjadi syarat wajib.
 - Kebijakan pengguna: [Privasi AI & audio](./public/privacy.html). Pelaporan keamanan: [`SECURITY.md`](./SECURITY.md).
 
 ## Mulai lokal
