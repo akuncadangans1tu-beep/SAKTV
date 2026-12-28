@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:11:02.388Z",
+  "generatedAt": "2026-12-28T13:09:34.870Z",
   "playlistUrl": "https://raw.githubusercontent.com/akuncadangans1tu-beep/SAKTV/main/public/indonesia.m3u",
   "sources": [
     {
@@ -12,11 +12,11 @@
       "provenanceType": "community",
       "rightsStatus": "unverified",
       "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV.",
-      "parsed": 2470,
-      "matched": 195,
-      "added": 194,
-      "available": 113,
-      "unavailable": 81
+      "parsed": 2477,
+      "matched": 194,
+      "added": 193,
+      "available": 114,
+      "unavailable": 79
     },
     {
       "id": "iptv-org",
@@ -28,11 +28,11 @@
       "provenanceType": "community",
       "rightsStatus": "unverified",
       "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya.",
-      "parsed": 181,
-      "matched": 179,
-      "added": 95,
-      "available": 96,
-      "unavailable": 83
+      "parsed": 179,
+      "matched": 177,
+      "added": 93,
+      "available": 95,
+      "unavailable": 82
     },
     {
       "id": "dens-tv",
@@ -85,13 +85,15 @@
   ],
   "stats": {
     "streams": 141,
-    "channels": 130,
-    "categories": 10
+    "channels": 131,
+    "categories": 12
   },
   "categories": [
     "Entertainment",
     "Indonesia",
     "Indonesia Channels",
+    "Indonesian Entertainment & Movies",
+    "Kids",
     "Korea",
     "Local Channels",
     "Nasional",
@@ -101,6 +103,51 @@
     "TVRI"
   ],
   "channels": [
+    {
+      "id": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "name": "Caruban TV (1080p)",
+      "tvgId": "CarubanTV.id@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
+      "group": "Entertainment",
+      "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [
+        "#EXTVLCOPT:http-referrer=https://stream.carubantv.id"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"CarubanTV.id@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png\" group-title=\"Entertainment\",Caruban TV (1080p)",
+      "identity": "id:carubantv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:09:34.919Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
     {
       "id": "https://malang.staratv.id/hls/0/stream.m3u8",
       "name": "Music Information Channel (720p)",
@@ -141,7 +188,7 @@
       "identity": "id:musicinformationchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.449Z",
+        "checkedAt": "2026-12-28T13:09:34.920Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -186,7 +233,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.449Z",
+        "checkedAt": "2026-12-28T13:09:34.920Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -231,7 +278,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.450Z",
+        "checkedAt": "2026-12-28T13:09:34.920Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -276,7 +323,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.450Z",
+        "checkedAt": "2026-12-28T13:09:34.920Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -309,7 +356,7 @@
       "identity": "id:albahjahtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.450Z",
+        "checkedAt": "2026-12-28T13:09:34.920Z",
         "method": "direct-stream-stability",
         "httpStatus": 200
       }
@@ -342,7 +389,7 @@
       "identity": "id:balikpapantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.817Z",
+        "checkedAt": "2026-12-28T13:09:35.399Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -375,7 +422,7 @@
       "identity": "id:batamtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:02.970Z",
+        "checkedAt": "2026-12-28T13:09:35.641Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -408,7 +455,7 @@
       "identity": "id:brtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:04.801Z",
+        "checkedAt": "2026-12-28T13:09:38.607Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -451,7 +498,7 @@
       "identity": "id:densfoodchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:05.312Z",
+        "checkedAt": "2026-12-28T13:09:39.783Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -484,7 +531,7 @@
       "identity": "id:jambitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:14.481Z",
+        "checkedAt": "2026-12-28T13:09:45.144Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -519,7 +566,40 @@
       "identity": "id:jektv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:15.151Z",
+        "checkedAt": "2026-12-28T13:09:49.550Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "name": "Jogja TV (720p) [Not 24/7]",
+      "tvgId": "JogjaTV.id@SD",
+      "logo": "",
+      "group": "Indonesia",
+      "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"JogjaTV.id@SD\",Jogja TV (720p) [Not 24/7]",
+      "identity": "id:jogjatv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:09:50.137Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -552,7 +632,7 @@
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:30.259Z",
+        "checkedAt": "2026-12-28T13:10:03.622Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -585,7 +665,7 @@
       "identity": "id:jtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:30.964Z",
+        "checkedAt": "2026-12-28T13:10:04.116Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -618,7 +698,7 @@
       "identity": "id:magnachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:19.663Z",
+        "checkedAt": "2026-12-28T13:09:54.630Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -654,7 +734,7 @@
       "identity": "id:mdtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:25.600Z",
+        "checkedAt": "2026-12-28T13:10:01.785Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -689,7 +769,7 @@
       "identity": "id:mgstv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:28.987Z",
+        "checkedAt": "2026-12-28T13:10:03.261Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -722,7 +802,7 @@
       "identity": "id:moji",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:32.736Z",
+        "checkedAt": "2026-12-28T13:10:07.888Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -755,79 +835,9 @@
       "identity": "id:nabawitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:30.338Z",
+        "checkedAt": "2026-12-28T13:10:04.421Z",
         "method": "direct-stream-stability",
         "httpStatus": 200
-      }
-    },
-    {
-      "id": "https://pujatv.siar.us/live/pujatv.m3u8",
-      "name": "Puja TV Aceh (1080p) [Not 24/7]",
-      "tvgId": "PujaTVAceh.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://pujatv.siar.us/live/pujatv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"PujaTVAceh.id@SD\",Puja TV Aceh (1080p) [Not 24/7]",
-      "identity": "id:pujatvaceh",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:11:30.606Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-      "name": "Radar Lampung TV (480p)",
-      "tvgId": "RadarLampungTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=https://radartvnews.com/live-streaming/"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"RadarLampungTV.id@SD\",Radar Lampung TV (480p)",
-      "identity": "id:radarlampungtv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:11:30.613Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
       }
     },
     {
@@ -861,7 +871,7 @@
       "identity": "id:rcti",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:37.464Z",
+        "checkedAt": "2026-12-28T13:10:07.435Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -896,7 +906,7 @@
       "identity": "id:rctv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:41.152Z",
+        "checkedAt": "2026-12-28T13:10:13.663Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -929,7 +939,7 @@
       "identity": "id:riautv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:57.930Z",
+        "checkedAt": "2026-12-28T13:10:32.003Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -962,42 +972,7 @@
       "identity": "id:saliratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:41.613Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-      "name": "Selaparang TV (720p) [Not 24/7]",
-      "tvgId": "SelaparangTV.id@SD",
-      "logo": "",
-      "group": "Indonesia",
-      "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=selaparangtv.net"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"SelaparangTV.id@SD\",Selaparang TV (720p) [Not 24/7]",
-      "identity": "id:selaparangtv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:11:42.172Z",
+        "checkedAt": "2026-12-28T13:10:16.103Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1030,7 +1005,7 @@
       "identity": "id:smtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:58.369Z",
+        "checkedAt": "2026-12-28T13:10:32.299Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1065,7 +1040,7 @@
       "identity": "id:sriwijayatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:48.499Z",
+        "checkedAt": "2026-12-28T13:10:17.626Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1100,7 +1075,40 @@
       "identity": "id:suarasurabayavisualradio",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:50.601Z",
+        "checkedAt": "2026-12-28T13:10:19.979Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+      "name": "Sultra TV (720p) [Not 24/7]",
+      "tvgId": "SultraTV.id@SD",
+      "logo": "",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"SultraTV.id@SD\",Sultra TV (720p) [Not 24/7]",
+      "identity": "id:sultratv",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:11:00.295Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1133,7 +1141,7 @@
       "identity": "id:tvtabalong",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:53.100Z",
+        "checkedAt": "2026-12-28T13:10:27.090Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1166,7 +1174,7 @@
       "identity": "id:tvri",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:56.982Z",
+        "checkedAt": "2026-12-28T13:10:29.804Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1199,7 +1207,7 @@
       "identity": "id:ugtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:57.031Z",
+        "checkedAt": "2026-12-28T13:10:31.155Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1242,7 +1250,7 @@
       "identity": "id:ahsantv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:11:58.818Z",
+        "checkedAt": "2026-12-28T13:10:33.279Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1285,7 +1293,40 @@
       "identity": "id:i10003",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:02.591Z",
+        "checkedAt": "2026-12-28T13:10:33.928Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
+      "name": "ALJAZEERA",
+      "tvgId": "77",
+      "logo": "https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_f954a14df53b9be4e301c1faf1c6d39f3e6a0eb3.png",
+      "group": "Indonesia Channels",
+      "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"77\" tvg-name=\"ALJAZEERA\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_f954a14df53b9be4e301c1faf1c6d39f3e6a0eb3.png\" group-title=\"Indonesia Channels\",ALJAZEERA",
+      "identity": "id:77",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:10:35.860Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1318,7 +1359,7 @@
       "identity": "id:2667",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:06.185Z",
+        "checkedAt": "2026-12-28T13:10:36.076Z",
         "method": "hls-stability-window",
         "httpStatus": 200
       }
@@ -1364,7 +1405,7 @@
       "identity": "id:antv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:07.084Z",
+        "checkedAt": "2026-12-28T13:10:39.319Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1409,7 +1450,7 @@
       "identity": "id:i10004",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:19.527Z",
+        "checkedAt": "2026-12-28T13:10:54.355Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1452,7 +1493,7 @@
       "identity": "id:bandungtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:07.391Z",
+        "checkedAt": "2026-12-28T13:10:39.569Z",
         "method": "hls-stability-window",
         "httpStatus": 200
       }
@@ -1495,7 +1536,7 @@
       "identity": "id:auto banjar tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:07.815Z",
+        "checkedAt": "2026-12-28T13:10:40.622Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1538,7 +1579,7 @@
       "identity": "id:auto banten tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:25.887Z",
+        "checkedAt": "2026-12-28T13:11:00.475Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1581,7 +1622,7 @@
       "identity": "id:i10010",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:45.600Z",
+        "checkedAt": "2026-12-28T13:11:20.993Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1614,7 +1655,7 @@
       "identity": "id:bn channel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:08.082Z",
+        "checkedAt": "2026-12-28T13:10:42.779Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1653,7 +1694,7 @@
       "identity": "id:bnchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:08.303Z",
+        "checkedAt": "2026-12-28T13:10:43.064Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1696,7 +1737,7 @@
       "identity": "id:auto bungo tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:52.053Z",
+        "checkedAt": "2026-12-28T13:11:27.061Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1729,7 +1770,7 @@
       "identity": "id:auto cnbc",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:14.598Z",
+        "checkedAt": "2026-12-28T13:10:44.452Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1762,7 +1803,7 @@
       "identity": "id:5477",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:23.748Z",
+        "checkedAt": "2026-12-28T13:10:57.916Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1805,7 +1846,7 @@
       "identity": "id:daaitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:24.914Z",
+        "checkedAt": "2026-12-28T13:10:59.023Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1838,7 +1879,7 @@
       "identity": "id:5479",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:25.556Z",
+        "checkedAt": "2026-12-28T13:11:00.338Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1877,7 +1918,7 @@
       "identity": "id:5481",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:25.556Z",
+        "checkedAt": "2026-12-28T13:11:00.454Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1920,7 +1961,7 @@
       "identity": "id:dmitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:28.608Z",
+        "checkedAt": "2026-12-28T13:11:06.980Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1965,7 +2006,7 @@
       "identity": "id:i10021",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:34.255Z",
+        "checkedAt": "2026-12-28T13:11:07.907Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -1998,7 +2039,7 @@
       "identity": "id:5482",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:35.245Z",
+        "checkedAt": "2026-12-28T13:11:10.869Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2031,7 +2072,7 @@
       "identity": "id:5478",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:35.320Z",
+        "checkedAt": "2026-12-28T13:11:11.421Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2070,7 +2111,7 @@
       "identity": "id:garudatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:36.609Z",
+        "checkedAt": "2026-12-28T13:11:12.903Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2115,7 +2156,7 @@
       "identity": "id:iamchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:40.240Z",
+        "checkedAt": "2026-12-28T13:11:17.897Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2163,7 +2204,7 @@
       "identity": "id:indonesiana tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:43.119Z",
+        "checkedAt": "2026-12-28T13:11:21.568Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2202,7 +2243,40 @@
       "identity": "id:indosiar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:53.005Z",
+        "checkedAt": "2026-12-28T13:11:27.122Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "name": "iNews HD",
+      "tvgId": "iNews.id",
+      "logo": "https://thumbor.prod.vidiocdn.com/wSfbef0k6V3fn7rnZa4azgVrLcM=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/728/eb7747.png",
+      "group": "Indonesia Channels",
+      "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"iNews.id\" tvg-logo=\"https://thumbor.prod.vidiocdn.com/wSfbef0k6V3fn7rnZa4azgVrLcM=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/728/eb7747.png\" group-title=\"Indonesia Channels\",iNews HD",
+      "identity": "id:inews",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:11:23.226Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2245,7 +2319,7 @@
       "identity": "id:jawapostv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:46.377Z",
+        "checkedAt": "2026-12-28T13:11:23.390Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2288,7 +2362,7 @@
       "identity": "id:kawanuatv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:47.028Z",
+        "checkedAt": "2026-12-28T13:11:28.288Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2327,7 +2401,7 @@
       "identity": "id:5485",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:02.409Z",
+        "checkedAt": "2026-12-28T13:11:39.431Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2376,7 +2450,7 @@
       "identity": "id:kompastv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:18.786Z",
+        "checkedAt": "2026-12-28T13:11:52.930Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2419,7 +2493,7 @@
       "identity": "id:auto lingkartv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:49.273Z",
+        "checkedAt": "2026-12-28T13:11:24.194Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2452,7 +2526,7 @@
       "identity": "id:1082",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:53.389Z",
+        "checkedAt": "2026-12-28T13:11:26.722Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2495,7 +2569,7 @@
       "identity": "id:madanitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:12:53.809Z",
+        "checkedAt": "2026-12-28T13:11:27.941Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2544,7 +2618,7 @@
       "identity": "id:magnachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:29.949Z",
+        "checkedAt": "2026-12-28T13:12:07.592Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2583,7 +2657,7 @@
       "identity": "id:mdtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:44.774Z",
+        "checkedAt": "2026-12-28T13:12:19.694Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2622,7 +2696,7 @@
       "identity": "id:moji",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:55.772Z",
+        "checkedAt": "2026-12-28T13:12:33.604Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2665,42 +2739,9 @@
       "identity": "id:i10035",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:11.762Z",
+        "checkedAt": "2026-12-28T13:11:47.463Z",
         "method": "hls-stability-window",
         "httpStatus": 206
-      }
-    },
-    {
-      "id": "http://91.235.165.117:8001/play/a01u/index.m3u8",
-      "name": "Music TV",
-      "tvgId": "724",
-      "logo": "https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_cd817cc30832f1c158ca996a060be23359a158f1.png",
-      "group": "Indonesia Channels",
-      "url": "http://91.235.165.117:8001/play/a01u/index.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"724\" tvg-name=\"Music TV\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_cd817cc30832f1c158ca996a060be23359a158f1.png\" group-title=\"Indonesia Channels\",Music TV",
-      "identity": "id:724",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:13:01.272Z",
-        "method": "hls-stability-window",
-        "httpStatus": 200
       }
     },
     {
@@ -2731,7 +2772,7 @@
       "identity": "id:5486",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:02.837Z",
+        "checkedAt": "2026-12-28T13:11:36.651Z",
         "method": "hls-stability-window",
         "httpStatus": 200
       }
@@ -2780,7 +2821,7 @@
       "identity": "id:auto nusantara tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:10.634Z",
+        "checkedAt": "2026-12-28T13:12:45.875Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2825,7 +2866,7 @@
       "identity": "id:pktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:07.061Z",
+        "checkedAt": "2026-12-28T13:11:44.981Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2868,83 +2909,7 @@
       "identity": "id:pontv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:13.821Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "name": "RCTV",
-      "tvgId": "i10040",
-      "logo": "/logo/i10040.png",
-      "group": "Indonesia Channels",
-      "url": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"i10040\" tvg-name=\"RCTV\" tvg-logo=\"/logo/i10040.png\" group-title=\"Indonesia Channels\",RCTV",
-      "identity": "id:i10040",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:13:07.162Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://rodjatv.com/rodjatv/live.m3u8",
-      "name": "Rodja.tv",
-      "tvgId": "110",
-      "logo": "https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_e106d4b24e4fed33262db9a309eaca294dce0b79.png",
-      "group": "Indonesia Channels",
-      "url": "https://rodjatv.com/rodjatv/live.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"110\" tvg-name=\"Rodja.tv\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_e106d4b24e4fed33262db9a309eaca294dce0b79.png\" group-title=\"Indonesia Channels\",Rodja.tv",
-      "identity": "id:110",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:13:09.061Z",
+        "checkedAt": "2026-12-28T13:11:51.380Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -2989,7 +2954,7 @@
       "identity": "id:salamtv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:12.533Z",
+        "checkedAt": "2026-12-28T13:11:49.570Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3032,7 +2997,7 @@
       "identity": "id:i10043",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:14.396Z",
+        "checkedAt": "2026-12-28T13:11:49.857Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3077,7 +3042,7 @@
       "identity": "id:sangajitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:15.917Z",
+        "checkedAt": "2026-12-28T13:11:49.899Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3110,52 +3075,7 @@
       "identity": "id:sctv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:17.648Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://e.siar.us/live/smtv.m3u8",
-      "name": "SMTV (720p)",
-      "tvgId": "SMTV.id@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",
-      "group": "Indonesia Channels",
-      "url": "https://e.siar.us/live/smtv.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [
-        "#EXTVLCOPT:http-referrer=https://smtv.digital/"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"SMTV.id@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png\" group-title=\"Indonesia Channels\",SMTV (720p)",
-      "identity": "id:smtv",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:13:18.515Z",
+        "checkedAt": "2026-12-28T13:11:51.540Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3200,7 +3120,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:19.260Z",
+        "checkedAt": "2026-12-28T13:11:53.309Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3245,7 +3165,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:23.870Z",
+        "checkedAt": "2026-12-28T13:11:53.527Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3290,7 +3210,7 @@
       "identity": "id:staratv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:28.261Z",
+        "checkedAt": "2026-12-28T13:11:56.477Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3323,7 +3243,7 @@
       "identity": "id:5480",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:29.781Z",
+        "checkedAt": "2026-12-28T13:11:59.670Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3368,7 +3288,7 @@
       "identity": "id:i10051",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:33.798Z",
+        "checkedAt": "2026-12-28T13:12:03.333Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3411,7 +3331,7 @@
       "identity": "id:theindonesiachannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:35.569Z",
+        "checkedAt": "2026-12-28T13:12:11.799Z",
         "method": "hls-stability-window",
         "httpStatus": 200
       }
@@ -3444,7 +3364,7 @@
       "identity": "id:i10053",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:38.005Z",
+        "checkedAt": "2026-12-28T13:12:13.328Z",
         "method": "hls-stability-window",
         "httpStatus": 200
       }
@@ -3483,7 +3403,7 @@
       "identity": "id:5476",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:21.764Z",
+        "checkedAt": "2026-12-28T13:13:00.848Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3526,7 +3446,7 @@
       "identity": "id:tv9nusantara",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:41.190Z",
+        "checkedAt": "2026-12-28T13:12:16.840Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3585,7 +3505,7 @@
       "identity": "id:tvone",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:42.368Z",
+        "checkedAt": "2026-12-28T13:12:16.946Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3630,7 +3550,7 @@
       "identity": "id:auto tvri aceh",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:44.502Z",
+        "checkedAt": "2026-12-28T13:12:17.070Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3675,7 +3595,7 @@
       "identity": "id:auto tvri bali",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:44.669Z",
+        "checkedAt": "2026-12-28T13:12:19.341Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3720,7 +3640,7 @@
       "identity": "id:auto tvri bengkulu",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:12.097Z",
+        "checkedAt": "2026-12-28T13:12:45.643Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3765,97 +3685,7 @@
       "identity": "id:auto tvri gorontalo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:12.308Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
-      "name": "TVRI Jambi",
-      "tvgId": "auto.tvri.jambi",
-      "logo": "",
-      "group": "Indonesia Channels",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"auto.tvri.jambi\" group-title=\"Indonesia Channels\",TVRI Jambi",
-      "identity": "id:auto tvri jambi",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:14:42.773Z",
-        "method": "hls-stability-window",
-        "httpStatus": 206
-      }
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
-      "name": "TVRI Lampung",
-      "tvgId": "auto.tvri.lampung",
-      "logo": "",
-      "group": "Indonesia Channels",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "options": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
-      ],
-      "extinf": "#EXTINF:-1 tvg-id=\"auto.tvri.lampung\" group-title=\"Indonesia Channels\",TVRI Lampung",
-      "identity": "id:auto tvri lampung",
-      "health": {
-        "status": "available",
-        "checkedAt": "2026-12-27T11:14:45.605Z",
+        "checkedAt": "2026-12-28T13:12:50.244Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3900,7 +3730,7 @@
       "identity": "id:tvri",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:15:16.570Z",
+        "checkedAt": "2026-12-28T13:13:20.967Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3945,7 +3775,7 @@
       "identity": "id:auto tvri papua",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:15:18.039Z",
+        "checkedAt": "2026-12-28T13:13:51.689Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -3990,7 +3820,7 @@
       "identity": "id:auto tvri riau",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:15:47.010Z",
+        "checkedAt": "2026-12-28T13:13:56.694Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4035,7 +3865,7 @@
       "identity": "id:tvri world",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:15:51.789Z",
+        "checkedAt": "2026-12-28T13:14:21.416Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4080,7 +3910,7 @@
       "identity": "id:uchannel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:45.288Z",
+        "checkedAt": "2026-12-28T13:12:19.842Z",
         "method": "hls-stability-window",
         "httpStatus": 200
       }
@@ -4113,7 +3943,7 @@
       "identity": "id:84",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:46.311Z",
+        "checkedAt": "2026-12-28T13:12:21.811Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4158,7 +3988,7 @@
       "identity": "id:i10057",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:49.165Z",
+        "checkedAt": "2026-12-28T13:12:23.786Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4191,7 +4021,79 @@
       "identity": "id:5484",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:13:50.305Z",
+        "checkedAt": "2026-12-28T13:12:24.021Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
+      "name": "Channel Jowo (DensTV)",
+      "tvgId": "Channel Jowo",
+      "logo": "https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "options": [
+        "#EXTVLCOPT:http-referrer=https://www.dens.tv/",
+        "#EXTVLCOPT:http-origin=https://www.dens.tv",
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36",
+        "#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36",
+        "#EXTHTTP:{\"Referer\":\"https://www.dens.tv/\",\"referrer\":\"https://www.dens.tv/\",\"Origin\":\"https://www.dens.tv\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36\",\"user-agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36\"}"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"Channel Jowo\" tvg-logo=\"https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png\" group-title=\"Indonesian Entertainment & Movies\",Channel Jowo (DensTV)",
+      "identity": "id:channel jowo",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:12:24.458Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+      "name": "Nickelodeon (Vision+)",
+      "tvgId": "Nickelodeon.id",
+      "logo": "https://www.citypng.com/public/uploads/preview/hd-nickelodeon-nick-splash-logo-icon-png-701751694710415awui6lgjdm.png?v=2025061816",
+      "group": "Kids",
+      "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "options": [],
+      "extinf": "#EXTINF:-1 tvg-id=\"Nickelodeon.id\" tvg-logo=\"https://www.citypng.com/public/uploads/preview/hd-nickelodeon-nick-splash-logo-icon-png-701751694710415awui6lgjdm.png?v=2025061816\" group-title=\"Kids\",Nickelodeon (Vision+)",
+      "identity": "id:nickelodeon",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:12:30.070Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4224,23 +4126,25 @@
       "identity": "id:kbs world",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:00.620Z",
+        "checkedAt": "2026-12-28T13:12:30.355Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
     },
     {
-      "id": "https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8",
-      "name": "Jowo Channel",
-      "tvgId": "2669",
-      "logo": "https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_477e5f0c33173dbe86a2c800bb63627f4a7b00e3.png",
+      "id": "https://akativi.siar.us/live/akativi.m3u8",
+      "name": "JAKTV (Vision +)",
+      "tvgId": "JakTV.id",
+      "logo": "https://www.visionplus.id/images/repository/598/598-LOGO-m.png",
       "group": "Local Channels",
-      "url": "https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8",
+      "url": "https://akativi.siar.us/live/akativi.m3u8",
       "sources": [
-        "dhanytv"
+        "dhanytv",
+        "iptv-org"
       ],
       "sourceNames": [
-        "DhanyTV"
+        "DhanyTV",
+        "iptv-org"
       ],
       "sourceProvenance": [
         {
@@ -4250,14 +4154,24 @@
           "type": "community",
           "rightsStatus": "unverified",
           "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
         }
       ],
-      "options": [],
-      "extinf": "#EXTINF:-1 tvg-id=\"2669\" tvg-name=\"Jowo Channel\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_477e5f0c33173dbe86a2c800bb63627f4a7b00e3.png\" group-title=\"Local Channels\",Jowo Channel",
-      "identity": "id:2669",
+      "options": [
+        "#EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"JakTV.id\" tvg-logo=\"https://www.visionplus.id/images/repository/598/598-LOGO-m.png\" group-title=\"Local Channels\",JAKTV (Vision +)",
+      "identity": "id:jaktv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:05.813Z",
+        "checkedAt": "2026-12-28T13:12:44.260Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4300,7 +4214,7 @@
       "identity": "id:kilisucitv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:06.266Z",
+        "checkedAt": "2026-12-28T13:12:44.733Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4333,7 +4247,7 @@
       "identity": "id:5470",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:06.360Z",
+        "checkedAt": "2026-12-28T13:12:45.052Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4366,7 +4280,7 @@
       "identity": "id:5471",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:07.367Z",
+        "checkedAt": "2026-12-28T13:12:45.084Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4399,7 +4313,7 @@
       "identity": "id:auto jowo",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:09.033Z",
+        "checkedAt": "2026-12-28T13:12:47.597Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4432,7 +4346,7 @@
       "identity": "id:euronews",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:10.910Z",
+        "checkedAt": "2026-12-28T13:12:51.772Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4465,7 +4379,7 @@
       "identity": "id:3abn canada",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:11.622Z",
+        "checkedAt": "2026-12-28T13:12:52.331Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4498,7 +4412,7 @@
       "identity": "id:3abn international network",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:11.803Z",
+        "checkedAt": "2026-12-28T13:12:52.342Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4531,7 +4445,7 @@
       "identity": "id:a r canal adventista",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:15.968Z",
+        "checkedAt": "2026-12-28T13:12:56.538Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4564,7 +4478,7 @@
       "identity": "id:abhp tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:32.331Z",
+        "checkedAt": "2026-12-28T13:13:01.423Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4597,7 +4511,7 @@
       "identity": "id:abn afghanistan",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:32.364Z",
+        "checkedAt": "2026-12-28T13:13:03.784Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4630,7 +4544,7 @@
       "identity": "id:abn africa",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:32.714Z",
+        "checkedAt": "2026-12-28T13:13:07.578Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4663,7 +4577,7 @@
       "identity": "id:abn china",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:58.339Z",
+        "checkedAt": "2026-12-28T13:13:29.214Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4696,7 +4610,7 @@
       "identity": "id:abn tv india",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:58.370Z",
+        "checkedAt": "2026-12-28T13:13:32.816Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4729,7 +4643,7 @@
       "identity": "id:abnsat",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:15:23.998Z",
+        "checkedAt": "2026-12-28T13:13:54.554Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4762,7 +4676,7 @@
       "identity": "id:ada tv",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:14:33.045Z",
+        "checkedAt": "2026-12-28T13:13:11.188Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4795,7 +4709,7 @@
       "identity": "id:tvrisport",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:16:17.421Z",
+        "checkedAt": "2026-12-28T13:14:23.688Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4840,7 +4754,7 @@
       "identity": "id:tvri ambon",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:16:22.394Z",
+        "checkedAt": "2026-12-28T13:14:52.323Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4885,7 +4799,52 @@
       "identity": "id:tvri babel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:16:51.965Z",
+        "checkedAt": "2026-12-28T13:14:56.976Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "name": "TVRI DKI",
+      "tvgId": "589",
+      "logo": "https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_3f9ac0fb118af6fd3bd3afa2e4edea1f9ab64d40.png",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"589\" tvg-name=\"TVRI DKI\" tvg-logo=\"https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_3f9ac0fb118af6fd3bd3afa2e4edea1f9ab64d40.png\" group-title=\"TVRI\",TVRI DKI",
+      "identity": "id:589",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:15:22.295Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4930,7 +4889,7 @@
       "identity": "id:tvri jabar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:17:20.209Z",
+        "checkedAt": "2026-12-28T13:15:30.997Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -4975,7 +4934,7 @@
       "identity": "id:tvri jateng",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:17:26.612Z",
+        "checkedAt": "2026-12-28T13:15:52.741Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5020,7 +4979,7 @@
       "identity": "id:tvri jatim",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:17:47.165Z",
+        "checkedAt": "2026-12-28T13:16:01.334Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5065,7 +5024,7 @@
       "identity": "id:tvri kalbar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:18:03.672Z",
+        "checkedAt": "2026-12-28T13:16:19.877Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5110,7 +5069,7 @@
       "identity": "id:tvri kalsel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:18:22.865Z",
+        "checkedAt": "2026-12-28T13:16:31.607Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5155,7 +5114,7 @@
       "identity": "id:tvri kalteng",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:18:35.110Z",
+        "checkedAt": "2026-12-28T13:16:50.461Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5200,7 +5159,53 @@
       "identity": "id:tvri kaltim",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:18:53.314Z",
+        "checkedAt": "2026-12-28T13:17:02.218Z",
+        "method": "hls-stability-window",
+        "httpStatus": 206
+      }
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+      "name": "TVRI Lampung (720p)",
+      "tvgId": "auto.tvri.lampung.720p",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/512px-TVRILogo2019.svg.png",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "options": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0",
+        "# TVRI"
+      ],
+      "extinf": "#EXTINF:-1 tvg-id=\"auto.tvri.lampung.720p\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/512px-TVRILogo2019.svg.png\" group-title=\"TVRI\",TVRI Lampung (720p)",
+      "identity": "id:auto tvri lampung 720p",
+      "health": {
+        "status": "available",
+        "checkedAt": "2026-12-28T13:17:21.675Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5245,7 +5250,7 @@
       "identity": "id:tvri ntb",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:19:05.790Z",
+        "checkedAt": "2026-12-28T13:17:32.263Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5290,7 +5295,7 @@
       "identity": "id:tvri ntt",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:19:24.209Z",
+        "checkedAt": "2026-12-28T13:17:52.036Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5335,7 +5340,7 @@
       "identity": "id:tvri pabar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:19:43.384Z",
+        "checkedAt": "2026-12-28T13:18:04.494Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5380,7 +5385,7 @@
       "identity": "id:tvri sulbar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:20:00.295Z",
+        "checkedAt": "2026-12-28T13:18:22.727Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5425,7 +5430,7 @@
       "identity": "id:tvri sulsel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:20:14.565Z",
+        "checkedAt": "2026-12-28T13:18:39.930Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5470,7 +5475,7 @@
       "identity": "id:tvri sulteng",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:20:30.503Z",
+        "checkedAt": "2026-12-28T13:18:57.011Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5515,7 +5520,7 @@
       "identity": "id:tvri sultra",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:20:46.243Z",
+        "checkedAt": "2026-12-28T13:19:12.443Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5560,7 +5565,7 @@
       "identity": "id:tvri sulut",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:21:00.798Z",
+        "checkedAt": "2026-12-28T13:19:27.715Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5605,7 +5610,7 @@
       "identity": "id:tvri sumbar",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:21:16.068Z",
+        "checkedAt": "2026-12-28T13:19:42.670Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5650,7 +5655,7 @@
       "identity": "id:tvri sumsel",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:21:31.167Z",
+        "checkedAt": "2026-12-28T13:19:58.126Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
@@ -5695,18 +5700,18 @@
       "identity": "id:tvri sumut",
       "health": {
         "status": "available",
-        "checkedAt": "2026-12-27T11:21:44.211Z",
+        "checkedAt": "2026-12-28T13:20:13.625Z",
         "method": "hls-stability-window",
         "httpStatus": 206
       }
     }
   ],
   "healthCheck": {
-    "checkedAt": "2026-12-27T11:22:15.097Z",
+    "checkedAt": "2026-12-28T13:20:44.572Z",
     "method": "HTTP GET; repeated HLS playlist progress/segment around 25 seconds, or sustained direct-stream bytes",
-    "candidates": 327,
-    "checked": 327,
+    "candidates": 324,
+    "checked": 324,
     "available": 141,
-    "unavailable": 186
+    "unavailable": 183
   }
 }

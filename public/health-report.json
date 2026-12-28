@@ -1,16 +1,55 @@
 {
-  "generatedAt": "2026-12-27T11:11:02.388Z",
-  "checkedAt": "2026-12-27T11:22:15.097Z",
+  "generatedAt": "2026-12-28T13:09:34.870Z",
+  "checkedAt": "2026-12-28T13:20:44.572Z",
   "method": "HTTP GET; repeated HLS playlist progress/segment around 25 seconds, or sustained direct-stream bytes",
   "summary": {
-    "candidates": 327,
-    "checked": 327,
+    "candidates": 324,
+    "checked": 324,
     "available": 141,
-    "unavailable": 186,
+    "unavailable": 183,
     "missingResults": 0,
-    "availabilityPercent": 43
+    "availabilityPercent": 44
   },
   "available": [
+    {
+      "id": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "name": "Caruban TV (1080p)",
+      "tvgId": "CarubanTV.id@HD",
+      "group": "Entertainment",
+      "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:09:34.919Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 12
+    },
     {
       "id": "https://malang.staratv.id/hls/0/stream.m3u8",
       "name": "Music Information Channel (720p)",
@@ -45,10 +84,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.449Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 16
     },
     {
       "id": "https://stream.staratv.id/hls/0/stream.m3u8",
@@ -84,10 +123,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.449Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 17
     },
     {
       "id": "https://bandung.staratv.id/hls/0/stream.m3u8",
@@ -123,10 +162,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 16
     },
     {
       "id": "https://cianjur.staratv.id/hls/0/stream.m3u8",
@@ -162,10 +201,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 17
     },
     {
       "id": "http://202.150.161.117:8000/play/AlBahjahTV",
@@ -191,7 +230,7 @@
       ],
       "status": "available",
       "reason": "Byte media terus diterima selama 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "direct-stream-stability",
       "httpStatus": 200,
       "requestCount": 2
@@ -220,10 +259,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.817Z",
+      "checkedAt": "2026-12-28T13:09:35.399Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8",
@@ -249,7 +288,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:02.970Z",
+      "checkedAt": "2026-12-28T13:09:35.641Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -278,7 +317,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:04.801Z",
+      "checkedAt": "2026-12-28T13:09:38.607Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -317,7 +356,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:05.312Z",
+      "checkedAt": "2026-12-28T13:09:39.783Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -346,7 +385,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:14.481Z",
+      "checkedAt": "2026-12-28T13:09:45.144Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -375,10 +414,39 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:15.151Z",
+      "checkedAt": "2026-12-28T13:09:49.550Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
+    },
+    {
+      "id": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "name": "Jogja TV (720p) [Not 24/7]",
+      "tvgId": "JogjaTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:09:50.137Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 7
     },
     {
       "id": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
@@ -404,7 +472,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:30.259Z",
+      "checkedAt": "2026-12-28T13:10:03.622Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -433,7 +501,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:30.964Z",
+      "checkedAt": "2026-12-28T13:10:04.116Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -462,7 +530,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:19.663Z",
+      "checkedAt": "2026-12-28T13:09:54.630Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -491,10 +559,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:25.600Z",
+      "checkedAt": "2026-12-28T13:10:01.785Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 24
+      "requestCount": 20
     },
     {
       "id": "https://mgstv.siar.us/live/mgstv.m3u8",
@@ -520,10 +588,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:28.987Z",
+      "checkedAt": "2026-12-28T13:10:03.261Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 14
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8",
@@ -549,7 +617,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:32.736Z",
+      "checkedAt": "2026-12-28T13:10:07.888Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -578,68 +646,10 @@
       ],
       "status": "available",
       "reason": "Byte media terus diterima selama 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:30.338Z",
+      "checkedAt": "2026-12-28T13:10:04.421Z",
       "method": "direct-stream-stability",
       "httpStatus": 200,
       "requestCount": 2
-    },
-    {
-      "id": "https://pujatv.siar.us/live/pujatv.m3u8",
-      "name": "Puja TV Aceh (1080p) [Not 24/7]",
-      "tvgId": "PujaTVAceh.id@SD",
-      "group": "Indonesia",
-      "url": "https://pujatv.siar.us/live/pujatv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:30.606Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 9
-    },
-    {
-      "id": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-      "name": "Radar Lampung TV (480p)",
-      "tvgId": "RadarLampungTV.id@SD",
-      "group": "Indonesia",
-      "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:30.613Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 13
     },
     {
       "id": "https://rplus.inisemar.my.id/rcti.m3u8",
@@ -665,7 +675,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:37.464Z",
+      "checkedAt": "2026-12-28T13:10:07.435Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 29
@@ -694,10 +704,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:41.152Z",
+      "checkedAt": "2026-12-28T13:10:13.663Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 17
     },
     {
       "id": "http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8",
@@ -723,7 +733,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:57.930Z",
+      "checkedAt": "2026-12-28T13:10:32.003Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -752,36 +762,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:41.613Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 15
-    },
-    {
-      "id": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-      "name": "Selaparang TV (720p) [Not 24/7]",
-      "tvgId": "SelaparangTV.id@SD",
-      "group": "Indonesia",
-      "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:42.172Z",
+      "checkedAt": "2026-12-28T13:10:16.103Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 15
@@ -810,7 +791,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:58.369Z",
+      "checkedAt": "2026-12-28T13:10:32.299Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -839,10 +820,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:48.499Z",
+      "checkedAt": "2026-12-28T13:10:17.626Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 15
+      "requestCount": 14
     },
     {
       "id": "https://ssfm.siar.us/ssfm/live/playlist.m3u8",
@@ -868,10 +849,39 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:50.601Z",
+      "checkedAt": "2026-12-28T13:10:19.979Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 8
+    },
+    {
+      "id": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+      "name": "Sultra TV (720p) [Not 24/7]",
+      "tvgId": "SultraTV.id@SD",
+      "group": "Indonesia",
+      "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:11:00.295Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 14
     },
     {
       "id": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8",
@@ -897,7 +907,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:53.100Z",
+      "checkedAt": "2026-12-28T13:10:27.090Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -926,7 +936,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:56.982Z",
+      "checkedAt": "2026-12-28T13:10:29.804Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -955,10 +965,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:57.031Z",
+      "checkedAt": "2026-12-28T13:10:31.155Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 16
+      "requestCount": 14
     },
     {
       "id": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
@@ -994,7 +1004,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:11:58.818Z",
+      "checkedAt": "2026-12-28T13:10:33.279Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1033,10 +1043,39 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:02.591Z",
+      "checkedAt": "2026-12-28T13:10:33.928Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 25
+      "requestCount": 23
+    },
+    {
+      "id": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
+      "name": "ALJAZEERA",
+      "tvgId": "77",
+      "group": "Indonesia Channels",
+      "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:10:35.860Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 14
     },
     {
       "id": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
@@ -1062,10 +1101,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:06.185Z",
+      "checkedAt": "2026-12-28T13:10:36.076Z",
       "method": "hls-stability-window",
       "httpStatus": 200,
-      "requestCount": 11
+      "requestCount": 12
     },
     {
       "id": "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8",
@@ -1101,7 +1140,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:07.084Z",
+      "checkedAt": "2026-12-28T13:10:39.319Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -1140,7 +1179,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:19.527Z",
+      "checkedAt": "2026-12-28T13:10:54.355Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1179,7 +1218,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:07.391Z",
+      "checkedAt": "2026-12-28T13:10:39.569Z",
       "method": "hls-stability-window",
       "httpStatus": 200,
       "requestCount": 8
@@ -1218,10 +1257,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:07.815Z",
+      "checkedAt": "2026-12-28T13:10:40.622Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 15
+      "requestCount": 17
     },
     {
       "id": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8",
@@ -1257,7 +1296,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:25.887Z",
+      "checkedAt": "2026-12-28T13:11:00.475Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1296,7 +1335,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:45.600Z",
+      "checkedAt": "2026-12-28T13:11:20.993Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1325,10 +1364,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:08.082Z",
+      "checkedAt": "2026-12-28T13:10:42.779Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 28
+      "requestCount": 26
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8",
@@ -1354,7 +1393,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:08.303Z",
+      "checkedAt": "2026-12-28T13:10:43.064Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 24
@@ -1393,7 +1432,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:52.053Z",
+      "checkedAt": "2026-12-28T13:11:27.061Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1422,7 +1461,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:14.598Z",
+      "checkedAt": "2026-12-28T13:10:44.452Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 20
@@ -1451,10 +1490,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:23.748Z",
+      "checkedAt": "2026-12-28T13:10:57.916Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 20
+      "requestCount": 22
     },
     {
       "id": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
@@ -1490,7 +1529,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:24.914Z",
+      "checkedAt": "2026-12-28T13:10:59.023Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 16
@@ -1519,10 +1558,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:25.556Z",
+      "checkedAt": "2026-12-28T13:11:00.338Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 20
+      "requestCount": 22
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h244/index.m3u8",
@@ -1548,7 +1587,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:25.556Z",
+      "checkedAt": "2026-12-28T13:11:00.454Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 24
@@ -1587,7 +1626,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:28.608Z",
+      "checkedAt": "2026-12-28T13:11:06.980Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 13
@@ -1626,10 +1665,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:34.255Z",
+      "checkedAt": "2026-12-28T13:11:07.907Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 13
+      "requestCount": 14
     },
     {
       "id": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
@@ -1655,7 +1694,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:35.245Z",
+      "checkedAt": "2026-12-28T13:11:10.869Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 8
@@ -1684,7 +1723,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:35.320Z",
+      "checkedAt": "2026-12-28T13:11:11.421Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 16
@@ -1713,7 +1752,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:36.609Z",
+      "checkedAt": "2026-12-28T13:11:12.903Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1752,10 +1791,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:40.240Z",
+      "checkedAt": "2026-12-28T13:11:17.897Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 8
+      "requestCount": 7
     },
     {
       "id": "https://tvstreamcast.com/indonesiana.m3u8",
@@ -1791,10 +1830,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:43.119Z",
+      "checkedAt": "2026-12-28T13:11:21.568Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 13
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8",
@@ -1820,10 +1859,39 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:53.005Z",
+      "checkedAt": "2026-12-28T13:11:27.122Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 13
+    },
+    {
+      "id": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "name": "iNews HD",
+      "tvgId": "iNews.id",
+      "group": "Indonesia Channels",
+      "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:11:23.226Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 24
     },
     {
       "id": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
@@ -1859,7 +1927,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:46.377Z",
+      "checkedAt": "2026-12-28T13:11:23.390Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1898,7 +1966,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:47.028Z",
+      "checkedAt": "2026-12-28T13:11:28.288Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -1927,10 +1995,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:02.409Z",
+      "checkedAt": "2026-12-28T13:11:39.431Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 24
+      "requestCount": 22
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8",
@@ -1966,7 +2034,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:18.786Z",
+      "checkedAt": "2026-12-28T13:11:52.930Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 18
@@ -2005,10 +2073,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:49.273Z",
+      "checkedAt": "2026-12-28T13:11:24.194Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 9
+      "requestCount": 8
     },
     {
       "id": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
@@ -2034,7 +2102,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:53.389Z",
+      "checkedAt": "2026-12-28T13:11:26.722Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 18
@@ -2073,10 +2141,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:12:53.809Z",
+      "checkedAt": "2026-12-28T13:11:27.941Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 12
+      "requestCount": 10
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8",
@@ -2112,7 +2180,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:29.949Z",
+      "checkedAt": "2026-12-28T13:12:07.592Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -2141,10 +2209,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:44.774Z",
+      "checkedAt": "2026-12-28T13:12:19.694Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 15
+      "requestCount": 14
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8",
@@ -2170,7 +2238,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:55.772Z",
+      "checkedAt": "2026-12-28T13:12:33.604Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 24
@@ -2209,39 +2277,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:11.762Z",
+      "checkedAt": "2026-12-28T13:11:47.463Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
-    },
-    {
-      "id": "http://91.235.165.117:8001/play/a01u/index.m3u8",
-      "name": "Music TV",
-      "tvgId": "724",
-      "group": "Indonesia Channels",
-      "url": "http://91.235.165.117:8001/play/a01u/index.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:01.272Z",
-      "method": "hls-stability-window",
-      "httpStatus": 200,
-      "requestCount": 24
     },
     {
       "id": "http://45.226.205.96:48000/play/a09p/index.m3u8",
@@ -2267,10 +2306,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:02.837Z",
+      "checkedAt": "2026-12-28T13:11:36.651Z",
       "method": "hls-stability-window",
       "httpStatus": 200,
-      "requestCount": 28
+      "requestCount": 30
     },
     {
       "id": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-",
@@ -2306,7 +2345,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:10.634Z",
+      "checkedAt": "2026-12-28T13:12:45.875Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 24
@@ -2345,10 +2384,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:07.061Z",
+      "checkedAt": "2026-12-28T13:11:44.981Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 11
+      "requestCount": 12
     },
     {
       "id": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8",
@@ -2384,78 +2423,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:13.821Z",
+      "checkedAt": "2026-12-28T13:11:51.380Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
-    },
-    {
-      "id": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "name": "RCTV",
-      "tvgId": "i10040",
-      "group": "Indonesia Channels",
-      "url": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:07.162Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 18
-    },
-    {
-      "id": "https://rodjatv.com/rodjatv/live.m3u8",
-      "name": "Rodja.tv",
-      "tvgId": "110",
-      "group": "Indonesia Channels",
-      "url": "https://rodjatv.com/rodjatv/live.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:09.061Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 40
     },
     {
       "id": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
@@ -2491,7 +2462,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:12.533Z",
+      "checkedAt": "2026-12-28T13:11:49.570Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -2530,7 +2501,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:14.396Z",
+      "checkedAt": "2026-12-28T13:11:49.857Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 15
@@ -2569,10 +2540,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:15.917Z",
+      "checkedAt": "2026-12-28T13:11:49.899Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 15
+      "requestCount": 14
     },
     {
       "id": "https://cdnjktbpid01.transvision.co.id/riutx01-1e53a0a17dec3e103432eeb8b5cdb31b/hls/U0NUVi1teQ/index.m3u8",
@@ -2598,49 +2569,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:17.648Z",
+      "checkedAt": "2026-12-28T13:11:51.540Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 22
-    },
-    {
-      "id": "https://e.siar.us/live/smtv.m3u8",
-      "name": "SMTV (720p)",
-      "tvgId": "SMTV.id@SD",
-      "group": "Indonesia Channels",
-      "url": "https://e.siar.us/live/smtv.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:18.515Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 24
     },
     {
       "id": "https://bojonegoro.staratv.id/hls/stream.m3u8",
@@ -2676,10 +2608,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:19.260Z",
+      "checkedAt": "2026-12-28T13:11:53.309Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 30
+      "requestCount": 28
     },
     {
       "id": "https://jakarta.staratv.id/hls/0/stream.m3u8",
@@ -2715,10 +2647,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:23.870Z",
+      "checkedAt": "2026-12-28T13:11:53.527Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 17
     },
     {
       "id": "https://parahyangan.staratv.id/hls/0/stream.m3u8",
@@ -2754,10 +2686,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:28.261Z",
+      "checkedAt": "2026-12-28T13:11:56.477Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 17
     },
     {
       "id": "https://sy.wns.live/hls/stream.m3u8",
@@ -2783,7 +2715,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:29.781Z",
+      "checkedAt": "2026-12-28T13:11:59.670Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 13
@@ -2822,7 +2754,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:33.798Z",
+      "checkedAt": "2026-12-28T13:12:03.333Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -2861,10 +2793,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:35.569Z",
+      "checkedAt": "2026-12-28T13:12:11.799Z",
       "method": "hls-stability-window",
       "httpStatus": 200,
-      "requestCount": 16
+      "requestCount": 14
     },
     {
       "id": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221_output_0.m3u8?session=F38kof6JdzGYMumFMRTW22",
@@ -2890,7 +2822,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:38.005Z",
+      "checkedAt": "2026-12-28T13:12:13.328Z",
       "method": "hls-stability-window",
       "httpStatus": 200,
       "requestCount": 9
@@ -2919,10 +2851,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:21.764Z",
+      "checkedAt": "2026-12-28T13:13:00.848Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 20
+      "requestCount": 18
     },
     {
       "id": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
@@ -2958,10 +2890,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:41.190Z",
+      "checkedAt": "2026-12-28T13:12:16.840Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8",
@@ -3007,10 +2939,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:42.368Z",
+      "checkedAt": "2026-12-28T13:12:16.946Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 15
+      "requestCount": 14
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
@@ -3046,10 +2978,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:44.502Z",
+      "checkedAt": "2026-12-28T13:12:17.070Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
@@ -3085,7 +3017,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:44.669Z",
+      "checkedAt": "2026-12-28T13:12:19.341Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -3124,10 +3056,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:12.097Z",
+      "checkedAt": "2026-12-28T13:12:45.643Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
@@ -3163,85 +3095,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:12.308Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 12
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
-      "name": "TVRI Jambi",
-      "tvgId": "auto.tvri.jambi",
-      "group": "Indonesia Channels",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:42.773Z",
-      "method": "hls-stability-window",
-      "httpStatus": 206,
-      "requestCount": 14
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
-      "name": "TVRI Lampung",
-      "tvgId": "auto.tvri.lampung",
-      "group": "Indonesia Channels",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "available",
-      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:45.605Z",
+      "checkedAt": "2026-12-28T13:12:50.244Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -3280,7 +3134,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:15:16.570Z",
+      "checkedAt": "2026-12-28T13:13:20.967Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -3319,7 +3173,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:15:18.039Z",
+      "checkedAt": "2026-12-28T13:13:51.689Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -3358,10 +3212,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:15:47.010Z",
+      "checkedAt": "2026-12-28T13:13:56.694Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 12
+      "requestCount": 14
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
@@ -3397,10 +3251,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:15:51.789Z",
+      "checkedAt": "2026-12-28T13:14:21.416Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://srs.u-channel.tv/live/uchannel-tv.m3u8",
@@ -3436,7 +3290,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:45.288Z",
+      "checkedAt": "2026-12-28T13:12:19.842Z",
       "method": "hls-stability-window",
       "httpStatus": 200,
       "requestCount": 14
@@ -3465,7 +3319,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:46.311Z",
+      "checkedAt": "2026-12-28T13:12:21.811Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -3504,10 +3358,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:49.165Z",
+      "checkedAt": "2026-12-28T13:12:23.786Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 22
+      "requestCount": 16
     },
     {
       "id": "https://cdnjktbpid01.transvision.co.id/riutx01-1e53a0a17dec3e103432eeb8b5cdb31b/hls/WHRyZW0gU3BvcnRz/index.m3u8",
@@ -3533,10 +3387,68 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:13:50.305Z",
+      "checkedAt": "2026-12-28T13:12:24.021Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 22
+    },
+    {
+      "id": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
+      "name": "Channel Jowo (DensTV)",
+      "tvgId": "Channel Jowo",
+      "group": "Indonesian Entertainment & Movies",
+      "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:12:24.458Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 8
+    },
+    {
+      "id": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+      "name": "Nickelodeon (Vision+)",
+      "tvgId": "Nickelodeon.id",
+      "group": "Kids",
+      "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:12:30.070Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 9
     },
     {
       "id": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=425",
@@ -3562,22 +3474,24 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:00.620Z",
+      "checkedAt": "2026-12-28T13:12:30.355Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 24
     },
     {
-      "id": "https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8",
-      "name": "Jowo Channel",
-      "tvgId": "2669",
+      "id": "https://akativi.siar.us/live/akativi.m3u8",
+      "name": "JAKTV (Vision +)",
+      "tvgId": "JakTV.id",
       "group": "Local Channels",
-      "url": "https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8",
+      "url": "https://akativi.siar.us/live/akativi.m3u8",
       "sources": [
-        "dhanytv"
+        "dhanytv",
+        "iptv-org"
       ],
       "sourceNames": [
-        "DhanyTV"
+        "DhanyTV",
+        "iptv-org"
       ],
       "sourceProvenance": [
         {
@@ -3587,14 +3501,22 @@
           "type": "community",
           "rightsStatus": "unverified",
           "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
         }
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:05.813Z",
+      "checkedAt": "2026-12-28T13:12:44.260Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 23
     },
     {
       "id": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
@@ -3630,7 +3552,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:06.266Z",
+      "checkedAt": "2026-12-28T13:12:44.733Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -3659,10 +3581,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:06.360Z",
+      "checkedAt": "2026-12-28T13:12:45.052Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 32
+      "requestCount": 28
     },
     {
       "id": "https://banyumas.staratv.id/hls/stream.m3u8",
@@ -3688,10 +3610,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:07.367Z",
+      "checkedAt": "2026-12-28T13:12:45.084Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 30
+      "requestCount": 28
     },
     {
       "id": "https://khano.nng.cloudns.us/live/m3u8/id/1de333734b1b7e0.m3u8",
@@ -3717,7 +3639,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:09.033Z",
+      "checkedAt": "2026-12-28T13:12:47.597Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -3746,7 +3668,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:10.910Z",
+      "checkedAt": "2026-12-28T13:12:51.772Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 32
@@ -3775,7 +3697,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:11.622Z",
+      "checkedAt": "2026-12-28T13:12:52.331Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 20
@@ -3804,7 +3726,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:11.803Z",
+      "checkedAt": "2026-12-28T13:12:52.342Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 18
@@ -3833,7 +3755,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:15.968Z",
+      "checkedAt": "2026-12-28T13:12:56.538Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 16
@@ -3862,7 +3784,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:32.331Z",
+      "checkedAt": "2026-12-28T13:13:01.423Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 15
@@ -3891,7 +3813,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:32.364Z",
+      "checkedAt": "2026-12-28T13:13:03.784Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -3920,10 +3842,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:32.714Z",
+      "checkedAt": "2026-12-28T13:13:07.578Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 11
+      "requestCount": 12
     },
     {
       "id": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
@@ -3949,7 +3871,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:58.339Z",
+      "checkedAt": "2026-12-28T13:13:29.214Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -3978,7 +3900,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:58.370Z",
+      "checkedAt": "2026-12-28T13:13:32.816Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -4007,7 +3929,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:15:23.998Z",
+      "checkedAt": "2026-12-28T13:13:54.554Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -4036,10 +3958,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:14:33.045Z",
+      "checkedAt": "2026-12-28T13:13:11.188Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 18
+      "requestCount": 20
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
@@ -4065,7 +3987,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:16:17.421Z",
+      "checkedAt": "2026-12-28T13:14:23.688Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4104,7 +4026,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:16:22.394Z",
+      "checkedAt": "2026-12-28T13:14:52.323Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4143,7 +4065,46 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:16:51.965Z",
+      "checkedAt": "2026-12-28T13:14:56.976Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 14
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "name": "TVRI DKI",
+      "tvgId": "589",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:15:22.295Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4182,10 +4143,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:17:20.209Z",
+      "checkedAt": "2026-12-28T13:15:30.997Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 12
+      "requestCount": 14
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
@@ -4221,7 +4182,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:17:26.612Z",
+      "checkedAt": "2026-12-28T13:15:52.741Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4260,7 +4221,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:17:47.165Z",
+      "checkedAt": "2026-12-28T13:16:01.334Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4299,7 +4260,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:18:03.672Z",
+      "checkedAt": "2026-12-28T13:16:19.877Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4338,7 +4299,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:18:22.865Z",
+      "checkedAt": "2026-12-28T13:16:31.607Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4377,7 +4338,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:18:35.110Z",
+      "checkedAt": "2026-12-28T13:16:50.461Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4416,7 +4377,46 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:18:53.314Z",
+      "checkedAt": "2026-12-28T13:17:02.218Z",
+      "method": "hls-stability-window",
+      "httpStatus": 206,
+      "requestCount": 12
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+      "name": "TVRI Lampung (720p)",
+      "tvgId": "auto.tvri.lampung.720p",
+      "group": "TVRI",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "available",
+      "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
+      "checkedAt": "2026-12-28T13:17:21.675Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4455,7 +4455,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:19:05.790Z",
+      "checkedAt": "2026-12-28T13:17:32.263Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4494,10 +4494,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:19:24.209Z",
+      "checkedAt": "2026-12-28T13:17:52.036Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 12
+      "requestCount": 14
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8",
@@ -4533,7 +4533,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:19:43.384Z",
+      "checkedAt": "2026-12-28T13:18:04.494Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -4572,7 +4572,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:20:00.295Z",
+      "checkedAt": "2026-12-28T13:18:22.727Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 12
@@ -4611,10 +4611,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:20:14.565Z",
+      "checkedAt": "2026-12-28T13:18:39.930Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8",
@@ -4650,10 +4650,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:20:30.503Z",
+      "checkedAt": "2026-12-28T13:18:57.011Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
@@ -4689,10 +4689,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:20:46.243Z",
+      "checkedAt": "2026-12-28T13:19:12.443Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
@@ -4728,10 +4728,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:21:00.798Z",
+      "checkedAt": "2026-12-28T13:19:27.715Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
@@ -4767,7 +4767,7 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:21:16.068Z",
+      "checkedAt": "2026-12-28T13:19:42.670Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
       "requestCount": 14
@@ -4806,10 +4806,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:21:31.167Z",
+      "checkedAt": "2026-12-28T13:19:58.126Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     },
     {
       "id": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
@@ -4845,10 +4845,10 @@
       ],
       "status": "available",
       "reason": "Playlist HLS maju dan segmen terbaru terjangkau setelah 25000 ms.",
-      "checkedAt": "2026-12-27T11:21:44.211Z",
+      "checkedAt": "2026-12-28T13:20:13.625Z",
       "method": "hls-stability-window",
       "httpStatus": 206,
-      "requestCount": 14
+      "requestCount": 12
     }
   ],
   "unavailable": [
@@ -4876,7 +4876,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:02.448Z",
+      "checkedAt": "2026-12-28T13:09:34.918Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -4905,7 +4905,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:02.449Z",
+      "checkedAt": "2026-12-28T13:09:34.919Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -4934,7 +4934,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:03.185Z",
+      "checkedAt": "2026-12-28T13:09:35.842Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -4963,7 +4963,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:03.217Z",
+      "checkedAt": "2026-12-28T13:09:35.910Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -4992,7 +4992,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:03.778Z",
+      "checkedAt": "2026-12-28T13:09:36.844Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -5021,7 +5021,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:03.818Z",
+      "checkedAt": "2026-12-28T13:09:36.881Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -5050,49 +5050,10 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:03.967Z",
+      "checkedAt": "2026-12-28T13:09:37.594Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
-    },
-    {
-      "id": "https://stream.carubantv.id/hls/0/stream.m3u8",
-      "name": "Caruban TV (1080p)",
-      "tvgId": "CarubanTV.id@HD",
-      "group": "Entertainment",
-      "url": "https://stream.carubantv.id/hls/0/stream.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Respons stream kosong.",
-      "checkedAt": "2026-12-27T11:11:02.449Z",
-      "method": "",
-      "httpStatus": 200,
-      "requestCount": 7
     },
     {
       "id": "https://dsgtq5sngxkde.cloudfront.net/hitsnow/1024.m3u8",
@@ -5118,7 +5079,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:03.970Z",
+      "checkedAt": "2026-12-28T13:09:37.626Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -5147,7 +5108,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:04.445Z",
+      "checkedAt": "2026-12-28T13:09:39.043Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -5176,7 +5137,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:11:04.482Z",
+      "checkedAt": "2026-12-28T13:09:39.043Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -5205,7 +5166,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5234,7 +5195,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5263,7 +5224,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_SOCKET).",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5292,7 +5253,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 401 Unauthorized",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "",
       "httpStatus": 401,
       "requestCount": 1
@@ -5321,7 +5282,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.920Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 1
@@ -5350,7 +5311,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.921Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5379,7 +5340,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.921Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5408,7 +5369,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:02.450Z",
+      "checkedAt": "2026-12-28T13:09:34.921Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5437,7 +5398,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:03.909Z",
+      "checkedAt": "2026-12-28T13:09:37.040Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5465,11 +5426,11 @@
         }
       ],
       "status": "unavailable",
-      "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:04.076Z",
+      "reason": "Respons HLS tidak berisi playlist #EXTM3U.",
+      "checkedAt": "2026-12-28T13:09:37.509Z",
       "method": "",
-      "httpStatus": null,
-      "requestCount": 0
+      "httpStatus": 200,
+      "requestCount": 2
     },
     {
       "id": "http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8",
@@ -5494,11 +5455,11 @@
         }
       ],
       "status": "unavailable",
-      "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:04.267Z",
+      "reason": "Respons HLS tidak berisi playlist #EXTM3U.",
+      "checkedAt": "2026-12-28T13:09:37.565Z",
       "method": "",
-      "httpStatus": null,
-      "requestCount": 0
+      "httpStatus": 200,
+      "requestCount": 2
     },
     {
       "id": "http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8",
@@ -5523,40 +5484,11 @@
         }
       ],
       "status": "unavailable",
-      "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:04.546Z",
+      "reason": "Respons HLS tidak berisi playlist #EXTM3U.",
+      "checkedAt": "2026-12-28T13:09:39.491Z",
       "method": "",
-      "httpStatus": null,
-      "requestCount": 0
-    },
-    {
-      "id": "http://175.158.57.130:8888/stream/channelid/1402218159",
-      "name": "BN Channel (576i)",
-      "tvgId": "BNChannel.id@SD",
-      "group": "Indonesia",
-      "url": "http://175.158.57.130:8888/stream/channelid/1402218159",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:04.721Z",
-      "method": "",
-      "httpStatus": null,
-      "requestCount": 0
+      "httpStatus": 200,
+      "requestCount": 2
     },
     {
       "id": "https://flv.intechmedia.net/live/ch112.m3u8",
@@ -5581,11 +5513,11 @@
         }
       ],
       "status": "unavailable",
-      "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:04.782Z",
+      "reason": "Koneksi gagal (ECONNRESET).",
+      "checkedAt": "2026-12-28T13:09:38.206Z",
       "method": "",
-      "httpStatus": 404,
-      "requestCount": 1
+      "httpStatus": null,
+      "requestCount": 0
     },
     {
       "id": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
@@ -5611,10 +5543,10 @@
       ],
       "status": "unavailable",
       "reason": "Playlist HLS tidak lagi maju selama sekitar 2000 ms.",
-      "checkedAt": "2026-12-27T11:11:04.803Z",
+      "checkedAt": "2026-12-28T13:09:39.102Z",
       "method": "",
       "httpStatus": 200,
-      "requestCount": 15
+      "requestCount": 13
     },
     {
       "id": "https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8",
@@ -5640,7 +5572,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:04.843Z",
+      "checkedAt": "2026-12-28T13:09:39.102Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5669,7 +5601,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:04.982Z",
+      "checkedAt": "2026-12-28T13:09:39.229Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5698,7 +5630,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:05.041Z",
+      "checkedAt": "2026-12-28T13:09:39.506Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5727,7 +5659,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:05.544Z",
+      "checkedAt": "2026-12-28T13:09:39.910Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5756,7 +5688,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:07.801Z",
+      "checkedAt": "2026-12-28T13:09:40.334Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5785,7 +5717,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.258Z",
+      "checkedAt": "2026-12-28T13:10:03.176Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5814,7 +5746,7 @@
       ],
       "status": "unavailable",
       "reason": "Host mengarah ke alamat IP privat atau khusus.",
-      "checkedAt": "2026-12-27T11:11:08.386Z",
+      "checkedAt": "2026-12-28T13:09:40.398Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5843,7 +5775,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:08.699Z",
+      "checkedAt": "2026-12-28T13:09:40.876Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5872,7 +5804,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:09.817Z",
+      "checkedAt": "2026-12-28T13:09:41.583Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5901,7 +5833,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:09.895Z",
+      "checkedAt": "2026-12-28T13:09:41.853Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5930,7 +5862,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:12.656Z",
+      "checkedAt": "2026-12-28T13:09:43.484Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -5959,7 +5891,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:13.195Z",
+      "checkedAt": "2026-12-28T13:09:44.202Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -5988,7 +5920,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:13.256Z",
+      "checkedAt": "2026-12-28T13:09:44.275Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6017,39 +5949,10 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:15.650Z",
+      "checkedAt": "2026-12-28T13:09:50.136Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
-    },
-    {
-      "id": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
-      "name": "Jogja TV (720p) [Not 24/7]",
-      "tvgId": "JogjaTV.id@SD",
-      "group": "Indonesia",
-      "url": "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Playlist HLS tidak lagi maju selama sekitar 4000 ms.",
-      "checkedAt": "2026-12-27T11:11:16.150Z",
-      "method": "",
-      "httpStatus": 200,
-      "requestCount": 11
     },
     {
       "id": "http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8",
@@ -6075,7 +5978,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.611Z",
+      "checkedAt": "2026-12-28T13:10:03.646Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6104,7 +6007,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.787Z",
+      "checkedAt": "2026-12-28T13:10:03.881Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6133,7 +6036,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 503 Service Unavailable",
-      "checkedAt": "2026-12-27T11:11:17.947Z",
+      "checkedAt": "2026-12-28T13:09:52.133Z",
       "method": "",
       "httpStatus": 503,
       "requestCount": 1
@@ -6161,11 +6064,11 @@
         }
       ],
       "status": "unavailable",
-      "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:19.079Z",
+      "reason": "Koneksi gagal (ECONNRESET).",
+      "checkedAt": "2026-12-28T13:09:53.274Z",
       "method": "",
-      "httpStatus": 404,
-      "requestCount": 1
+      "httpStatus": null,
+      "requestCount": 0
     },
     {
       "id": "http://202.150.172.59/MagnaChannel/index.m3u8",
@@ -6191,7 +6094,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:20.144Z",
+      "checkedAt": "2026-12-28T13:09:53.828Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6220,7 +6123,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:23.638Z",
+      "checkedAt": "2026-12-28T13:10:00.624Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6249,7 +6152,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:23.693Z",
+      "checkedAt": "2026-12-28T13:10:00.665Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 2
@@ -6278,7 +6181,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:25.549Z",
+      "checkedAt": "2026-12-28T13:10:01.718Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6307,7 +6210,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:26.133Z",
+      "checkedAt": "2026-12-28T13:10:03.084Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6336,7 +6239,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.030Z",
+      "checkedAt": "2026-12-28T13:10:03.745Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 3
@@ -6365,7 +6268,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.282Z",
+      "checkedAt": "2026-12-28T13:10:04.119Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6394,7 +6297,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.428Z",
+      "checkedAt": "2026-12-28T13:10:04.438Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6423,10 +6326,68 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:57.576Z",
+      "checkedAt": "2026-12-28T13:10:31.521Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
+    },
+    {
+      "id": "https://pujatv.siar.us/live/pujatv.m3u8",
+      "name": "Puja TV Aceh (1080p) [Not 24/7]",
+      "tvgId": "PujaTVAceh.id@SD",
+      "group": "Indonesia",
+      "url": "https://pujatv.siar.us/live/pujatv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-28T13:10:04.817Z",
+      "method": "",
+      "httpStatus": 404,
+      "requestCount": 2
+    },
+    {
+      "id": "https://www.streaming.radartv.co.id/hls/test.m3u8",
+      "name": "Radar Lampung TV (480p)",
+      "tvgId": "RadarLampungTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
+      "checkedAt": "2026-12-28T13:10:05.097Z",
+      "method": "",
+      "httpStatus": null,
+      "requestCount": 0
     },
     {
       "id": "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8",
@@ -6451,10 +6412,10 @@
         }
       ],
       "status": "unavailable",
-      "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:30.627Z",
+      "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
+      "checkedAt": "2026-12-28T13:10:05.218Z",
       "method": "",
-      "httpStatus": 404,
+      "httpStatus": 200,
       "requestCount": 1
     },
     {
@@ -6481,7 +6442,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:31.119Z",
+      "checkedAt": "2026-12-28T13:10:05.987Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6510,36 +6471,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:31.208Z",
-      "method": "",
-      "httpStatus": null,
-      "requestCount": 0
-    },
-    {
-      "id": "http://175.158.57.130:8888/stream/channelid/412436804",
-      "name": "Rajawali TV (576i)",
-      "tvgId": "",
-      "group": "Indonesia",
-      "url": "http://175.158.57.130:8888/stream/channelid/412436804",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:31.602Z",
+      "checkedAt": "2026-12-28T13:10:06.356Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6568,7 +6500,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:36.621Z",
+      "checkedAt": "2026-12-28T13:10:06.481Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6597,7 +6529,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:40.615Z",
+      "checkedAt": "2026-12-28T13:10:11.831Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6626,7 +6558,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 451 Unavailable For Legal Reasons",
-      "checkedAt": "2026-12-27T11:11:41.113Z",
+      "checkedAt": "2026-12-28T13:10:13.604Z",
       "method": "",
       "httpStatus": 451,
       "requestCount": 1
@@ -6655,7 +6587,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR).",
-      "checkedAt": "2026-12-27T11:11:41.222Z",
+      "checkedAt": "2026-12-28T13:10:15.604Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6684,7 +6616,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:41.469Z",
+      "checkedAt": "2026-12-28T13:10:15.945Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6713,7 +6645,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:41.613Z",
+      "checkedAt": "2026-12-28T13:10:16.603Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6742,10 +6674,39 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:42.046Z",
+      "checkedAt": "2026-12-28T13:10:16.603Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
+    },
+    {
+      "id": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+      "name": "Selaparang TV (720p) [Not 24/7]",
+      "tvgId": "SelaparangTV.id@SD",
+      "group": "Indonesia",
+      "url": "https://selaparangtv.siar.us/live/selaparangtv.m3u8",
+      "sources": [
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "Playlist HLS tidak lagi maju selama sekitar 2000 ms.",
+      "checkedAt": "2026-12-28T13:10:16.832Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 19
     },
     {
       "id": "http://116.254.112.74/hls/cakralive.m3u8",
@@ -6771,7 +6732,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:42.795Z",
+      "checkedAt": "2026-12-28T13:10:17.361Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6800,7 +6761,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:58.192Z",
+      "checkedAt": "2026-12-28T13:10:32.057Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6829,36 +6790,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:12:25.160Z",
-      "method": "",
-      "httpStatus": 404,
-      "requestCount": 1
-    },
-    {
-      "id": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-      "name": "Sultra TV (720p) [Not 24/7]",
-      "tvgId": "SultraTV.id@SD",
-      "group": "Indonesia",
-      "url": "http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8",
-      "sources": [
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:12:25.520Z",
+      "checkedAt": "2026-12-28T13:10:59.982Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6887,7 +6819,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:11:51.886Z",
+      "checkedAt": "2026-12-28T13:10:22.096Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 1
@@ -6916,7 +6848,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:51.955Z",
+      "checkedAt": "2026-12-28T13:10:22.238Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -6945,7 +6877,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:52.101Z",
+      "checkedAt": "2026-12-28T13:10:22.790Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -6974,7 +6906,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:52.389Z",
+      "checkedAt": "2026-12-28T13:10:25.667Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7003,7 +6935,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:55.097Z",
+      "checkedAt": "2026-12-28T13:10:27.590Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 1
@@ -7032,7 +6964,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (ECONNREFUSED).",
-      "checkedAt": "2026-12-27T11:11:56.761Z",
+      "checkedAt": "2026-12-28T13:10:28.501Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7061,7 +6993,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (ECONNREFUSED).",
-      "checkedAt": "2026-12-27T11:11:56.831Z",
+      "checkedAt": "2026-12-28T13:10:28.739Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7090,7 +7022,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:56.935Z",
+      "checkedAt": "2026-12-28T13:10:29.144Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7118,11 +7050,11 @@
         }
       ],
       "status": "unavailable",
-      "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:57.057Z",
+      "reason": "Koneksi gagal (ECONNRESET).",
+      "checkedAt": "2026-12-28T13:10:32.471Z",
       "method": "",
-      "httpStatus": 404,
-      "requestCount": 1
+      "httpStatus": null,
+      "requestCount": 0
     },
     {
       "id": "http://202.150.172.59/VTVHD/index.m3u8",
@@ -7148,7 +7080,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:11:57.661Z",
+      "checkedAt": "2026-12-28T13:10:33.036Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7177,39 +7109,10 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:11:58.470Z",
+      "checkedAt": "2026-12-28T13:10:33.081Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 2
-    },
-    {
-      "id": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
-      "name": "ALJAZEERA",
-      "tvgId": "77",
-      "group": "Indonesia Channels",
-      "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Playlist HLS tidak lagi maju selama sekitar 11000 ms.",
-      "checkedAt": "2026-12-27T11:12:02.591Z",
-      "method": "",
-      "httpStatus": 200,
-      "requestCount": 7
     },
     {
       "id": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
@@ -7245,7 +7148,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:15.121Z",
+      "checkedAt": "2026-12-28T13:10:47.586Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7274,7 +7177,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:17.466Z",
+      "checkedAt": "2026-12-28T13:10:57.808Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7313,7 +7216,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:25.697Z",
+      "checkedAt": "2026-12-28T13:11:01.844Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 1
@@ -7342,10 +7245,10 @@
       ],
       "status": "unavailable",
       "reason": "Playlist HLS tidak lagi maju selama sekitar 6000 ms.",
-      "checkedAt": "2026-12-27T11:12:27.553Z",
+      "checkedAt": "2026-12-28T13:11:01.865Z",
       "method": "",
       "httpStatus": 200,
-      "requestCount": 4
+      "requestCount": 9
     },
     {
       "id": "https://dutatv.siar.us/dutatv/live/playlist.m3u8",
@@ -7381,7 +7284,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:32.375Z",
+      "checkedAt": "2026-12-28T13:11:07.123Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 1
@@ -7410,7 +7313,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:12:34.589Z",
+      "checkedAt": "2026-12-28T13:11:09.848Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -7449,48 +7352,9 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:34.728Z",
+      "checkedAt": "2026-12-28T13:11:10.200Z",
       "method": "",
       "httpStatus": 200,
-      "requestCount": 1
-    },
-    {
-      "id": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
-      "name": "Global TV (RCTI+)",
-      "tvgId": "GTV.id@SD",
-      "group": "Indonesia Channels",
-      "url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:12:36.535Z",
-      "method": "",
-      "httpStatus": 403,
       "requestCount": 1
     },
     {
@@ -7517,7 +7381,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:36.848Z",
+      "checkedAt": "2026-12-28T13:11:13.002Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7546,39 +7410,10 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:12:43.031Z",
+      "checkedAt": "2026-12-28T13:11:21.392Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
-    },
-    {
-      "id": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
-      "name": "iNews HD",
-      "tvgId": "iNews.id",
-      "group": "Indonesia Channels",
-      "url": "https://cdn.pishow.tv/ott/live/411/master.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Playlist HLS tidak lagi maju selama sekitar 4000 ms.",
-      "checkedAt": "2026-12-27T11:12:45.528Z",
-      "method": "",
-      "httpStatus": 200,
-      "requestCount": 17
     },
     {
       "id": "https://re1.siar.us/madutv/hd720/playlist.m3u8",
@@ -7614,7 +7449,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:12:56.246Z",
+      "checkedAt": "2026-12-28T13:11:34.418Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 1
@@ -7653,39 +7488,10 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:13:00.569Z",
+      "checkedAt": "2026-12-28T13:11:35.737Z",
       "method": "",
       "httpStatus": 404,
       "requestCount": 2
-    },
-    {
-      "id": "https://allcutv.rctiplus.id/mnctv2023.m3u8",
-      "name": "MNC TV (RCTI+)",
-      "tvgId": "MNCTV.id",
-      "group": "Indonesia Channels",
-      "url": "https://allcutv.rctiplus.id/mnctv2023.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:00.744Z",
-      "method": "",
-      "httpStatus": 403,
-      "requestCount": 1
     },
     {
       "id": "https://dsgtq5sngxkde.cloudfront.net/moji/512.m3u8",
@@ -7711,7 +7517,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:01.196Z",
+      "checkedAt": "2026-12-28T13:11:36.498Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -7750,9 +7556,77 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:13:06.915Z",
+      "checkedAt": "2026-12-28T13:11:38.723Z",
       "method": "",
       "httpStatus": 200,
+      "requestCount": 1
+    },
+    {
+      "id": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "name": "RCTV",
+      "tvgId": "i10040",
+      "group": "Indonesia Channels",
+      "url": "https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "Playlist HLS tidak lagi maju selama sekitar 7000 ms.",
+      "checkedAt": "2026-12-28T13:11:45.359Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 13
+    },
+    {
+      "id": "https://rodjatv.com/rodjatv/live.m3u8",
+      "name": "Rodja.tv",
+      "tvgId": "110",
+      "group": "Indonesia Channels",
+      "url": "https://rodjatv.com/rodjatv/live.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 404 Not Found",
+      "checkedAt": "2026-12-28T13:11:47.272Z",
+      "method": "",
+      "httpStatus": 404,
       "requestCount": 1
     },
     {
@@ -7789,7 +7663,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:10.234Z",
+      "checkedAt": "2026-12-28T13:11:48.098Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -7818,10 +7692,49 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:18.489Z",
+      "checkedAt": "2026-12-28T13:11:52.468Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
+    },
+    {
+      "id": "https://e.siar.us/live/smtv.m3u8",
+      "name": "SMTV (720p)",
+      "tvgId": "SMTV.id@SD",
+      "group": "Indonesia Channels",
+      "url": "https://e.siar.us/live/smtv.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "Playlist HLS tidak lagi maju selama sekitar 2000 ms.",
+      "checkedAt": "2026-12-28T13:11:52.591Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 16
     },
     {
       "id": "https://v2.siar.us/tatv/live.sdp/playlist.m3u8",
@@ -7857,7 +7770,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:13:34.142Z",
+      "checkedAt": "2026-12-28T13:12:05.958Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 1
@@ -7886,7 +7799,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:13:39.146Z",
+      "checkedAt": "2026-12-28T13:12:13.923Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -7915,10 +7828,49 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:13:40.670Z",
+      "checkedAt": "2026-12-28T13:12:16.829Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
+    },
+    {
+      "id": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
+      "name": "TVRI Jambi",
+      "tvgId": "auto.tvri.jambi",
+      "group": "Indonesia Channels",
+      "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8",
+      "sources": [
+        "dhanytv",
+        "iptv-org"
+      ],
+      "sourceNames": [
+        "DhanyTV",
+        "iptv-org"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        },
+        {
+          "id": "iptv-org",
+          "name": "iptv-org",
+          "repository": "https://github.com/iptv-org/iptv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "Waktu tunggu 40000 ms habis.",
+      "checkedAt": "2026-12-28T13:13:16.694Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 12
     },
     {
       "id": "https://dsgtq5sngxkde.cloudfront.net/celebrities/512.m3u8",
@@ -7944,39 +7896,10 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:50.665Z",
+      "checkedAt": "2026-12-28T13:12:24.330Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
-    },
-    {
-      "id": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
-      "name": "Channel Jowo (DensTV)",
-      "tvgId": "Channel Jowo",
-      "group": "Indonesian Entertainment & Movies",
-      "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Playlist HLS tidak lagi maju selama sekitar 10000 ms.",
-      "checkedAt": "2026-12-27T11:13:50.746Z",
-      "method": "",
-      "httpStatus": 200,
-      "requestCount": 4
     },
     {
       "id": "https://dsgtq5sngxkde.cloudfront.net/mncent/512.m3u8",
@@ -8002,7 +7925,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:54.871Z",
+      "checkedAt": "2026-12-28T13:12:25.626Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8031,7 +7954,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:54.948Z",
+      "checkedAt": "2026-12-28T13:12:25.715Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8060,7 +7983,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:54.996Z",
+      "checkedAt": "2026-12-28T13:12:25.740Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8089,7 +8012,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:55.033Z",
+      "checkedAt": "2026-12-28T13:12:25.824Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8118,7 +8041,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:55.066Z",
+      "checkedAt": "2026-12-28T13:12:25.902Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8147,7 +8070,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:55.247Z",
+      "checkedAt": "2026-12-28T13:12:26.466Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8176,7 +8099,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:55.618Z",
+      "checkedAt": "2026-12-28T13:12:26.710Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8205,7 +8128,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:55.799Z",
+      "checkedAt": "2026-12-28T13:12:27.291Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8234,7 +8157,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.073Z",
+      "checkedAt": "2026-12-28T13:12:27.324Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8263,7 +8186,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.164Z",
+      "checkedAt": "2026-12-28T13:12:27.831Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8292,7 +8215,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.255Z",
+      "checkedAt": "2026-12-28T13:12:27.908Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8321,7 +8244,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.256Z",
+      "checkedAt": "2026-12-28T13:12:27.908Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8350,7 +8273,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.650Z",
+      "checkedAt": "2026-12-28T13:12:28.425Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8379,7 +8302,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.898Z",
+      "checkedAt": "2026-12-28T13:12:28.590Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8408,7 +8331,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:56.898Z",
+      "checkedAt": "2026-12-28T13:12:28.719Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8437,7 +8360,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:57.080Z",
+      "checkedAt": "2026-12-28T13:12:28.837Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8466,7 +8389,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:57.080Z",
+      "checkedAt": "2026-12-28T13:12:29.096Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8495,7 +8418,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:57.258Z",
+      "checkedAt": "2026-12-28T13:12:29.606Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8524,7 +8447,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:13:57.263Z",
+      "checkedAt": "2026-12-28T13:12:29.688Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8553,7 +8476,7 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_CONNECT_TIMEOUT).",
-      "checkedAt": "2026-12-27T11:13:57.640Z",
+      "checkedAt": "2026-12-28T13:12:29.944Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8582,7 +8505,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:57.641Z",
+      "checkedAt": "2026-12-28T13:12:29.945Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8611,7 +8534,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:57.677Z",
+      "checkedAt": "2026-12-28T13:12:30.002Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8640,7 +8563,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:57.711Z",
+      "checkedAt": "2026-12-28T13:12:30.014Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8669,39 +8592,10 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:13:57.720Z",
+      "checkedAt": "2026-12-28T13:12:30.048Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
-    },
-    {
-      "id": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-      "name": "Nickelodeon (Vision+)",
-      "tvgId": "Nickelodeon.id",
-      "group": "Kids",
-      "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-      "sources": [
-        "dhanytv"
-      ],
-      "sourceNames": [
-        "DhanyTV"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Playlist HLS tidak lagi maju selama sekitar 11000 ms.",
-      "checkedAt": "2026-12-27T11:13:57.728Z",
-      "method": "",
-      "httpStatus": 200,
-      "requestCount": 4
     },
     {
       "id": "https://dsgtq5sngxkde.cloudfront.net/zoomoo/512.m3u8",
@@ -8727,7 +8621,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:00.578Z",
+      "checkedAt": "2026-12-28T13:12:30.317Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8756,7 +8650,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:03.428Z",
+      "checkedAt": "2026-12-28T13:12:40.004Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -8785,7 +8679,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:03.463Z",
+      "checkedAt": "2026-12-28T13:12:40.037Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8814,7 +8708,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:03.647Z",
+      "checkedAt": "2026-12-28T13:12:40.299Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8843,7 +8737,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:03.832Z",
+      "checkedAt": "2026-12-28T13:12:40.820Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8872,7 +8766,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.019Z",
+      "checkedAt": "2026-12-28T13:12:40.822Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8901,7 +8795,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.108Z",
+      "checkedAt": "2026-12-28T13:12:41.074Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8930,7 +8824,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.205Z",
+      "checkedAt": "2026-12-28T13:12:41.318Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8959,7 +8853,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.205Z",
+      "checkedAt": "2026-12-28T13:12:41.319Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -8988,7 +8882,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.384Z",
+      "checkedAt": "2026-12-28T13:12:41.593Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9017,7 +8911,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.126Z",
+      "checkedAt": "2026-12-28T13:12:41.593Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9046,7 +8940,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.564Z",
+      "checkedAt": "2026-12-28T13:12:41.849Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9075,7 +8969,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.578Z",
+      "checkedAt": "2026-12-28T13:12:42.113Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9104,7 +8998,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.398Z",
+      "checkedAt": "2026-12-28T13:12:42.386Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9133,7 +9027,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.809Z",
+      "checkedAt": "2026-12-28T13:12:42.507Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9162,7 +9056,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.809Z",
+      "checkedAt": "2026-12-28T13:12:42.509Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9191,7 +9085,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.250Z",
+      "checkedAt": "2026-12-28T13:12:43.020Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9220,7 +9114,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:04.744Z",
+      "checkedAt": "2026-12-28T13:12:42.754Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9249,7 +9143,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.353Z",
+      "checkedAt": "2026-12-28T13:12:43.020Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9278,7 +9172,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.363Z",
+      "checkedAt": "2026-12-28T13:12:43.553Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9307,7 +9201,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.545Z",
+      "checkedAt": "2026-12-28T13:12:43.584Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9336,7 +9230,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.625Z",
+      "checkedAt": "2026-12-28T13:12:43.908Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9365,7 +9259,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.069Z",
+      "checkedAt": "2026-12-28T13:12:43.293Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9394,7 +9288,7 @@
       ],
       "status": "unavailable",
       "reason": "DNS gagal (ENOTFOUND).",
-      "checkedAt": "2026-12-27T11:14:05.445Z",
+      "checkedAt": "2026-12-28T13:12:43.830Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
@@ -9423,17 +9317,17 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:05.727Z",
+      "checkedAt": "2026-12-28T13:12:44.155Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
     },
     {
-      "id": "https://akativi.siar.us/live/akativi.m3u8",
-      "name": "JAKTV (Vision +)",
-      "tvgId": "JakTV.id",
+      "id": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
+      "name": "GTV",
+      "tvgId": "auto.gtv",
       "group": "Local Channels",
-      "url": "https://akativi.siar.us/live/akativi.m3u8",
+      "url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
       "sources": [
         "dhanytv",
         "iptv-org"
@@ -9461,11 +9355,40 @@
         }
       ],
       "status": "unavailable",
-      "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:14:05.806Z",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-28T13:12:44.260Z",
       "method": "",
-      "httpStatus": 404,
+      "httpStatus": 403,
       "requestCount": 1
+    },
+    {
+      "id": "https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8",
+      "name": "Jowo Channel",
+      "tvgId": "2669",
+      "group": "Local Channels",
+      "url": "https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "Playlist HLS tidak lagi maju selama sekitar 10000 ms.",
+      "checkedAt": "2026-12-28T13:12:44.507Z",
+      "method": "",
+      "httpStatus": 200,
+      "requestCount": 7
     },
     {
       "id": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
@@ -9501,9 +9424,38 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 404 Not Found",
-      "checkedAt": "2026-12-27T11:14:05.914Z",
+      "checkedAt": "2026-12-28T13:12:44.607Z",
       "method": "",
       "httpStatus": 404,
+      "requestCount": 1
+    },
+    {
+      "id": "https://allcutv.rctiplus.id/mnctv2023.m3u8",
+      "name": "MNCTV",
+      "tvgId": "auto.mnctv",
+      "group": "Local Channels",
+      "url": "https://allcutv.rctiplus.id/mnctv2023.m3u8",
+      "sources": [
+        "dhanytv"
+      ],
+      "sourceNames": [
+        "DhanyTV"
+      ],
+      "sourceProvenance": [
+        {
+          "id": "dhanytv",
+          "name": "DhanyTV",
+          "repository": "https://github.com/dhasap/dhanytv",
+          "type": "community",
+          "rightsStatus": "unverified",
+          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
+        }
+      ],
+      "status": "unavailable",
+      "reason": "HTTP 403 Forbidden",
+      "checkedAt": "2026-12-28T13:12:44.846Z",
+      "method": "",
+      "httpStatus": 403,
       "requestCount": 1
     },
     {
@@ -9530,7 +9482,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:07.824Z",
+      "checkedAt": "2026-12-28T13:12:46.007Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9559,7 +9511,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:07.833Z",
+      "checkedAt": "2026-12-28T13:12:46.018Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9588,7 +9540,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:07.843Z",
+      "checkedAt": "2026-12-28T13:12:46.094Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9627,10 +9579,10 @@
       ],
       "status": "unavailable",
       "reason": "Playlist HLS tidak lagi maju selama sekitar 2000 ms.",
-      "checkedAt": "2026-12-27T11:14:07.851Z",
+      "checkedAt": "2026-12-28T13:12:46.134Z",
       "method": "",
       "httpStatus": 200,
-      "requestCount": 23
+      "requestCount": 15
     },
     {
       "id": "https://dsgtq5sngxkde.cloudfront.net/musiktv/1024.m3u8",
@@ -9656,7 +9608,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:08.990Z",
+      "checkedAt": "2026-12-28T13:12:47.571Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9685,7 +9637,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:10.874Z",
+      "checkedAt": "2026-12-28T13:12:51.573Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9714,7 +9666,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:10.891Z",
+      "checkedAt": "2026-12-28T13:12:51.736Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9743,7 +9695,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:10.899Z",
+      "checkedAt": "2026-12-28T13:12:51.753Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9772,7 +9724,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.403Z",
+      "checkedAt": "2026-12-28T13:12:52.036Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9801,7 +9753,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.414Z",
+      "checkedAt": "2026-12-28T13:12:52.040Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9830,7 +9782,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.424Z",
+      "checkedAt": "2026-12-28T13:12:52.051Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9859,7 +9811,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.456Z",
+      "checkedAt": "2026-12-28T13:12:52.061Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9888,7 +9840,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.463Z",
+      "checkedAt": "2026-12-28T13:12:52.069Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9917,7 +9869,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.471Z",
+      "checkedAt": "2026-12-28T13:12:52.073Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9946,7 +9898,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.477Z",
+      "checkedAt": "2026-12-28T13:12:52.089Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -9975,7 +9927,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.485Z",
+      "checkedAt": "2026-12-28T13:12:52.090Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10004,7 +9956,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.493Z",
+      "checkedAt": "2026-12-28T13:12:52.122Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10033,7 +9985,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.540Z",
+      "checkedAt": "2026-12-28T13:12:52.123Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10062,7 +10014,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.548Z",
+      "checkedAt": "2026-12-28T13:12:52.166Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10091,7 +10043,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.556Z",
+      "checkedAt": "2026-12-28T13:12:52.166Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10120,7 +10072,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.564Z",
+      "checkedAt": "2026-12-28T13:12:52.242Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10149,7 +10101,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.605Z",
+      "checkedAt": "2026-12-28T13:12:52.242Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10178,7 +10130,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:11.613Z",
+      "checkedAt": "2026-12-28T13:12:52.331Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10207,10 +10159,10 @@
       ],
       "status": "unavailable",
       "reason": "Playlist HLS tidak lagi maju selama sekitar 4000 ms.",
-      "checkedAt": "2026-12-27T11:14:18.720Z",
+      "checkedAt": "2026-12-28T13:12:56.592Z",
       "method": "",
       "httpStatus": 200,
-      "requestCount": 25
+      "requestCount": 13
     },
     {
       "id": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8",
@@ -10236,7 +10188,7 @@
       ],
       "status": "unavailable",
       "reason": "Playlist HLS tidak lagi maju selama sekitar 4000 ms.",
-      "checkedAt": "2026-12-27T11:14:27.772Z",
+      "checkedAt": "2026-12-28T13:12:56.892Z",
       "method": "",
       "httpStatus": 200,
       "requestCount": 7
@@ -10265,7 +10217,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:33.448Z",
+      "checkedAt": "2026-12-28T13:13:11.342Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10294,7 +10246,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:33.478Z",
+      "checkedAt": "2026-12-28T13:13:11.445Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10323,7 +10275,7 @@
       ],
       "status": "unavailable",
       "reason": "HTTP 403 Forbidden",
-      "checkedAt": "2026-12-27T11:14:33.487Z",
+      "checkedAt": "2026-12-28T13:13:11.475Z",
       "method": "",
       "httpStatus": 403,
       "requestCount": 1
@@ -10352,49 +10304,10 @@
       ],
       "status": "unavailable",
       "reason": "Koneksi gagal (UND_ERR_SOCKET).",
-      "checkedAt": "2026-12-27T11:14:33.495Z",
+      "checkedAt": "2026-12-28T13:13:11.485Z",
       "method": "",
       "httpStatus": null,
       "requestCount": 0
-    },
-    {
-      "id": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
-      "name": "TVRI DKI",
-      "tvgId": "589",
-      "group": "TVRI",
-      "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8",
-      "sources": [
-        "dhanytv",
-        "iptv-org"
-      ],
-      "sourceNames": [
-        "DhanyTV",
-        "iptv-org"
-      ],
-      "sourceProvenance": [
-        {
-          "id": "dhanytv",
-          "name": "DhanyTV",
-          "repository": "https://github.com/dhasap/dhanytv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Daftar komunitas; izin akses dan redistribusi tiap URL belum diverifikasi SAKTV."
-        },
-        {
-          "id": "iptv-org",
-          "name": "iptv-org",
-          "repository": "https://github.com/iptv-org/iptv",
-          "type": "community",
-          "rightsStatus": "unverified",
-          "rightsNote": "Metadata berasal dari repositori komunitas; verifikasi syarat dan izin per stream pada pemiliknya."
-        }
-      ],
-      "status": "unavailable",
-      "reason": "Redirect menurunkan koneksi HTTPS ke HTTP.",
-      "checkedAt": "2026-12-27T11:17:02.016Z",
-      "method": "",
-      "httpStatus": 302,
-      "requestCount": 8
     }
   ]
 }
