@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T13:20:44.572Z",
+  "checkedAt": "2026-12-29T12:45:50.613Z",
   "summary": {
-    "channels": 141,
-    "validLinks": 141,
+    "channels": 143,
+    "validLinks": 143,
     "invalidLinks": 0,
-    "httpLinks": 19,
+    "httpLinks": 18,
     "duplicateLinks": 0,
-    "linksWithVlcOptions": 70,
-    "linksWithKodiOptions": 15,
-    "linksWithExtHttp": 13,
+    "linksWithVlcOptions": 71,
+    "linksWithKodiOptions": 14,
+    "linksWithExtHttp": 12,
     "linksWithDrmOrDashMarkers": 0,
     "linksWithCredentialLikeQuery": 1
   },
@@ -17,13 +17,13 @@
     {
       "code": "unencrypted-http",
       "severity": "warning",
-      "count": 19,
+      "count": 18,
       "message": "Sebagian link memakai HTTP tanpa enkripsi; player atau jaringan dapat menolaknya."
     },
     {
       "code": "player-specific-options",
       "severity": "info",
-      "count": 70,
+      "count": 71,
       "message": "Sebagian opsi playlist bergantung pada dukungan player dan versi aplikasi."
     },
     {
