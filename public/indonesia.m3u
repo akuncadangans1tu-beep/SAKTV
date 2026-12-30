@@ -26,53 +26,51 @@ http://202.150.161.117:8000/play/AlBahjahTV
 #EXTVLCOPT:http-referrer=https://abtelevisi.com/
 https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BalikpapanTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Balikpapan TV (720p)
+http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BatamTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Batam TV (480p) [Not 24/7]
 http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BRTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",BRTV (720p)
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",BTV (1080p)
-https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-
 #EXTINF:-1 tvg-id="DensFoodChannel.id@SD" group-title="Indonesia" saktv-source="iptv-org + Dens.TV + komunitas",Dens Food Channel [Not 24/7]
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
-
-#EXTINF:-1 tvg-id="JambiTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Jambi TV
-https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 
 #EXTINF:-1 tvg-id="JekTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Jek TV (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=http://jektv.co.id/livestreaming/
 http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="JogjaTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Jogja TV (720p) [Not 24/7]
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
-
 #EXTINF:-1 tvg-id="JTV.id@Kediri" group-title="Indonesia" saktv-source="iptv-org",JTV Kediri (1080p) [Not 24/7]
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="JTV.id@Malang" group-title="Indonesia" saktv-source="iptv-org",JTV Malang (480p)
-http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="JTV.id@Madiun" group-title="Indonesia" saktv-source="iptv-org",JTV Madiun (720p)
+http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LingkarTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Lingkar TV
-https://lingkartv.my.id/hls/lingkartv.m3u8
+#EXTINF:-1 tvg-id="KidsTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Kids TV
+http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 
 #EXTINF:-1 tvg-id="MagnaChannel.id@SD" group-title="Indonesia" saktv-source="iptv-org",Magna Channel (1080p) [Not 24/7]
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MDTV.id@HD" group-title="Indonesia" saktv-source="iptv-org",MDTV (720p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=dens.tv/tv-local
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+#EXTINF:-1 tvg-id="MGSTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",MGSTV (360p) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://mgstv.co.id/live-streaming/
+https://mgstv.siar.us/live/mgstv.m3u8
 
 #EXTINF:-1 tvg-id="Moji.id@SD" group-title="Indonesia" saktv-source="iptv-org",Moji (480p)
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 
+#EXTINF:-1 tvg-id="MusicInformationChannel.id@SD" group-title="Indonesia" saktv-source="iptv-org",Music Information Channel (720p)
+#EXTVLCOPT:http-referrer=https://mic-indo.com/live
+https://mic.siar.us/mic/live/mic.m3u8
+
 #EXTINF:-1 tvg-id="NabawiTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Nabawi TV (720p)
 http://202.150.161.117:8000/play/NabawiTV
 
-#EXTINF:-1 tvg-id="PadangTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Padang TV (720p) [Not 24/7]
-http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="RadarLampungTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Radar Lampung TV (480p)
+#EXTVLCOPT:http-referrer=https://radartvnews.com/live-streaming/
+https://www.streaming.radartv.co.id/hls/test.m3u8
 
 #EXTINF:-1 tvg-id="RCTI.id@HD" group-title="Indonesia" saktv-source="iptv-org",RCTI HD
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -83,9 +81,6 @@ https://rplus.inisemar.my.id/rcti.m3u8
 #EXTVLCOPT:http-referrer=https://www.radarcirebon.tv/livestreaming/
 https://v10.siar.us/rctv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RiauTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Riau TV (1080p) [Not 24/7]
-http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="SaliraTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Salira TV (720p)
 https://live.salira.tv:3870/stream/play.m3u8
 
@@ -93,21 +88,16 @@ https://live.salira.tv:3870/stream/play.m3u8
 #EXTVLCOPT:http-referrer=selaparangtv.net
 https://selaparangtv.siar.us/live/selaparangtv.m3u8
 
-#EXTINF:-1 tvg-id="SMTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",SMTV (720p) [Not 24/7]
-http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="SriwijayaTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",Sriwijaya TV (720p) [Not 24/7]
+#EXTVLCOPT:http-referrer=sriwijayatv.tv
+https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 
 #EXTINF:-1 tvg-id="SuaraSurabayaVisualRadio.id@Surabaya" group-title="Indonesia" saktv-source="iptv-org",Suara Surabaya Visual Radio (720p)
 #EXTVLCOPT:http-referrer=https://www.suarasurabaya.net/
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVTabalong.id@SD" group-title="Indonesia" saktv-source="iptv-org",TV Tabalong (720p) [Not 24/7]
-https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVRI.id@Yogyakarta" group-title="Indonesia" saktv-source="iptv-org",TVRI Yogyakarta (720p)
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
-
-#EXTINF:-1 tvg-id="UGTV.id@SD" group-title="Indonesia" saktv-source="iptv-org",UGTV (720p)
-https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
 
 #EXTINF:-1 tvg-id="AhsanTV.id@SD" tvg-logo="https://i.imgur.com/dZdUbYd.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
@@ -117,6 +107,9 @@ https://ammedia.siar.us/ammedia/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="77" tvg-name="ALJAZEERA" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_f954a14df53b9be4e301c1faf1c6d39f3e6a0eb3.png" group-title="Indonesia Channels" saktv-source="DhanyTV",ALJAZEERA
 https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
+
+#EXTINF:-1 tvg-id="2667" tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_6b17a7b4bf26862d5afcbaccaac7714f18bafc1d.png" group-title="Indonesia Channels" saktv-source="DhanyTV",Animal Planet
+http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/IRVkD3QGRzroJ4IZzXBpS-0MRls=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/782/e1af8b.png" group-title="Indonesia Channels" saktv-source="DhanyTV + Angel TV",ANTV HD (Vision+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
@@ -173,9 +166,6 @@ https://cdnjktbpid01.transvision.co.id/riutx01-1e53a0a17dec3e103432eeb8b5cdb31b/
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/h/h244/index.m3u8
 
-#EXTINF:-1 tvg-id="i10103" tvg-name="DIM TV" tvg-logo="https://pic.dens.tv/tv_183x174/DIM_TV_1.jpg" group-title="Indonesia Channels" saktv-source="DhanyTV",DIM TV
-https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
-
 #EXTINF:-1 tvg-id="DMITV.id@SD" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",DMI TV (576i)
 https://tvstreamcast.com/tawaftv.m3u8
 
@@ -204,14 +194,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8
 #EXTVLCOPT:http-referrer=https://indonesiana.tv/
 https://tvstreamcast.com/indonesiana.m3u8
 
-#EXTINF:-1 tvg-id="Indosiar.id" tvg-logo="https://thumbor.prod.vidiocdn.com/0plBZ7Gso7gNBJxid9ksA8HMGxc=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/205/54ab19.png" group-title="Indonesia Channels" saktv-source="DhanyTV",Indosiar HD
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-#EXTVLCOPT:http-origin=https://www.dens.tv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
-https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
-
 #EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://thumbor.prod.vidiocdn.com/wSfbef0k6V3fn7rnZa4azgVrLcM=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/728/eb7747.png" group-title="Indonesia Channels" saktv-source="DhanyTV",iNews HD
 https://cdn.pishow.tv/ott/live/411/master.m3u8
 
@@ -221,14 +203,6 @@ http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KawanuaTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Kawanua TV (720p)
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5485" tvg-name="Knowledge+" tvg-logo="" group-title="Indonesia Channels" saktv-source="DhanyTV",Knowledge+
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-#EXTVLCOPT:http-origin=https://www.dens.tv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
-https://op-flashcon-digdayahd-1.dens.tv/h/h218/index.m3u8
-
 #EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/Pf8yLSfHEUZeRI9tUzLDR2U8Zow=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/874/042ca3.png" group-title="Indonesia Channels" saktv-source="DhanyTV + Dens.TV + komunitas",Kompas TV HD
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
@@ -237,16 +211,11 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h218/index.m3u8
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 
+#EXTINF:-1 tvg-id="auto.lingkartv" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",LingkarTV
+https://lingkartv.my.id/hls/lingkartv.m3u8
+
 #EXTINF:-1 tvg-id="1082" tvg-name="Love Nature V+" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_ca515242f6eba7de56e105f435d848475b318211.png" group-title="Indonesia Channels" saktv-source="DhanyTV",Love Nature V+
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-
-#EXTINF:-1 tvg-id="MagnaChannel.id" group-title="Indonesia Channels" saktv-source="DhanyTV + Dens.TV + komunitas",MAGNA Channel (Flashcon)
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-#EXTVLCOPT:http-origin=https://www.dens.tv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
-https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8
 
 #EXTINF:-1 tvg-id="MDTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/LCZH_yEBnTYEQzrU1pB7w7ev-Bw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/875/325605.png" group-title="Indonesia Channels" saktv-source="DhanyTV",MDTV HD
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -255,6 +224,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
+
+#EXTINF:-1 tvg-id="MetroTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/u0aa_S_rQeujrp5eR6LwXdertrI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/777/ea8483.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Metro TV HD (Alt 2)
+https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://thumbor.prod.vidiocdn.com/g7gTjD2Il1GI4DJULOZ1cv6NSj4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/206/1823dc.png" group-title="Indonesia Channels" saktv-source="DhanyTV",MOJI TV HD
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -267,11 +239,16 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
 #EXTINF:-1 tvg-id="i10035" tvg-name="MQTV" tvg-logo="/logo/i10035.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",MQTV
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="724" tvg-name="Music TV" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_cd817cc30832f1c158ca996a060be23359a158f1.png" group-title="Indonesia Channels" saktv-source="DhanyTV",Music TV
-http://91.235.165.117:8001/play/a01u/index.m3u8
-
 #EXTINF:-1 tvg-id="5486" tvg-name="NET TV" tvg-logo="" group-title="Indonesia Channels" saktv-source="DhanyTV",NET TV
 http://45.226.205.96:48000/play/a09p/index.m3u8
+
+#EXTINF:-1 tvg-id="auto.nusantara.tv" tvg-logo="https://thumbor.prod.vidiocdn.com/npPL9VlWMJ5owmeupR7ucPjdGl4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7432/bfecbc.png" group-title="Indonesia Channels" saktv-source="DhanyTV + Dens.TV + komunitas",Nusantara TV (DensTV)
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
+https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-
 
 #EXTINF:-1 tvg-id="PKTV.id@SD" tvg-logo="https://i.imgur.com/mldv8Sf.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",PKTV (480p)
 #EXTVLCOPT:http-referrer=https://pktvkaltim.com/acara/live-content/?noamp=mobile
@@ -279,6 +256,9 @@ https://streaming.id18.tunnel.my.id/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PONTV.id@SD" tvg-logo="https://i.imgur.com/P5erWzm.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",PONTV (720p)
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="i10040" tvg-name="RCTV" tvg-logo="/logo/i10040.png" group-title="Indonesia Channels" saktv-source="DhanyTV",RCTV
+https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="110" tvg-name="Rodja.tv" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_e106d4b24e4fed33262db9a309eaca294dce0b79.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Rodja.tv
 https://rodjatv.com/rodjatv/live.m3u8
@@ -289,10 +269,6 @@ https://live.salamtelevisi.com/hls/0/stream.m3u8
 
 #EXTINF:-1 tvg-id="i10043" tvg-name="Salira TV" tvg-logo="/logo/i10043.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-id="SangajiTV.id@SD" tvg-logo="https://i.imgur.com/4rTNT8F.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",Sangaji TV (720p)
-#EXTVLCOPT:http-referrer=https://sangajitv.co.id/
-https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 
 #EXTINF:-1 tvg-id="SCTV.id" tvg-name="SCTV" group-title="Indonesia Channels" saktv-source="DhanyTV",SCTV
 https://cdnjktbpid01.transvision.co.id/riutx01-1e53a0a17dec3e103432eeb8b5cdb31b/hls/U0NUVi1teQ/index.m3u8
@@ -369,10 +345,6 @@ https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
 
-#EXTINF:-1 tvg-id="TVRI.id" tvg-logo="https://thumbor.prod.vidiocdn.com/F6W__Y0wn_7mFW0cOuz7mi7qjWU=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6441/528cc9.png" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",TVRI Nasional (HLS - Tanpa DRM)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-
 #EXTINF:-1 tvg-id="auto.tvri.papua" group-title="Indonesia Channels" saktv-source="DhanyTV + iptv-org",TVRI Papua
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
@@ -429,6 +401,9 @@ https://banyumas.staratv.id/hls/stream.m3u8
 #EXTINF:-1 tvg-id="auto.tvmu" group-title="Moslem Channel" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_TVMU_2025_03_17_15_03_28.png" saktv-source="DhanyTV + iptv-org",TVMu
 https://e.siar.us/live/tvmu.m3u8
 
+#EXTINF:-1 tvg-id="auto.jowo" tvg-logo="https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png" group-title="Nasional" saktv-source="DhanyTV",JOWO
+https://khano.nng.cloudns.us/live/m3u8/id/1de333734b1b7e0.m3u8
+
 #EXTINF:-1 tvg-id="BBCWorldNews.id" tvg-name="BBC World News" group-title="News" saktv-source="DhanyTV",BBC World News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
@@ -441,12 +416,6 @@ https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8
 
 #EXTINF:-1 tvg-id="3abn.international.network" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Religious" saktv-source="DhanyTV",3ABN International Network (720p)
 https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="a.r.canal.adventista" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Religious" saktv-source="DhanyTV",A&R Canal Adventista (720p)
-http://51.222.9.192:3589/stream/play.m3u8
-
-#EXTINF:-1 tvg-id="abhp.tv" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Religious" saktv-source="DhanyTV",ABHP TV (480p)
-https://vietprocast.app/hls/abhp/index.m3u8
 
 #EXTINF:-1 tvg-id="abn.afghanistan" tvg-logo="https://i.imgur.com/o0DSsY1.png" group-title="Religious" saktv-source="DhanyTV",ABN Afghanistan (540p)
 https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8
@@ -481,14 +450,6 @@ https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
 
-#EXTINF:-1 tvg-id="TVRI.Jabar.id" tvg-name="TVRI Jabar" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Jabar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
-
-#EXTINF:-1 tvg-id="TVRI.Jateng.id" tvg-name="TVRI Jateng" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Jateng
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
-
 #EXTINF:-1 tvg-id="TVRI.Jatim.id" tvg-name="TVRI Jatim" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Jatim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8
@@ -505,10 +466,6 @@ https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
 
-#EXTINF:-1 tvg-id="TVRI.Kaltim.id" tvg-name="TVRI Kaltim" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Kaltim
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
-
 #EXTINF:-1 tvg-id="TVRI.NTB.id" tvg-name="TVRI NTB" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI NTB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
@@ -517,21 +474,9 @@ https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
 
-#EXTINF:-1 tvg-id="TVRI.Pabar.id" tvg-name="TVRI Papua barat" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Papua barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
-
-#EXTINF:-1 tvg-id="TVRI.Sulbar.id" tvg-name="TVRI Sulbar" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sulbar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
-
 #EXTINF:-1 tvg-id="TVRI.Sulsel.id" tvg-name="TVRI Sulsel" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sulsel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
-
-#EXTINF:-1 tvg-id="TVRI.Sulteng.id" tvg-name="TVRI Sulteng" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sulteng
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
 
 #EXTINF:-1 tvg-id="TVRI.Sultra.id" tvg-name="TVRI Sultra" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sultra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -544,10 +489,6 @@ https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
 #EXTINF:-1 tvg-id="TVRI.Sumbar.id" tvg-name="TVRI Sumbar" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sumbar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
-
-#EXTINF:-1 tvg-id="TVRI.Sumsel.id" tvg-name="TVRI Sumsel" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sumsel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
 
 #EXTINF:-1 tvg-id="TVRI.Sumut.id" tvg-name="TVRI Sumut" group-title="TVRI" saktv-source="DhanyTV + iptv-org",TVRI Sumut
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
