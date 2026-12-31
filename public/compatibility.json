@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T12:05:09.794Z",
+  "checkedAt": "2026-12-31T12:32:23.181Z",
   "summary": {
-    "channels": 129,
-    "validLinks": 129,
+    "channels": 142,
+    "validLinks": 142,
     "invalidLinks": 0,
     "httpLinks": 16,
     "duplicateLinks": 0,
-    "linksWithVlcOptions": 63,
-    "linksWithKodiOptions": 12,
-    "linksWithExtHttp": 10,
+    "linksWithVlcOptions": 68,
+    "linksWithKodiOptions": 14,
+    "linksWithExtHttp": 12,
     "linksWithDrmOrDashMarkers": 0,
     "linksWithCredentialLikeQuery": 1
   },
@@ -23,7 +23,7 @@
     {
       "code": "player-specific-options",
       "severity": "info",
-      "count": 63,
+      "count": 68,
       "message": "Sebagian opsi playlist bergantung pada dukungan player dan versi aplikasi."
     },
     {
